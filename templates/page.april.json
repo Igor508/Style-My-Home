@@ -1,0 +1,385 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "April Range",
+        "text": "<p><em>Classic Elegance Meets Modern Living<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_0434.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "At Style My Home, we design Hamptons-inspired furniture that blends enduring beauty with practical functionality. Our April Chairs &amp; Stools are a perfect example—loved for their refined details, airy design, and incredible versatility. This range has quickly become a customer favourite across dining rooms and kitchens Australia-wide."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_9702_7ff88b2c-ace1-4793-a5b8-ab9d47b9d418.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_2653.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Elegant Legs That Define the Look",
+        "heading_size": "h2",
+        "text": "<p>One of the hallmarks of this range is its fluted timber legs—a feature rooted in classic design but reimagined for today’s interiors. The fluting adds just the right amount of character without feeling too traditional. It’s a subtle, graceful detail that offers a sense of timelessness while still feeling fresh and relevant in contemporary spaces.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_2654.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_9699.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Sophisticated Curves and Breezy Charm",
+        "heading_size": "h2",
+        "text": "<p>The dining chair and stool with back feature a beautifully curved rattan backrest that customers love for its comfort and lightness. The airy rattan panel allows light and sightlines to pass through, helping create a more spacious, open feel in your home. The gentle arch at the top brings a soft, sophisticated shape that works beautifully in both coastal and transitional interiors.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_pRiaaY": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_9702_7ff88b2c-ace1-4793-a5b8-ab9d47b9d418.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_9701.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "100% Linen Seats with Nailhead Detailing",
+        "heading_size": "h2",
+        "text": "<p>Each seat is upholstered in 100% linen, providing breathable comfort and a naturally textured finish. A refined nailhead trim around the back of the seat adds a tailored, designer touch.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "april-range",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_7KUDUY": {
+          "type": "product",
+          "settings": {
+            "featured_product": "chloe-round-dining-table",
+            "vertical": 67,
+            "horizontal": 64
+          }
+        },
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "carter-cross-back-chair-with-rattan-seat",
+            "vertical": 79,
+            "horizontal": 77
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "vintage-clam-shell",
+            "vertical": 56,
+            "horizontal": 10
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "april-luxury-upholstered-kitchen-stool",
+            "vertical": 62,
+            "horizontal": 29
+          }
+        }
+      },
+      "block_order": [
+        "product_7KUDUY",
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_0426_f358e5c7-8ff4-425f-a23c-95e8d6d6af0c.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0037.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>April Luxury Upholstered Dining Chair - <\/strong>Handcrafted from solid Birchwood or American Oak with a  padded linen seat. Available in satin white or natural oak frame with your choice of duck egg blue, navy or oatmeal linen seat.<\/p><p><strong>April Luxury Upholstered Kitchen Stool With Back - <\/strong>Expertly handcrafted from solid Birchwood or American Oak, the April stool is our most comfortable kitchen stool to date. It features a generously padded linen seat for everyday comfort and style. Available in a satin white or natural oak frame, with your choice of duck egg blue, navy, or oatmeal linen upholstery.<br\/><br\/><\/p><p><strong>April Backless Stool With Padded Linen Seat - <\/strong> Combines timeless style with everyday ease. Expertly crafted from solid Birchwood or American Oak, it features a generously padded linen seat in your choice of duck egg blue, navy, or oatmeal. Available in satin white or natural oak finishes, its clean lines and backless design offer a minimal, airy presence that suits any kitchen.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_Jn7KMU": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/60.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>April Backless Stool With Padded Linen Seat - <\/strong> Combines timeless style with everyday ease. Expertly crafted from solid Birchwood or American Oak, it features a generously padded linen seat in your choice of duck egg blue, navy, or oatmeal. Available in satin white or natural oak finishes, its clean lines and backless design offer a minimal, airy presence that suits any kitchen.<\/p><p><strong>April Luxury Leather Dining Chair - <\/strong> We’re thrilled to announce that the April range will soon be available with a leather seat option. This new version keeps the same stylish frame while offering a low-maintenance surface—perfect for busy households, young families, or entertainers seeking stress-free elegance.<\/p><p><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Untitleddesign-2024-07-26T131130.659.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose April?",
+        "heading_size": "h2",
+        "text": "<ul><li>Fluted legs that are classic without being too traditional<\/li><\/ul><p><\/p><ul><li> Elegant curved rattan backs for comfort and openness<\/li><\/ul><p><\/p><ul><li> Choice of linen or leather seats to suit your lifestyle<\/li><\/ul><p><\/p><ul><li> Lightweight, airy design that keeps spaces feeling open<\/li><\/ul><p><\/p><ul><li> Option of backless or backed stools to suit your kitchen style<\/li><\/ul>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_9706_ebba5513-434e-4f91-b3c5-03dc2cd67142.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available in Natural Oak or Satin White",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_0715_d9885140-8c94-474e-8542-c471fdad690e.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Made from 100% Linen in Three Signature Colours",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/24_9eb57ece-7188-4153-bd6e-088ccd834509.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Most Comfortable Design to Date",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the April Collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/april-chairs-and-stools-range-spotlight",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_9701.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "text_and_image_pRiaaY",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_Jn7KMU",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

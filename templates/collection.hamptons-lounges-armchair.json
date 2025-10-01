@@ -1,0 +1,271 @@
+{
+  "sections": {
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "15% off Living Furniture",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "\/* Universal override for your specific section *\/[id*=\"promo-grid\"] *,[class*=\"promo\"] *,[class*=\"banner\"] *,[class*=\"card\"] * {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": false,
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_AcwQAF": {
+          "type": "question",
+          "settings": {
+            "title": "What does “lounge” mean in Australian furniture terms?",
+            "text": "<p>In Australia, a “lounge” typically refers to a sofa or couch. It’s a large, upholstered seating unit for two or more people, placed in living areas for comfort and relaxation. Think of it as the main seating piece in a lounge room or family room.<\/p>"
+          }
+        },
+        "question_G7izER": {
+          "type": "question",
+          "settings": {
+            "title": "Why choose a spacious lounge for a Hamptons living room?",
+            "text": "<p>A well-chosen sofa adds to the relaxed, welcoming feel of a Hamptons interior. A deep, comfortable lounge creates a focal point for family gatherings or entertaining, inviting conversation. Its casual elegance, often in neutral fabrics, perfectly matches the light, airy style of Hamptons decor.<\/p>"
+          }
+        },
+        "question_644y8F": {
+          "type": "question",
+          "settings": {
+            "title": "How do I choose the right sofa size for my room?",
+            "text": "<p>For small spaces, a two-seater (loveseat) saves room while still offering cozy seating. In larger living rooms, a three-seater provides ample seating. In general, leave clear space around the sofa (at least 30-50 cm) for comfortable movement, and ensure the sofa’s length is proportional to your room’s dimensions.<\/p>"
+          }
+        },
+        "question_EyfEXb": {
+          "type": "question",
+          "settings": {
+            "title": "What is an occasional chair?",
+            "text": "<p>An occasional chair is a small, lightweight accent chair used for extra seating as needed. Unlike a permanent armchair, it’s easy to move around whenever guests arrive or when you want to refresh a room’s layout. Despite their mobility, these chairs often have eye-catching designs that add style wherever they go.<\/p>"
+          }
+        },
+        "question_pkRQHg": {
+          "type": "question",
+          "settings": {
+            "title": "Where would I use an occasional chair?",
+            "text": "<p>You can place occasional chairs almost anywhere, in a living room corner, as extra seating around a coffee table, at a desk, or even in a large bedroom. Their versatility means you can use them to balance a room’s look (for example, one next to a sofa) or tuck them under a console or desk when not in use.<\/p>"
+          }
+        },
+        "question_6X6eqG": {
+          "type": "question",
+          "settings": {
+            "title": "How should I choose an occasional chair?",
+            "text": "<p>Look for one that complements your decor while providing portability. Because occasional chairs are meant to be moved, they are often armless and lightweight. Pick a style or color that adds a fun accent to the space, since they’re so versatile, an interesting design can be “the moment” in any room.<\/p>"
+          }
+        },
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "What’s the best material for a Hamptons lounge or armchair?",
+            "text": "<p>When it comes to creating an authentic Hamptons-inspired living room, linen is the gold standard. Its soft texture, breathable quality, and natural elegance make it synonymous with classic Hamptons styling. At <em>Style My Home<\/em>, all of our signature lounges and armchairs—from the refined <em>Madeline<\/em> to the relaxed <em>Capri Slipcover<\/em>—are upholstered in 100% linen for that unmistakable coastal charm.<\/p><p>But we also understand that every home is unique, and some spaces—especially those with pets, children, or high traffic—may opt for a leather lounge.<\/p><h3><strong>High-Traffic Homes? Consider a Blended Approach<\/strong><\/h3><p>For homes with busy lifestyles, a <strong>leather lounge<\/strong> might be the practical choice.  To maintain that soft, relaxed Hamptons feel, we recommend pairing a leather lounge with <strong>linen armchairs<\/strong> or even a few <strong>linen scatter cushions<\/strong>. <\/p><h3><strong>Why We Love Linen for Hamptons Interiors<\/strong><\/h3><p><br\/> Keeps your space feeling light and airy<br\/><\/p><p><br\/> Enhances the classic, relaxed look of the Hamptons<br\/><\/p><p><br\/> Our signature tones—oatmeal, navy, duck egg blue, and navy stripe—are easy to mix across collections<br\/><\/p><p><br\/> Many of our linen pieces include removable cushion covers, perfect for real-life living<br\/><\/p><p>Whether you opt for a full linen suite or blend it with other textures like leather, linen is the material that defines Hamptons interiors. It's timeless, elegant, and always inviting.<\/p>"
+          }
+        },
+        "question_tKTN8Q": {
+          "type": "question",
+          "settings": {
+            "title": "What is the best lounge style for a Hamptons home?",
+            "text": "<p>There’s no single “best” lounge—just the one that best suits your lifestyle and space. A true Hamptons-style lounge blends timeless design with everyday comfort. Look for classic details like rolled or straight arms, oak legs, and durable linen upholstery. Our <em>Madeline<\/em>,<em>Martha<\/em>, and <em>Capri Slipcover <\/em>ranges each offer their own charm—from the elegant formality of <em>Madeline<\/em>, to the tailored lines of <em>Martha<\/em>, to the relaxed, washable appeal of <em>Capri<\/em>. All are designed to be adaptable, making them a perfect fit not only for Hamptons interiors, but for modern, coastal, country, and transitional homes too.<\/p><p><\/p>"
+          }
+        },
+        "question_dMcXKU": {
+          "type": "question",
+          "settings": {
+            "title": "Can I mix different lounge and armchair styles?",
+            "text": "<p>Absolutely. Many customers mix styles to create a designer look. For example, pair a<em>Madeline lounge<\/em>with a<em>Bobbin armchair<\/em>or a<em>Capri lounge<\/em>with a Martha<em> armchair<\/em>for a curated, layered feel.<\/p>"
+          }
+        },
+        "question_G6hmdh": {
+          "type": "question",
+          "settings": {
+            "title": "Do Style My Home lounges and armchairs suit homes that aren’t Hamptons style?",
+            "text": "<p>Absolutely! While Style My Home is renowned for our signature Hamptons aesthetic, our lounges and armchairs are designed to suit a wide range of interiors—not just coastal or Hamptons-style homes.<\/p><p>Our collection features timeless silhouettes, neutral linens, and classic detailing like turned legs, piping, and plush cushioning, which make them incredibly versatile. Whether you're styling a modern city apartment, a traditional country home, a contemporary family space, or even an industrial loft, our pieces can complement your personal style beautifully.<\/p><p>Many of our customers mix and match—pairing our classic Madeline lounge with a Bobbin or Harriet armchair for a unique and personalised look. And thanks to the understated elegance and quality craftsmanship of our designs, they easily blend with existing furniture and evolving décor over time.<\/p><p><strong>Choose classic. Choose forever.<\/strong><\/p>"
+          }
+        },
+        "question_p4gERF": {
+          "type": "question",
+          "settings": {
+            "title": "Do you want to read more blogs about lounges and armchairs?",
+            "text": "<p>If you're dreaming of the perfect Hamptons-inspired living space—or just need guidance on selecting the right lounge or armchair—we've got you covered. Explore our expert blogs below to dive deeper into the world of classic comfort and timeless design:<\/p><p><br\/>- <a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/choose-a-hamptons-lounge-or-armchair-for-a-timeless-home\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/choose-a-hamptons-lounge-or-armchair-for-a-timeless-home\">How to Choose the Perfect Hamptons Lounge or Armchair<\/a><br\/><br\/>Discover what to consider in size, fabric, comfort and style to suit your home and lifestyle.<br\/><\/p><p><br\/>- <a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/category\/slipcover-furniture\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/category\/slipcover-furniture\">Why We Love Slipcover Furniture<\/a><br\/><br\/>Learn why slipcovers are a game-changer for busy homes, holiday rentals, and evolving decor tastes.<br\/><\/p><p><br\/>-<a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/capri-slipcover-furniture\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/capri-slipcover-furniture\">Capri Slipcover Range Spotlight<br\/><\/a><br\/>Get to know our best-selling slipcover range—relaxed, elegant, and oh-so-practical.<br\/><\/p><p><br\/>- <a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/bobbin-range-spotlight\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/bobbin-range-spotlight\">Bobbin Range Spotlight<\/a><br\/><br\/>Explore the timeless charm of our spindle-style, a true Hamptons classic.<br\/><\/p><p>Whether you're furnishing a coastal home, city apartment or country retreat, these resources will help you make a confident, stylish choice that stands the test of time.<\/p><p><strong>Choose classic. Choose forever.<\/strong><\/p>"
+          }
+        },
+        "question_eMMerX": {
+          "type": "question",
+          "settings": {
+            "title": "Are you interested in our furniture but cant travel to a showroom?",
+            "text": "<p>No problem! If you can’t make it to one of our showrooms, we offer <strong>virtual consultations via FaceTime<\/strong> with one of our friendly team members. You’ll be able to see the finish, colour, and texture of our products up close—from the comfort of your home. Simply email <a href=\"mailto:hello@stylemyhome.com.au\">hello@stylemyhome.com.au<\/a> or call one of our showrooms and we will arrange.<\/p><h3>Want even more personalised styling help?<\/h3><p>We find that whilst most of our clients know what look they are aiming for, they are unsure just how to get there. We also offer a <strong>professional and affordable Interior Styling Service<\/strong>, led by our qualified designers.<br\/>Choose from:<\/p><ul><li><strong>In-home Styling<\/strong> (Brisbane, Gold Coast & Sydney)<\/li><li><strong>E-Styling<\/strong> (available Australia-wide via Zoom)<\/li><\/ul><p>Our team helps you:<\/p><ul><li>Choose the right pieces and proportions<\/li><li>Create cohesive Hamptons-inspired spaces<\/li><li>Avoid costly styling mistakes<\/li><\/ul><p> From mood boards to delivery and install, we take care of every step.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_AcwQAF",
+        "question_G7izER",
+        "question_644y8F",
+        "question_EyfEXb",
+        "question_pkRQHg",
+        "question_6X6eqG",
+        "question_zdUtNV",
+        "question_tKTN8Q",
+        "question_dMcXKU",
+        "question_G6hmdh",
+        "question_p4gERF",
+        "question_eMMerX"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    }
+  },
+  "order": [
+    "promo-grid",
+    "collection-header",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "recently-viewed",
+    "faq_69MH7c"
+  ]
+}

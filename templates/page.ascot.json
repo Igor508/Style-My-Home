@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Ascot Range",
+        "text": "<p><em>Timeless Elegance with a Distinctive Fretwork Touch<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_9808.jpg",
+        "layout": "left",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "The Ascot Range stands out with its signature fretwork diagonal diamond design on the drawers and doors, creating a beautiful yet understated statement.  The fretwork detailing is offset by its classic profile and simple brass knobs. This range is versatile to suit any home, whether it’s classic Hamptons, modern Hamptons, or even a contemporary space."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/ascot.webp",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_9804.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Timeless charm of classic fretwork reimagined in a fresh, modern style",
+        "heading_size": "h2",
+        "text": "<p>The Ascot range showcases diamond-pattern moulding on each drawer front—an elegant raised detail that brings dimension and artisanal character to each piece. Inspired by traditional Chippendale design, the raised fretwork adds texture, creating dimensionality and visual rhythm across the furniture's clean lines.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0739_156f5e08-5505-46ff-a105-7a2391d74f3b.webp",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_9814.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p>This distinctive design element brings versatility to the range, allowing it to complement both coastal-inspired Hamptons interiors and more traditional or transitional spaces. With its blend of heritage character and timeless form, this fretwork-accented furniture collection becomes a sophisticated focal point in any room.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "ascot-range",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "ascot-buffet-with-drawers",
+            "vertical": 66,
+            "horizontal": 47
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "anderson-ceramic-table-lamp",
+            "vertical": 47,
+            "horizontal": 21
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "vine-mother-of-pearl-trinket-box-blue-grey",
+            "vertical": 53,
+            "horizontal": 70
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_0750_2a463a16-fdef-4a4c-9385-d14055f75d06.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/47_f9e6bf5d-7ca8-425e-9261-898b602b030b.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Ascot Bedside Tables (Small & Medium)<\/strong> – A two-drawer design with an open shelf, ideal for books, décor, or bedside essentials. Available in 50cm and 65cm widths.<\/p><p><strong>Ascot Chest of Drawers<\/strong> – A spacious six-drawer chest, measuring 152cm wide, perfect for bedrooms needing both style and storage.<\/p><p><strong>Ascot Buffet (Small & Large)<\/strong>– One of our best-selling buffets, available in two sizes:<br\/><strong>Small: <\/strong>90cm wide with two doors – ideal for compact dining or living spaces.<br\/><strong>Large: <\/strong>170cm wide with four doors and two handy drawers – perfect for those needing extra storage in dining or living areas<\/p><p><strong>Ascot Entertainment Units (Medium & Large)<\/strong>– A highly sought-after addition to the range, available in two sizes:<br\/><strong>Medium: <\/strong>160cm wide – a perfect fit for medium living spaces.<br\/><strong>Large: 200cm wide<\/strong> – ideal for larger entertainment areas, providing ample storage and display space.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6117.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Ascot?",
+        "heading_size": "h2",
+        "text": "<p><strong>Distinctive Yet Versatile Design<\/strong> – The fretwork diamond pattern adds a refined touch that complements classic, modern Hamptons, and contemporary homes alike.<\/p><p><strong>Perfect for Any Space<\/strong> – From bedside tables to entertainment units, buffets, and chests of drawers, this collection offers both style and practicality.<\/p><p><strong>A Balance of Style & Functionality<\/strong> – Thoughtfully designed drawers, shelving, and elegant proportions make each piece as functional as it is beautiful.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_0875.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available in oak or satin white",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_8968_d3427978-9de9-4261-8c98-d05964a6358f.webp",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Consistent round brass knobs across the range",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/69_07b5a9d6-2110-48a8-b109-f18ec4b42bc8.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Drawers on smooth metal runners",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper And Read Our Blog Post On The Ascot Collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/ascot-range-spotlight",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_6142.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

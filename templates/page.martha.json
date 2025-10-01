@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Martha Range",
+        "text": "<p><em>Understated elegance for every room in your home<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_5365_copy.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "The 'Martha' lounge is a blend of luxurious comfort and captivating style, designed to sit perfectly amongst transitional or modern living spaces. Upholstered in a range of our signature 100% linen and white piping, this exquisite lounge rests gracefully on beautiful oak legs, making it the ultimate centrepiece for relaxation and refinement in any home."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_5351_copy_22ecc19d-7bc3-40ad-b2dd-74ca05b6cd03.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/Screenshot2025-04-17at10.39.51am_0cc30a22-bc2c-488c-9967-81a987093757.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Coastal Elegance Meets Modern Comfort",
+        "heading_size": "h2",
+        "text": "<p>The 'Martha' lounge is a blend of luxurious comfort and captivating style, designed to sit perfectly amongst transitional or modern living spaces. Upholstered in a range of our signature 100% linen and white piping, this exquisite lounge rests gracefully on beautiful oak legs, making it the ultimate centrepiece for relaxation and refinement in any home.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/36copy.png",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/37copy.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p>Available  in three timeless colourways — <strong>Oatmeal, Duck Egg Blue,<\/strong> and <strong>Navy <\/strong>— this lounge perfectly balances style and comfort. Expertly crafted from premium materials and upholstered in 100% linen, it features a generous seating area filled with a luxurious blend of plush foam and down feathers for exceptional comfort. Refined piping enhances both the seat and back cushions, while removable covers ensure lasting beauty and effortless care.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "new-martha-linen-lounge-range",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "milla-round-coffee-table",
+            "vertical": 72,
+            "horizontal": 84
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "farah-distressed-contemporary-rectangle-rug-white-blue-grey",
+            "vertical": 87,
+            "horizontal": 36
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "martha-3-seater-linen-lounge",
+            "vertical": 53,
+            "horizontal": 23
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/Screenshot2025-04-17at10.34.11am.png",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Untitleddesign_25.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Three Seater Lounge – <\/strong>Spanning 2.4m in width, this generously sized lounge is designed for unparalleled comfort.<\/p><p><strong>Two Seater Lounge –<\/strong> Measuring 1.7m wide, this spacious lounge offers exceptional comfort. Its compact size doesn’t sacrifice coziness. Perfect to use alone or combined as part of a set.<\/p><p><strong>Armchair  –<\/strong> With a width of 86cm, this cozy armchair is crafted for maximum comfort. Its compact design fits perfectly in smaller spaces without compromising relaxation. Ideal for standalone use or paired within the range.<\/p><p><strong>Ottoman –<\/strong> A classic, versatile piece that pairs beautifully with armchairs or sofas.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_5365_copy.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Martha?",
+        "heading_size": "h2",
+        "text": "<p><strong>Luxurious 100% linen upholstery with elegant white piping:<\/strong> The use of premium linen fabric not only feels soft and breathable but also adds a touch of sophistication. The crisp white piping creates a striking contrast that highlights the lounge’s elegant design details.<\/p><p><strong>Designed to complement transitional and modern interiors:<\/strong> The ‘Martha’ lounge’s clean lines and subtle design make it versatile enough to fit seamlessly into both contemporary and classic décor styles, enhancing the overall aesthetic of your living room.<\/p><p><strong>Removable covers for easy maintenance:<\/strong> Practicality is key and the removable covers make cleaning simple, helping the lounge maintain its fresh, beautiful appearance over time.<\/p><p><strong>Perfect blend of style, comfort, and practicality:<\/strong> This lounge strikes the ideal balance, delivering a piece that’s not only visually stunning but also supremely comfortable and functional for everyday living.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_5351_copy.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Foam & Down Feather Filled Seat & Cushions",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/IMG_4511.heic",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "American Oak Handcrafted Legs",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_5188_copy_e1386165-693e-4717-99f6-b8e156fcf3e1.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Made from 100% Linen",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the Martha collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/regency-range-spotlight",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/IMG_4486_2624a54c-6c2e-49ca-b48e-09ad1652d3cd.heic",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

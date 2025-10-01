@@ -1,0 +1,72 @@
+{
+  "sections": {
+    "slideshow_image_CtACnx": {
+      "type": "slideshow-image",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": ""
+          }
+        },
+        "image_zJLHye": {
+          "type": "image",
+          "settings": {
+            "link": ""
+          }
+        },
+        "image_bb9HhT": {
+          "type": "image",
+          "settings": {
+            "link": ""
+          }
+        },
+        "image_tWgNzH": {
+          "type": "image",
+          "settings": {
+            "link": ""
+          }
+        },
+        "image_npzXPV": {
+          "type": "image",
+          "settings": {
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe",
+        "image_zJLHye",
+        "image_bb9HhT",
+        "image_tWgNzH",
+        "image_npzXPV"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_image_CtACnx",
+    "slideshow_image_WgN3EQ"
+  ]
+}

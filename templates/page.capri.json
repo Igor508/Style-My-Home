@@ -1,0 +1,349 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Capri Range",
+        "text": "<p><em>Crafted for Comfort, Designed for Life<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_7030_50535b0a-1ab8-4ba5-8f28-64f2e93a68fe.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "When it comes to laid-back elegance, the Capri Slipcover Furniture Range delivers in every way. With its timeless shapes, relaxed silhouettes, and 100% linen slipcovers, Capri is the perfect choice for creating a serene and effortlessly stylish home. This range includes 3-seater and 2-seater lounges, an armchair, a bedhead, a bed frame, and an ottoman. Each piece captures the refined comfort of Hamptons-inspired design while offering the flexibility and practicality of removable slipcovers—perfect for modern, lived-in homes."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_8521.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Quality Construction, Timeless Comfort",
+        "heading_size": "h2",
+        "text": "<p>The Capri Collection is built with quality at its core. Each item is crafted from a solid timber frame, providing a strong and stable foundation that ensures long-lasting durability. Layers of generous foam and padding offer sink-in comfort without compromising on structure. The premium 100% linen slipcovers are tailored to fit each frame precisely, combining a natural, breathable texture with a relaxed, effortless look. The craftsmanship behind this range ensures that every piece not only feels luxurious but is also made to withstand daily living.<br\/><br\/><br\/><br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_c8fMjj": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_7336_89e53409-d2e3-4202-95b0-823a09d6c385.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Slip into Effortless Sophistication",
+        "heading_size": "h2",
+        "text": "<p>With its clean lines and classic proportions, the Capri Collection blends seamlessly into a variety of interior styles—from Hamptons and coastal to farmhouse and contemporary. The soft drape and tailored design of the linen slipcovers add a layer of refinement while keeping the look casual and inviting. Available in a neutral palette of oatmeal, duck egg blue, blue and white stripe and navy, these pieces complement existing furniture and colour schemes with ease. The result is furniture that feels timeless, elegant, and incredibly easy to live with.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_yd3wrr": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_8550.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Designed for Real Life",
+        "heading_size": "h2",
+        "text": "<p>One of the standout features of the Capri Collection is its incredible versatility. Designed with real homes in mind, all slipcovers are removable—making cleaning and maintenance simple. Whether you’re refreshing the look with seasonal updates or washing away the marks of daily life, the removable covers make caring for your furniture easy and stress-free. <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "capri-range",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "capri-slip-cover-linen-2-seater-lounge",
+            "vertical": 42,
+            "horizontal": 50
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "plantation-large-2m-louvre-buffet",
+            "vertical": 47,
+            "horizontal": 89
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "ripples-round-coffee-table",
+            "vertical": 67,
+            "horizontal": 70
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_7367_a3c00cd7-a24b-4902-b84b-690970aac7c3.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6999_6b7d7499-8e81-495e-8ba6-5dc203b0fc93.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Capri 3 Seater Slipcover Lounge - <\/strong>Generously sized with feather down and foam cushions, the Capri offers plush comfort for everyday lounging.<\/p><p><strong>Capri 2 Seater Slipcover Lounge- <\/strong>Smaller in size but just as big on style, the Capri 2 Seater is ideal for more compact spaces or as part of a paired lounge setup.<strong><br\/><\/strong><br\/><strong>Capri Linen Slipcover Armchair - <\/strong>Designed with wide, inviting arms and a soft, enveloping seat, it’s the perfect spot to unwind.<br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/image_70081a72-6838-4bdd-9108-b70f95136eee.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p><strong>Capri Linen Slipcover Bedhead - <\/strong>The removable slipcover makes it a dream to keep fresh and clean—especially helpful in busy households or guest bedrooms.<\/p><p><strong>Capri Linen Slipcover Bed Frame - <\/strong>Built on a solid timber frame and finished with oak feet, the Capri bed frame is padded for comfort, providing a soft, inviting base for rest and relaxation.<br\/><\/p><p><strong>Capri Linen Slipcover Ottomans - <\/strong>The perfect finishing touch to any room. Whether used as a footrest, extra seating, or a stylish side piece, the Capri Ottoman brings versatility to your space.<\/p><p><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_7009_7a9f2021-d0fb-4917-92b0-7530a2bd8881.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Removable 100% linen slipcovers",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_8597.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Washable and easy to change",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/CopyofCopyofCopyofCopyofSilverfactory_1_6cbf5ebb-ec03-4e14-ab42-2de177646a4c.png",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "Additional slipcovers available",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the Capri collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/capri-slipcover-furniture",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_8668_ccf86d18-f82e-4a68-ab09-b9490b228d45.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_f4VM9K",
+    "text_and_image_c8fMjj",
+    "text_and_image_yd3wrr",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "sections": {
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "15% off Storewide",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "\/* Universal override for your specific section *\/[id*=\"promo-grid\"] *,[class*=\"promo\"] *,[class*=\"banner\"] *,[class*=\"card\"] * {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": false,
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_nFAnAp": {
+          "type": "question",
+          "settings": {
+            "title": "What is an entertainment unit used for?",
+            "text": "<p>An entertainment unit is a furniture piece designed to house a television and related electronics. It provides a sturdy surface or recess for the TV and often includes shelves or drawers for media players, game consoles, DVDs and remotes. By organizing equipment behind cabinetry or on shelves, it keeps the living room neat and stylish.<\/p>"
+          }
+        },
+        "question_AaGwKm": {
+          "type": "question",
+          "settings": {
+            "title": "What is a “full-wall” entertainment unit?",
+            "text": "<p>A full-wall entertainment unit spans an entire wall, typically built with cabinets or shelving around the TV. This creates a cohesive media center with ample storage and display space. It’s an excellent choice when you have a large wall and want a grand, unified look that integrates the TV into the room’s decor.<\/p>"
+          }
+        },
+        "question_JQURm4": {
+          "type": "question",
+          "settings": {
+            "title": "How can I style an entertainment center?",
+            "text": "<p>Balance the TV area by flanking it with decorative elements like vases, framed art or books on side shelves. Keep cables hidden for a clean look. Choose a unit with finishes (e.g. painted wood or subtle neutrals) that blend with your Hamptons decor, and consider adding soft accent lighting or plants to soften the electronics.<\/p>"
+          }
+        },
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "What makes an entertainment unit Hamptons style?",
+            "text": "<p>A Hamptons style entertainment unit is all about timeless design, functional elegance, and relaxed sophistication. These pieces are typically defined by classic detailing such as shaker style cabinetry, louvre doors, stepped mouldings, and timeless finishes such as satin white or whitewash oak. They evoke a breezy, coastal feel while still offering smart storage for modern living.<\/p><p>At <em>Style My Home<\/em>, we are renowned for our Hamptons inspired furniture, but our entertainment units are designed to complement a wide range of interiors—from modern to farmhouse, classic to coastal. Their clean lines and quality craftsmanship ensure they'll look just as beautiful in your home today as they will in the years to come.<\/p><p><\/p>"
+          }
+        },
+        "question_tKTN8Q": {
+          "type": "question",
+          "settings": {
+            "title": "What finish is best for an entertainment unit?",
+            "text": "<p>There’s no one-size-fits-all answer—it depends on your space and personal style—but at Style My Home, we offer two timeless finishes that suit a wide range of interiors:<\/p><h4>1. <strong>Satin White<\/strong><\/h4><p>Clean, bright, and classic, satin white is a go-to for those wanting a crisp, coastal-inspired look. It’s especially effective in smaller rooms, as it reflects light and keeps the space feeling open and fresh. Perfect for Hamptons, modern, or contemporary interiors.<\/p><h4>2. <strong>Whitewash Oak<\/strong><\/h4><p>If you prefer a warmer, more relaxed feel, whitewash oak is a beautiful alternative. It showcases natural timber grain and adds subtle texture, making it ideal for coastal, farmhouse, or Scandi-style spaces.<\/p><h3>Why These Finishes Work<\/h3><p>Both finishes are designed to be timeless and versatile—they won’t date quickly and pair well with a wide variety of décor. Whether you're styling around a linen sofa, oak flooring, or painted walls, our finishes offer a neutral foundation that complements rather than competes.<\/p>"
+          }
+        },
+        "question_T6Eitp": {
+          "type": "question",
+          "settings": {
+            "title": "Can the Oxford full wall bookcases be used as an entertainment unit?",
+            "text": "<p>Absolutely! Both our 2.45m and 2.7m Oxford Wall Cabinets are designed with adjustable and removable shelving, making them perfectly suited to house a television in the centre space. This versatile configuration allows you to style your living room with ease, blending practical media storage with elegant, built-in style.<\/p><p>The Oxford Wall Cabinet is the ultimate in luxury—a true statement piece that balances scale, storage, and classic Hamptons design. Below, generous closed cupboards hide clutter with ease. In the centre, your TV becomes a focal point. Around it, open shelving allows you to display your favourite keepsakes, books, decorative vases, or coastal-style accents.<\/p><p>Whether in a large open-plan living room or a dedicated media zone, this piece brings refined architectural detail and multi-functional beauty into your home.<\/p>"
+          }
+        },
+        "question_C8tHqJ": {
+          "type": "question",
+          "settings": {
+            "title": "Why do we use dark brass knobs on all furniture?",
+            "text": "<p>At Style My Home, we finish all of our furniture with dark brass knobs—and that’s no accident. After years of design trials and customer feedback, we’ve found that dark brass is the most timeless and versatile hardware finish for Hamptons interiors and in fact any interiors whether the design aesthtic is modern, traditional, industrial or farmhouse..<\/p><p>Here’s why we love it:<\/p><ul><li> <strong>It looks more expensive.<\/strong> Dark brass instantly adds a touch of understated luxury and depth. Compared to brighter finishes like chrome or silver, it gives furniture a refined, high-end look without feeling flashy.<\/li><li><strong>It won’t date.<\/strong> Hardware trends come and go, but we believe dark brass remains a classic. We’ve tested other finishes like brushed silver and nickel, but over time, they’ve proven less enduring in both style and durability. Sticking with dark brass helps ensure your furniture stays elegant and current for years to come.<\/li><li> <strong>It works with everything.<\/strong> Whether your furniture is painted white, black, or in a timber finish, dark brass complements a wide variety of colour palettes and decorating styles—from traditional Hamptons to modern farmhouse.<\/li><\/ul><p>In short, we’ve learned that keeping hardware simple and timeless is key to creating pieces that never go out of style. That’s why dark brass is our go-to finish across our entire range.<\/p>"
+          }
+        },
+        "question_G6hmdh": {
+          "type": "question",
+          "settings": {
+            "title": "Do Style My Home entertainment units suit homes that aren’t Hamptons style?",
+            "text": "<p>Yes, they do! While our entertainment units are inspired by Hamptons design, their timeless aesthetic and classic finishes make them a perfect fit for a wide range of home styles—from modern and coastal to farmhouse and traditional.<\/p><p>Thanks to elegant detailing, clean profiles, and versatile colours like satin white and whitewash oak, these pieces blend effortlessly into any interior. Whether you're furnishing a contemporary city apartment, a relaxed beach house, or a classic suburban home, our entertainment units offer refined charm, practical storage, and enduring style.<\/p><p>At Style My Home, we believe good design should be adaptable and lasting—because when you choose classic, you choose forever.<\/p>"
+          }
+        },
+        "question_PrQ4w8": {
+          "type": "question",
+          "settings": {
+            "title": "What’s the best white paint finish for Hamptons-style furniture?",
+            "text": "<p>When choosing white or black painted furniture, the finish matters just as much as the colour—especially in high-use pieces like bedside tables, cabinets or consoles.<\/p><p>At Style My Home, our satin white finish is a standout for several important reasons:<\/p><ul><li>It’s easy to clean. Unlike many rustic or chalky white finishes on the market, which are porous and prone to staining, our satin white has a soft sheen that resists dirt and wipes clean with ease—perfect for family homes or high-traffic areas.<\/li><li> It looks crisp and timeless. We’ve invested years of research into developing the ideal white for Hamptons-style interiors—not too stark, not too creamy. The result is a classic, crisp white that pairs beautifully with natural textures, oak accents, and soft blues.<\/li><\/ul><p>So if you're looking for furniture that stays fresh and refined for years to come, a satin paint finish is the superior choice—and one of the small details that makes Style My Home furniture truly exceptional.<\/p>"
+          }
+        },
+        "question_xB79hN": {
+          "type": "question",
+          "settings": {
+            "title": "Do you want to read more blogs about our entertainment units?",
+            "text": "<p>A well-chosen Hamptons-style entertainment unit blends beauty with practicality—offering elegant design, clever storage, and a timeless look that elevates your living space. Whether you're housing a TV, hiding cords and remotes, or displaying your favourite décor, the right unit brings order and charm to any room.<\/p><p>Explore our expert blog posts to help guide your selection:<\/p><p><strong>- <\/strong><a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/how-to-choose-an-entertainment-unit\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/how-to-choose-an-entertainment-unit\"><strong>How to choose and entertainment unit<\/strong><\/a><br\/><br\/>Learn how to find the ideal size, finish, and style to suit your layout, lifestyle, and television setup—plus tips for storage, cable management, and styling.<br\/><\/p><p><br\/><br\/><strong>- <\/strong><a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/hamptons-furniture-ascot-spotlight\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/hamptons-furniture-ascot-spotlight\"><strong>Ascot Range Spotlight<\/strong><\/a><br\/>Discover the refined geometric cross-detailing of our <strong>Ascot range<\/strong>, perfect for modern Hamptons homes and smaller spaces (starting at just 160cm wide).<br\/><\/p><p><br\/><br\/><strong>- <\/strong><a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/plantation-range-spotlight\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/plantation-range-spotlight\"><strong>Plantation Range Spotlight<\/strong><\/a><br\/>See why louvre doors are both stylish and functional—ideal for remote-friendly storage in open-plan or coastal-inspired homes.<br\/><\/p><p><br\/><strong>- <\/strong><a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/regency-range-spotlight\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/regency-range-spotlight\"><strong>Regency range Spotlight<\/strong><\/a><br\/>Explore the classic appeal of our <strong>Regency range<\/strong>, defined by signature stepped block moulding and architectural details. Available in satin white or whitewash oak for a clean, versatile finish.<br\/><\/p><p>These blogs will help you find the <strong>entertainment unit<\/strong> that suits your space, supports your tech needs, and enhances your home’s overall style—whether you live coastal, contemporary, or classic.<\/p><p><strong>Choose classic. Choose forever.<\/strong><\/p>"
+          }
+        },
+        "question_eMMerX": {
+          "type": "question",
+          "settings": {
+            "title": "Are you interested in our furniture but cant travel to a showroom?",
+            "text": "<p>No problem! If you can’t make it to one of our showrooms, we offer <strong>virtual consultations via FaceTime<\/strong> with one of our friendly team members. You’ll be able to see the finish, colour, and texture of our products up close—from the comfort of your home. Simply email <a href=\"mailto:hello@stylemyhome.com.au\">hello@stylemyhome.com.au<\/a> or call one of our showrooms and we will arrange.<\/p><h3>Want even more personalised styling help?<\/h3><p>We find that whilst most of our clients know what look they are aiming for, they are unsure just how to get there. We also offer a <strong>professional and affordable Interior Styling Service<\/strong>, led by our qualified designers.<br\/>Choose from:<\/p><ul><li><strong>In-home Styling<\/strong> (Brisbane, Gold Coast & Sydney)<\/li><li><strong>E-Styling<\/strong> (available Australia-wide via Zoom)<\/li><\/ul><p>Our team helps you:<\/p><ul><li>Choose the right pieces and proportions<\/li><li>Create cohesive Hamptons-inspired spaces<\/li><li>Avoid costly styling mistakes<\/li><\/ul><p> From mood boards to delivery and install, we take care of every step.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_nFAnAp",
+        "question_AaGwKm",
+        "question_JQURm4",
+        "question_zdUtNV",
+        "question_tKTN8Q",
+        "question_T6Eitp",
+        "question_C8tHqJ",
+        "question_G6hmdh",
+        "question_PrQ4w8",
+        "question_xB79hN",
+        "question_eMMerX"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    }
+  },
+  "order": [
+    "promo-grid",
+    "collection-header",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "recently-viewed",
+    "faq_69MH7c"
+  ]
+}

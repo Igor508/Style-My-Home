@@ -1,0 +1,282 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "vendor_enable": false,
+            "sku_enable": false
+          }
+        },
+        "loox_reviews_loox_rating_x6dRPD": {
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-rating\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "inventory_status": {
+          "type": "inventory_status",
+          "settings": {
+            "inventory_threshold": 10,
+            "inventory_transfers_enable": true
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_labels": true,
+            "picker_type": "button",
+            "product_dynamic_variants_enable": true,
+            "color_swatches": true
+          }
+        },
+        "quantity_selector_BiWXAe": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "wishlist_hero_custom_product_button_cC8ywt": {
+          "type": "shopify:\/\/apps\/wishlist-hero\/blocks\/custom-product-button\/a9a5079b-59e8-47cb-b659-ecf1c60b9b72",
+          "settings": {
+            "displayButtonMode": "~",
+            "contentAlignment": "left",
+            "buttonAlignment": "flex-start",
+            "bottomMargin": 10,
+            "overrideFont": false,
+            "customFont": "sans_serif_n4",
+            "buttonFullwidth": false,
+            "removeBoxShadowAndBorder": false,
+            "horizontalPadding": 16,
+            "iconSize": 1,
+            "iconTopOffset": 0,
+            "addedCssClassNames": "",
+            "addedContainerStyles": ""
+          }
+        },
+        "essential_upsell_app_block_mHfiYw": {
+          "type": "shopify:\/\/apps\/essential-upsell\/blocks\/app-block\/50627fd9-24fd-4250-8614-accc12826d80",
+          "settings": {}
+        },
+        "essential_upsell_frequently_bought_together_app_block_3Rr3gj": {
+          "type": "shopify:\/\/apps\/essential-upsell\/blocks\/frequently-bought-together-app-block\/50627fd9-24fd-4250-8614-accc12826d80",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "surface_pickup_enable": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text_LTQhhV": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        },
+        "sales_point4": {
+          "type": "sales_point",
+          "settings": {
+            "icon": "shield",
+            "text": "Built to Last with High-Quality Materials."
+          }
+        },
+        "sales_point_TfcjhJ": {
+          "type": "sales_point",
+          "settings": {
+            "icon": "lock",
+            "text": "Secure payments"
+          }
+        },
+        "sales_point_RLaA8T": {
+          "type": "sales_point",
+          "disabled": true,
+          "settings": {
+            "icon": "tag",
+            "text": "AfterPay & ZipPay available"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "loox_reviews_loox_rating_x6dRPD",
+        "inventory_status",
+        "price",
+        "variant_picker",
+        "quantity_selector_BiWXAe",
+        "wishlist_hero_custom_product_button_cC8ywt",
+        "essential_upsell_app_block_mHfiYw",
+        "essential_upsell_frequently_bought_together_app_block_3Rr3gj",
+        "buy_buttons",
+        "text_LTQhhV",
+        "sales_point4",
+        "sales_point_TfcjhJ",
+        "sales_point_RLaA8T"
+      ],
+      "settings": {
+        "image_position": "left",
+        "image_container_size": "medium",
+        "product_image_size": "square",
+        "product_zoom_enable": true,
+        "thumbnail_position": "beside",
+        "thumbnail_height": "flexible",
+        "thumbnail_arrows": false,
+        "mobile_layout": "partial",
+        "enable_video_looping": true,
+        "product_video_style": "muted"
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "blocks": {
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_tab": false
+          }
+        },
+        "contact": {
+          "type": "contact",
+          "settings": {
+            "title": "Ask a question",
+            "phone": false
+          }
+        }
+      },
+      "block_order": [
+        "description",
+        "contact"
+      ],
+      "settings": {
+        "max_width": true
+      }
+    },
+    "17383888751ed5341f": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_dynamic_section_9ytrx4": {
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-dynamic-section\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_dynamic_section_9ytrx4"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    },
+    "faq_zWtmny": {
+      "type": "faq",
+      "blocks": {
+        "question_NhzYF6": {
+          "type": "question",
+          "settings": {
+            "title": "{{ product.metafields.custom.faq1_qq.value }}",
+            "text": "{{ product.metafields.custom.faq1_a | metafield_tag }}"
+          }
+        },
+        "question_M3mWE4": {
+          "type": "question",
+          "settings": {
+            "title": "{{ product.metafields.custom.faq2_qq.value }}",
+            "text": "{{ product.metafields.custom.faq2_a | metafield_tag }}"
+          }
+        },
+        "question_3td7ja": {
+          "type": "question",
+          "settings": {
+            "title": "{{ product.metafields.custom.faq3_qq.value }}",
+            "text": "{{ product.metafields.custom.faq3_a | metafield_tag }}"
+          }
+        },
+        "question_QXBmUK": {
+          "type": "question",
+          "settings": {
+            "title": "{{ product.metafields.custom.faq4.value }}",
+            "text": "{{ product.metafields.custom.faq4a | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "question_NhzYF6",
+        "question_M3mWE4",
+        "question_3td7ja",
+        "question_QXBmUK"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "FAQs",
+        "heading_size": "h2",
+        "heading_position": "left"
+      }
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "product_recommendations_heading": "You may also like",
+        "related_count": 6,
+        "products_per_row": 3
+      }
+    },
+    "more-products-vendor": {
+      "type": "more-products-vendor",
+      "disabled": true,
+      "settings": {
+        "products_per_row": 3,
+        "max_products": 5
+      }
+    },
+    "more-products-collection": {
+      "type": "more-products-collection",
+      "settings": {
+        "products_per_row": 3,
+        "max_products": 5
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {}
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "settings": {
+        "color_scheme": "2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "sub",
+    "17383888751ed5341f",
+    "faq_zWtmny",
+    "recommendations",
+    "more-products-vendor",
+    "more-products-collection",
+    "recently-viewed",
+    "collection-return"
+  ]
+}

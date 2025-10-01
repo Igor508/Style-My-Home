@@ -1,0 +1,367 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "text_and_image_pipa3X": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Sydney_1.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "WILLOUGHBY, NSW",
+        "title": "Sydney Showroom",
+        "heading_size": "h2",
+        "text": "<p><strong>P |  <\/strong><a href=\"tel:1300016131\"><strong> 1300 016 131 <\/strong><\/a><strong>(Press 2 for Sydney)<br\/>E |  <\/strong><a href=\"mailto:hello@stylemyhome.com.au\"><strong>hello@stylemyhome.com.au<\/strong><\/a><\/p><p>596 Willoughby Road (Undercover Parking on Julian St)<br\/>Willoughby NSW 2068<\/p><p>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p><em>*Free undercover parking available under building- access via Julian St.<br\/><\/em><em><strong>Would you like a showroom tour? Keep scrolling this page to watch!<\/strong><\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_JPH4DW": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/11_eda2afd2-e96f-45d8-9bb9-799a3185f0c3.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "EAGLE FARM, QLD",
+        "title": "Brisbane Showroom & Warehouse",
+        "heading_size": "h2",
+        "text": "<p><strong>P |   <\/strong><a href=\"tel:1300016131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 3 for Brisbane)<br\/>E |  <\/strong><a href=\"mailto:brisbane@stylemyhome.com.au\"><strong>brisbane@stylemyhome.com.au<\/strong><\/a><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p>211 Lavarack Ave Eagle Farm QLD (entry via Holt Street)<br\/>*Parking available onsite<\/p><p><span style=\"text-decoration:underline\">Appointment time to be arranged prior to furniture collection.<\/span><\/p><p>If you would like to pick up your order from our Brisbane Warehouse, you must have a suitable vehicle to transport your order and bring two strong people to lift heavy items e.g. consoles, tables, coffee tables, bedheads, cabinets, bookcases etc.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "image_compare_BGc3UM": {
+      "type": "image-compare",
+      "blocks": {
+        "image_x9Q4bm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/16_ae50f1ab-d770-411f-b74a-f43b7335066c.png"
+          }
+        },
+        "image_cRhCzm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/3_e943719c-8bf4-4614-9ecf-c8466e32c423.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_x9Q4bm",
+        "image_cRhCzm"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "fullwidth": true,
+        "slider_style": "classic",
+        "height": 600,
+        "color": "#ffffff"
+      }
+    },
+    "text_and_image_3Xkd7q": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Meta_Carousel_1aba3d9f-1c4a-43b7-9804-6d60cb662a88.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "SOUTHPORT, QLD",
+        "title": "Gold Coast Showroom",
+        "heading_size": "h2",
+        "text": "<p><strong>P |   <\/strong><a href=\"tel:1300016131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 4 for Gold Coast)<br\/>E |  <\/strong><a href=\"mailto:goldcoast@stylemyhome.com.au\"><strong>goldcoast@stylemyhome.com.au<\/strong><\/a><\/p><p>129 Ferry Road Southport QLD 4215 (access via Ferry Road next to Meile building. The store is not in Brickworks.)<br\/><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p>*Free parking at back of store.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_rJymBh": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_TpnkM4": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image": "shopify:\/\/shop_images\/3_e943719c-8bf4-4614-9ecf-c8466e32c423.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Brisbane Showroom & Warehouse",
+            "text": "<p><strong>P |   <\/strong><a href=\"tel:1300016131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 3 for Brisbane)<\/strong><\/p><p><strong>E |  <\/strong><a href=\"mailto:brisbane@stylemyhome.com.au\"><strong>brisbane@stylemyhome.com.au<\/strong><\/a><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p>211 Lavarack Ave Eagle Farm QLD (entry via Holt Street)<br\/>*Parking available onsite<\/p><p><span style=\"text-decoration:underline\">Appointment time to be arranged prior to furniture collection.<\/span><\/p><p>If you would like to pick up your order from our Brisbane Warehouse, you must have a suitable vehicle to transport your order and bring two strong people to lift heavy items e.g. consoles, tables, coffee tables, bedheads, cabinets, bookcases etc.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_gHWQiX": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/3_e943719c-8bf4-4614-9ecf-c8466e32c423.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_TpnkM4",
+        "text_block_gHWQiX"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "image_compare_Fh7NP3": {
+      "type": "image-compare",
+      "blocks": {
+        "image_PggU69": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_1567_copy.jpg"
+          }
+        },
+        "image_GNeTyE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/gc.webp"
+          }
+        }
+      },
+      "block_order": [
+        "image_PggU69",
+        "image_GNeTyE"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "fullwidth": true,
+        "slider_style": "classic",
+        "height": 600,
+        "color": "#ffffff"
+      }
+    },
+    "text_columns_Lftbj4": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_QrQLYU": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image": "shopify:\/\/shop_images\/golcoast-showroom.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Gold Coast Showroom",
+            "text": "<p><strong>P |   <\/strong><a href=\"tel:1300016131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 4 for Gold Coast)<\/strong><\/p><p><strong>E |  <\/strong><a href=\"mailto:goldcoast@stylemyhome.com.au\"><strong>goldcoast@stylemyhome.com.au<\/strong><\/a><\/p><p>129 Ferry Road Southport QLD 4215 (access via Ferry Road next to Meile building. The store is not in Brickworks.)<br\/><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p>*Free parking at back of store.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_CKFXb4": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/golcoast-showroom.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_QrQLYU",
+        "text_block_CKFXb4"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "testimonials_MGYRcd": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_ER4wJk": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Amber was amazing, energetic, and fabulous pulling the vision together for the space - we are so happy.<\/p>",
+            "author": "Charlie C",
+            "author_info": "Sydney Store"
+          }
+        },
+        "testimonial_xHyB6B": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Love shopping at the Gold Coast store, beautiful store and great service from the Vicki, Justine and Kate.<\/p>",
+            "author": "Megan O",
+            "author_info": "Gold Coast Store"
+          }
+        },
+        "testimonial_bnUfye": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>As always, the staff were extremely helpful, provided great recommendations and were a pleasure to deal with.<\/p>",
+            "author": "Steve D",
+            "author_info": "Brisbane Store"
+          }
+        },
+        "testimonial_hPUMjj": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Amazing we are so happy with our furniture it’s beautiful and the support we had along the way from Amber the  stylist was amazing. I would recommend to anyone looking to make their home a beautiful place.<\/p>",
+            "author": "Donna K",
+            "author_info": "Sydney Store"
+          }
+        },
+        "testimonial_RazRQq": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Great help from Sammi and staff. Thanks<\/p>",
+            "author": "Surrey H",
+            "author_info": "Brisbane Store"
+          }
+        },
+        "testimonial_jeGBTd": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Beautiful products and great service by the Style My Home team.<\/p>",
+            "author": "Kerryn W",
+            "author_info": "Brisbane Store"
+          }
+        },
+        "testimonial_nhr67y": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Very good service. Responsive, helpful and professional.<\/p>",
+            "author": "Tanya B",
+            "author_info": "Gold Coast Store"
+          }
+        },
+        "testimonial_CtURiy": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Customer care team was outstanding.<\/p>",
+            "author": "Angelique V",
+            "author_info": "Brisbane Store"
+          }
+        },
+        "testimonial_RLHd4c": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Beautiful shop. Friendly and helpful staff.<\/p>",
+            "author": "Sue R",
+            "author_info": "Sydney Store"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_ER4wJk",
+        "testimonial_xHyB6B",
+        "testimonial_bnUfye",
+        "testimonial_hPUMjj",
+        "testimonial_RazRQq",
+        "testimonial_jeGBTd",
+        "testimonial_nhr67y",
+        "testimonial_CtURiy",
+        "testimonial_RLHd4c"
+      ],
+      "settings": {
+        "title": "What Our Customers Have To Say About Our Showrooms",
+        "align_text": "center",
+        "round_images": true,
+        "color_scheme": "2"
+      }
+    },
+    "rich_text_z4cWac": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gmch3D": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gmch3D"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": true
+      }
+    },
+    "featured_video_etkAQJ": {
+      "type": "featured-video",
+      "settings": {
+        "title": "Sydney Showroom Tour ",
+        "video_url": "https:\/\/vimeo.com\/786764819",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "text_and_image_pipa3X",
+    "text_and_image_JPH4DW",
+    "image_compare_BGc3UM",
+    "text_and_image_3Xkd7q",
+    "text_columns_rJymBh",
+    "image_compare_Fh7NP3",
+    "text_columns_Lftbj4",
+    "testimonials_MGYRcd",
+    "rich_text_z4cWac",
+    "featured_video_etkAQJ"
+  ]
+}

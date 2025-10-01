@@ -1,0 +1,239 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_CL9zjk": {
+      "type": "background-image-text",
+      "settings": {
+        "subtitle": "",
+        "title": "Transform your Airbnb with Style My Home",
+        "text": "<p>Your one stop shop for affordable and durable furnishings<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_6940_ef0dac39-dadd-46ea-80f2-5cacea3b792e.jpg",
+        "layout": "left",
+        "height": 550,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_JzwqGt": {
+      "type": "rich-text",
+      "blocks": {
+        "text_8cfaBd": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>With the ever-increasing popularity of Airbnb's and holiday rentals available in Brisbane, it's imperative to make your listing <strong>shine brighter<\/strong> than the rest. Airbnb properties that have been styled are shown to have a higher occupancy rate as well as a higher listing price than those that weren't.<\/p>"
+          }
+        },
+        "text_QNErHk": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>When it comes to furnishing homes—whether it's your primary residence or your Airbnb—finding the perfect pieces that blend style, durability, and affordability can be a daunting task. At Style My Home, we simplify the process, offering a seamless solution to all your home furnishing needs.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_8cfaBd",
+        "text_QNErHk"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "rich_text_GM3eF4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gMxd4K": {
+          "type": "heading",
+          "settings": {
+            "title": "Why Choose Style My Home?",
+            "heading_size": "h2"
+          }
+        },
+        "text_MYTN3i": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><em><strong>Explore all the ways we can help you bring your Airbnb to life<\/strong><\/em><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gMxd4K",
+        "text_MYTN3i"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "2",
+        "divider": false
+      }
+    },
+    "text_and_image_WmFRME": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/air-bnb-property-styling-brisbane-livingroom_3b36aa0c-2a2d-4228-b534-e6cdfc6a526d.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Airbnb Expert Styling Services",
+        "heading_size": "h2",
+        "text": "<p>Our team of professional stylists is dedicated to transforming your vision into reality. Our friendly stylists will listen to your needs and aim to curate your perfect home. We handle everything from design consultation to final setup, ensuring your space looks impeccable and welcoming.  The service is affordable and even redeemable over a certain spend! If you prefer not to use the styling service we of course have a friendly team in our showrooms who can help.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_3KLPyc": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0525_1.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Comprehensive Range of Products for your Airbnb",
+        "heading_size": "h2",
+        "text": "<p>You'll find everything you need to create a beautiful and functional Airbnb so you don't have to juggle multiple companies and installs.  Our beautiful range of furniture, artwork, rugs, lighting and homewares is curated to include pieces that are not only stylish but also durable, making them perfect for everyday use and the demands of Airbnb's.  We will create an inviting atmosphere that will leave a lasting impression on your guests and keep them coming back. <\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_gUeagH": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0330.2_1f7029ad-053a-4ec0-8898-170a1c77c044.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Affordable, High-Quality & Resilient",
+        "heading_size": "h2",
+        "text": "<p>Quality should never be compromised for affordability. When furnishing your Airbnb, the balance of a finding affordable pieces that are resilient and can withstand your guests is crucial. Our products are made from high-quality materials designed to withstand the test of time, ensuring they remain beautiful and functional for years to come. We offer competitive pricing, making it easy to furnish your home stylishly without breaking the bank.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_9iEnmw": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/air-bnb-property-styling-brisbane_e2971320-125e-482f-af1a-46cae80c07ed.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Hassle-Free Delivery and Installation",
+        "heading_size": "h2",
+        "text": "<p>At Style My Home, we understand that convenience is key. Our delivery team goes above and beyond to ensure a smooth and stress-free experience. We not only deliver your furniture but can also handle the installation, unboxing and setting up each piece exactly where you want it.<\/p><p><\/p><p><\/p><p><em>Furnishing your Airbnb made easy so you can concentrate on your guests!<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "rich_text_6M6Pwt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_VgdrD3": {
+          "type": "heading",
+          "settings": {
+            "title": "We've had the pleasure of helping countless customers transform their Airbnb's into stunning retreats. One of our clients, Jane, shares her experience:",
+            "heading_size": "h2"
+          }
+        },
+        "text_mrrTLq": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><em>\"I recently purchased furniture from Style My Home to furnish my new <\/em><em><strong>Airbnb<\/strong><\/em><em> property. The process was incredibly smooth from start to finish. The styling team did an amazing job, and the delivery team was professional and efficient. My guests love the space, and I've received numerous compliments on the décor. I highly recommend Style My Home to anyone looking to furnish their home effortlessly.\"<\/em><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VgdrD3",
+        "text_mrrTLq"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "contact_form_dmwLpt": {
+      "type": "contact-form",
+      "settings": {
+        "title": "Get In Touch",
+        "heading_size": "h2",
+        "heading_position": "center",
+        "text": "<p><strong>For any enquiries, please call our Brisbane Team on 1300 016 131 (Press 3 for Brisbane) or simply complete the form below and a stylist will be in touch soon.<\/strong><\/p><p><\/p>",
+        "show_phone": false,
+        "narrow_column": true,
+        "color_scheme": "3"
+      }
+    },
+    "featured_collection_Xe6CtD": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Featured collection",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_CL9zjk",
+    "rich_text_JzwqGt",
+    "rich_text_GM3eF4",
+    "text_and_image_WmFRME",
+    "text_and_image_3KLPyc",
+    "text_and_image_gUeagH",
+    "text_and_image_9iEnmw",
+    "rich_text_6M6Pwt",
+    "contact_form_dmwLpt",
+    "featured_collection_Xe6CtD"
+  ]
+}

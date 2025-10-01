@@ -1,0 +1,78 @@
+{% # components v2.10.69 | Copyright © 2024 Archetype Themes Limited Partnership  | "Shopify Theme Store (https://www.shopify.com/legal/terms#9-additional-services)" License  %}
+{%- comment -%}
+  Renders the title tag for the current page.
+
+  Usage:
+  {% render 'page-title' %}
+{%- endcomment -%}
+
+{%- liquid
+  capture title
+    echo page_title
+
+    if current_tags
+      assign meta_tags = current_tags | join: ', ' | append: ' &ndash; '
+      echo 'labels.tagged_with' | t: tags: meta_tags
+    endif
+
+    if current_page != 1
+      echo 'labels.page_title' | t: page: current_page | prepend: ' &ndash; '
+    endif
+
+    if template == 'password'
+      echo shop.name
+    else
+      unless page_title contains shop.name
+        echo shop.name | prepend: ' &ndash; '
+      endunless
+    endif
+  endcapture
+-%}
+
+{% if template == "collection" or template == "collection.RoomvoRugs" %}
+     <title>
+      {% if current_tags %}
+        {% assign tags_names = "duckeggblue, royalblue, bluestripe, pinklinen, naturaloak, whitefurn, whitewash" | split: ", "%}
+        {% assign tags_correct_names = "Duck Egg Blue, Royal Blue, Blue Stripe, Pink, Natural Oak, Satin White, White Wash" | split: ", "%}
+        {% assign specifictag = false %}
+        {% for tags_name in tags_names %}
+         {% if current_tags contains tags_name %}
+            {% assign specifictag = true %}
+           
+            {% endif %}  
+        {% endfor %}
+        
+        {% if specifictag %}   
+          {% for tags_name in tags_names %}
+           {% if current_tags contains tags_name %}
+             {% if tags_correct_names.size > 0 %}
+              {{tags_correct_names[forloop.index0]}}  {{ collection.title | escape }}         
+             {% else %}
+                {{ item | split: '-' | uniq | join: ' ' }}
+             {% endif %}  
+           {% endif %}  
+         {% endfor %}
+        {% else %}
+     		{{ current_tags | join: " " | capitalize}}  {{ collection.title | escape }}    
+        {% endif %}
+        
+  	  {% else %}
+        
+    	{{ page_title | escape }} 
+       
+ 	  {% endif %}  
+     </title>
+  {% else %}
+       
+    {%- comment smartseo_integration_begin_meta_data -%}<title>
+      {{ page_title }}{% if current_tags %}{% assign meta_tags = current_tags | join: ', ' %} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags }}{% endif %}{% if current_page != 1 %} &ndash; {{ 'general.meta.page' | t: page: current_page }}{% endif %}{% unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}
+   </title>{%- endcomment smartseo_integration_end_meta_data -%}
+  {% endif %}
+
+
+   {% if template == 'product' %}
+    <title>
+      Buy Hamptons {{ page_title }}
+    </title>
+    {% endif %}
+<title>{{ title }}</title>

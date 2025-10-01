@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Bobbin Range",
+        "text": "<p><em>Where Heritage Meets Modern Living<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_0932_56ecb0ca-7a49-44a7-b17b-ae96f6528b13.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "Blending the refined elegance of Hamptons style with the warmth of modern farmhouse living, our Bobbin Range introduces texture, charm, and timeless detail into any interior. Characterised by its signature spool-turned legs, this collection offers a fresh interpretation of traditional craftsmanship—perfectly suited to relaxed coastal or country-inspired spaces."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0164_0d99093a-3e33-4ff9-9309-563b47ef19ee.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_6845_91fa9d12-f333-4313-a890-f1c2cbea9c74.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Classic Bobbin Design for Modern Living",
+        "heading_size": "h2",
+        "text": "<p>The bobbin style traces its roots to 17th-century Jacobean England, where skilled woodturners used lathes to carve symmetrical, rounded shapes—resembling beads or spools—into timber furniture. Known as <strong>bobbin turning<\/strong>, this decorative technique became a hallmark of folk and cottage furniture across England and northern Europe, celebrated for its artisanal appeal.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/image_5eb0ef8e-0d4c-44af-959b-ff080dfbea62.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_7358.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p>Today, the bobbin design has seen a resurgence, embraced in Hamptons, farmhouse, and coastal interiors for its playful texture, handcrafted character, and nostalgic charm. Crafted from American Oak and Birchwood, multiple pieces in this range are available in Satin White or Whitewash Oak.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "bobbin-range-1",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "bobbin-linen-and-oak-armchair",
+            "vertical": 12,
+            "horizontal": 70
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "milla-round-side-table",
+            "vertical": 34,
+            "horizontal": 61
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "manhattan-transitional-rectangle-rug-blue",
+            "vertical": 77,
+            "horizontal": 86
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/3_199a8ea3-48a5-40f4-8b1c-aa26811ab68a.png",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_7276.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Bobbin Bedside Table - <\/strong>Compact and functional, featuring one drawer and a shelf—designed to bring softness and texture beside the bed. This bedside will instantly bring character and whimsical appeal to your bedroom.<\/p><p><strong>Bobbin Armchair - <\/strong>A coastal classic reimagined. This is a medium sized armchair that offers great comfort. It has padded arms for extra cosiness. With its beautifully detailed bobbin frame, this armchair is available in both timber finishes (satin white and whitewash oak) finishes and upholstered in your choice of our signature linens.<\/p><p><strong>Bobbin Ottoman –<\/strong> Pair it with the matching Bobbin Armchair for added comfort and laid-back luxury.<br\/><\/p><p><strong>Bobbin Console Tables - <\/strong>Three charming and versatile options to suit every space;<br\/><strong>Small Console<\/strong> – Curved front with one drawer and a shelf, ideal for compact entries or living spaces.<br\/><strong>Medium Console with Shelf<\/strong> – Also curved, with an open base for light, breezy styling. This is in our new affordable range with an enticing price point.<br\/><strong>Medium Console with 2 Drawers + Shelf<\/strong> – A rectangular shape, perfect for more structured storage and display.<\/p><p><strong>Bobbin Floor Lamp - <\/strong>Complete the look with our Bobbin Floor Lamp in crisp White, featuring the same elegant turned design and a classic white shade—an eye catching statement in any room.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/23_926872f8-d5d4-4478-a1e7-9574e87e06a6.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Bobbin?",
+        "heading_size": "h2",
+        "text": "<p><strong>Timeless Design with Heritage Appeal - <\/strong>Inspired by 17th-century craftsmanship, the bobbin-turned detailing brings historical charm and artisanal character to your space—perfect for those who appreciate classic style with a story.<\/p><p><strong>Statement Pieces That Still Feel Subtle - <\/strong>The bobbin details make a quiet statement, adding interest and charm without dominating your room—ideal for those who love thoughtful design.<\/p><p><strong>Built to Last with Quality Materials - <\/strong>Each piece is crafted with care using durable materials and traditional joinery techniques, ensuring strength, stability, and long-term enjoyment.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_1754_copy.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available in oak or satin white",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_8115.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Consistent round brass knobs across the range",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/2_2edbaf37-a279-4523-bee6-572f137e9afc.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "A Fresh Take on Traditional Craftsmanship",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the Bobbin Collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/blogbobbin-range-hamptons-farmhouse-style",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/Productsforweb-IP_33522fa8-d94d-4299-8203-06a966e0b580.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

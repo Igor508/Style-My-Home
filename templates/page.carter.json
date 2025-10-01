@@ -1,0 +1,336 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Carter Range",
+        "text": "<p><em>Refined Comfort Meets Coastal Charm<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_6606-2_1.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "The Carter Range is a timeless range of cross-back dining chairs and kitchen stools that effortlessly blend coastal elegance with everyday functionality. Inspired by classic French bistro design and reimagined for modern Hamptons-style interiors, each piece is handcrafted from solid oak and finished with a softly padded linen seat for added comfort."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_9680.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_0712.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Built for Everyday Living",
+        "heading_size": "h2",
+        "text": "<p>The <strong>signature cross-back frame<\/strong> not only provides ergonomic support but also brings a refined, relaxed charm to any dining or kitchen space. Available in a Natural Oak or Satin white frame paired with your choice of family friendly rattan or beautifully upholstered linen in a variety of colours.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6985.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_0783.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "A Seamless Fit in Any Home",
+        "heading_size": "h2",
+        "text": "<p>Whether it’s long lunches or casual breakfasts at the kitchen bench, the Carter range is designed to be both <strong>durable and comfortable<\/strong>. The supportive cross-back frame and padded seat make these pieces ideal for daily use, while the lightweight frame allows for easy movement and flexibility around your home.<br\/><br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "carter-range-1",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_7KUDUY": {
+          "type": "product",
+          "settings": {
+            "featured_product": "kensington-parquetry-natural-oak-dining-table",
+            "vertical": 70,
+            "horizontal": 47
+          }
+        },
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "carter-cross-back-chair-with-linen-seat",
+            "vertical": 79,
+            "horizontal": 75
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "wave-break-canvas-in-antique-silver-frame",
+            "vertical": 47,
+            "horizontal": 83
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "leopold-upholstered-linen-dining-chair",
+            "vertical": 62,
+            "horizontal": 29
+          }
+        }
+      },
+      "block_order": [
+        "product_7KUDUY",
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_6571.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/6_67e2dc5f-9159-4135-8151-0d387bc582ae.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Carter Cross-back Chair with Linen Seat - <\/strong>Handcrafted from solid Birchwood with a  padded linen seat. Available in satin white or natural oak frame with your choice of duck egg blue or oatmeal linen seat.<\/p><p><strong>Carter Cross-back Chair with Rattan Seat - <\/strong>Traditional cross-back design with a woven rattan seat, adding natural texture and warmth to your dining space. Crafted from solid birchwood, it's available in satin white or natural oak finishes.<\/p><p><strong>Carter Cross-back Kitchen Stool with Linen Seat - <\/strong>A versatile kitchen stool featuring the signature cross-back design, available in satin white or natural oak finishes with linen seat.<\/p><p><strong>Carter Rattan Cross-back Kitchen Stool - <\/strong>This stool offers a relaxed coastal vibe with its cross-back design and woven rattan seat.<\/p><p><strong>Carter Round Rattan Stool - <\/strong><br\/>A compact, backless stool with a solid oak frame and woven rattan seat. Available in satin white or natural oak.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_9675.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Carter?",
+        "heading_size": "h2",
+        "text": "<p><strong>Durable options which are great for busy households - <\/strong>Our rattan cross backs are essentially risk free. So you can buy with young kids, holiday houses without the worry of staining linen.<\/p><p><strong>Space efficient - <\/strong>A cross back chair is a great option as its comfortable without taking up too much room. This makes it a great choice for smaller spaces. <\/p><p><strong>More affordable - <\/strong>Furnishing a dining room can be costly, especially when you need 6–8 chairs. Cross-back chairs offer a stylish, budget-friendly alternative—often half the price of fully upholstered options. For a luxe look without the full cost, consider using upholstered chairs like the Leopold at the heads of the table.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_4581.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available with a  Family Friendly Rattan Seat",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_4573.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Made from 100% Linen in Duck Egg Blue or Oatmeal",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_9683.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Your Choice of Natural Oak or Satin White Frame",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the Carter Collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/why-are-cross-back-chairs-and-stools-so-popular",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_7154_86c8b6c1-6801-4844-b065-9067e8cac897.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

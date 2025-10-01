@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Plantation Range",
+        "text": "<p><em>From Hamptons to the Tropics – One Range, Endless Style<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_6880.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "Introducing the Plantation Range—a thoughtfully curated collection that captures the relaxed elegance of tropical living with a nod to classic British Colonial design. Whether you're styling a breezy coastal retreat or creating that year-round “holiday at home” atmosphere, this range sets the tone for serene, stylish interiors. Crafted from Birchwood and American oak for enduring quality and lasting beauty."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0781.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_0779-2.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Louvred Doors: The Signature Design Detail of the Range",
+        "heading_size": "h2",
+        "text": "<p><br\/>At the heart of the Plantation range is its signature feature: <strong>louvre doors<\/strong>, inspired by traditional plantation shutters. These add architectural interest, light texture, and that unmistakable coastal charm. The Plantation Range offers versatile pieces for every room, all designed to blend seamlessly into a variety of interior styles.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Untitleddesign-2024-07-26T124953.340.png",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/4_5b6892cb-7ba3-4fed-8c8d-4511021fa493.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p><br\/>Beyond their practicality, louvred doors have long introduced subtle texture and architectural interest to interiors—bringing a layered look that is both relaxed and refined. Today, they remain a timeless design element, symbolising breezy sophistication and the enduring appeal of indoor-outdoor living. <\/p><p>This collection embraces that legacy, offering a beautifully adaptable range that feels equally at home in coastal, Hamptons, tropical, or transitional spaces. To complete the look, style with curated accessories such as rattan lighting, botanical prints, carved accents, and soft linen textures—each one adding warmth, depth, and a touch of laid-back luxury to your space.<br\/><br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "plantation",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "plantation-louvre-buffet",
+            "vertical": 75,
+            "horizontal": 44
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "positano-round-white-fibre-clay-planter",
+            "vertical": 78,
+            "horizontal": 90
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "vintage-clam-shell",
+            "vertical": 60,
+            "horizontal": 31
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_1825_copy_5dc14714-0186-4d6b-b261-5be0a65021be.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/ADDISON_3_58223723-b82c-4880-8275-80787dd172eb.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Bedside Table<\/strong>– Elegant yet functional, tying your bedroom into the plantation aesthetic.<\/p><p><strong>Entertainment Unit<\/strong> – Relaxed living combined with ample storage, this unit has an open middle section and 2 cupboard doors<\/p><p><strong>Small Buffet<\/strong>– Perfect for more compact spaces.<\/p><p><strong>Large Buffets<\/strong> – Available in two sizes:<br\/><strong>1.8m Buffet with Feet<\/strong> – Offering both drawers and cupboard storage this is a very popular choice. This is also used as an entertainment unit. <br\/><strong>2m Floor standing Buffet<\/strong>–  Solid and grounded with generous storage.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_3784.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Plantation?",
+        "heading_size": "h2",
+        "text": "<p><strong>Effortless Coastal Charm - <\/strong>With its louvred door detailing and relaxed styling, the Plantation Range instantly evokes the light, breezy feel of coastal living—perfect for creating serene interiors that feel like a year-round escape.<\/p><p><strong>Seamless Integration - <\/strong>Whether you're refreshing a single room or furnishing an entire home, this range integrates effortlessly with a wide range of colour schemes and décor styles—from modern coastal to traditional Hamptons.<\/p><p><strong>Inspired by Heritage, Made for Today - <\/strong>Drawing on the elegance of plantation-style homes and tropical estates, this collection brings a sense of calm, structure, and sophistication—modernised for today’s relaxed lifestyles.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_5373_ac7e0133-0eff-4e9b-a564-afb6d96d1bed.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available in oak or satin white",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_2716.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Consistent round brass knobs across the range",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_3786.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Drawers on smooth metal runners",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the Plantation collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/plantation-range-spotlight",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_2713.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

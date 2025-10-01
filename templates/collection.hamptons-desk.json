@@ -1,0 +1,263 @@
+{
+  "sections": {
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "15% Off Storewide",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "\/* Universal override for your specific section *\/[id*=\"promo-grid\"] *,[class*=\"promo\"] *,[class*=\"banner\"] *,[class*=\"card\"] * {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": false,
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_TKMWQG": {
+          "type": "question",
+          "settings": {
+            "title": "How do I choose the right size desk for my home office?",
+            "text": "<p>Pick a desk that fits your workspace and holds your essentials. Ideally it should be wide enough for your computer and papers, plus legroom underneath. Our Hamptons office desks are versatile, they work well in both compact nooks and larger rooms. Measure carefully so the desk doesn’t crowd the space; a good guideline is around 120-150cm width for a comfortable setup.<\/p>"
+          }
+        },
+        "question_kEXQ7P": {
+          "type": "question",
+          "settings": {
+            "title": "What features should I look for in a desk?",
+            "text": "<p>Look for practical features like drawers or shelves to keep things tidy, and a cable hole or tray for managing wires. A well-designed Hamptons desk often includes slim storage or a clean open base for more legroom. These details add function (hiding cords, storing stationery) while preserving the desk’s streamlined, elegant look.<\/p>"
+          }
+        },
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "What style are Hamptons office desks?",
+            "text": "<p>Hamptons office desks usually have clean lines and classic details, often in light wood or painted finishes. They combine a bright, airy appearance with sturdy craftsmanship. The result is a polished, coastal feel in your workspace that stays practical for everyday use.<\/p>"
+          }
+        },
+        "question_tKTN8Q": {
+          "type": "question",
+          "settings": {
+            "title": "Do Style My Home desks come in different sizes?",
+            "text": "<p>Yes. Our desk collection ranges from medium-sized options like the South Beach (140cm) and Shaker (150cm) to larger executive desks like the Nicholas (180cm). Whether you're furnishing a guest bedroom or a full home office, there’s a desk to suit.<\/p><p><\/p>"
+          }
+        },
+        "question_T6Eitp": {
+          "type": "question",
+          "settings": {
+            "title": "What’s the most popular desk for a larger space or reception desk?",
+            "text": "<p>Our Nicholas Desk is a customer favourite for larger office spaces or reception desks. At 180cm wide, it features six drawers and a central top drawer, offering generous storage in a timeless silhouette. The back of the desk has elegant moulding, so it can be turned around to use as a reception desk. <\/p><p>Before buying this piece, please check if you have stairs, or narrow entrances or small lifts.<\/p>"
+          }
+        },
+        "question_dMcXKU": {
+          "type": "question",
+          "settings": {
+            "title": "What finishes are your desks available in?",
+            "text": "<p>Depending on the model, our desks are available in satin white, whitewash oak, black, and rustic black. Each finish complements a range of interior styles—not just Hamptons.<\/p>"
+          }
+        },
+        "question_C8tHqJ": {
+          "type": "question",
+          "settings": {
+            "title": "Why do we use dark brass knobs on all furniture?",
+            "text": "<p>At Style My Home, we finish all of our furniture with dark brass knobs—and that’s no accident. After years of design trials and customer feedback, we’ve found that dark brass is the most timeless and versatile hardware finish for Hamptons interiors and in fact any interiors whether the design aesthtic is modern, traditional, industrial or farmhouse..<\/p><p>Here’s why we love it:<\/p><ul><li> <strong>It looks more expensive.<\/strong> Dark brass instantly adds a touch of understated luxury and depth. Compared to brighter finishes like chrome or silver, it gives furniture a refined, high-end look without feeling flashy.<\/li><li><strong>It won’t date.<\/strong> Hardware trends come and go, but we believe dark brass remains a classic. We’ve tested other finishes like brushed silver and nickel, but over time, they’ve proven less enduring in both style and durability. Sticking with dark brass helps ensure your furniture stays elegant and current for years to come.<\/li><li> <strong>It works with everything.<\/strong> Whether your furniture is painted white, black, or in a timber finish, dark brass complements a wide variety of colour palettes and decorating styles—from traditional Hamptons to modern farmhouse.<\/li><\/ul><p>In short, we’ve learned that keeping hardware simple and timeless is key to creating pieces that never go out of style. That’s why dark brass is our go-to finish across our entire range.<\/p>"
+          }
+        },
+        "question_G6hmdh": {
+          "type": "question",
+          "settings": {
+            "title": "Do Style My Home desks suit homes that aren’t Hamptons style?",
+            "text": "<p>Yes! While we’re known for our Hamptons look, our desks’ classic lines and neutral finishes mean they work beautifully in modern, coastal, farmhouse, or even french provincial homes.<\/p><p><strong>Choose classic. Choose forever.<\/strong><\/p>"
+          }
+        },
+        "question_PrQ4w8": {
+          "type": "question",
+          "settings": {
+            "title": "What’s the best white or black paint finish for Hamptons-style furniture?",
+            "text": "<p>When choosing white or black painted furniture, the finish matters just as much as the colour—especially in high-use pieces like bedside tables, cabinets or consoles.<\/p><p>At Style My Home, our <strong>satin white finish<\/strong> is a standout for several important reasons:<\/p><ul><li><strong>It’s easy to clean.<\/strong> Unlike many rustic or chalky white finishes on the market, which are porous and prone to staining, our satin white has a soft sheen that resists dirt and wipes clean with ease—perfect for family homes or high-traffic areas.<\/li><li> <strong>It looks crisp and timeless.<\/strong> We’ve invested years of research into developing the ideal white for Hamptons-style interiors—<strong>not too stark, not too creamy<\/strong>. The result is a classic, crisp white that pairs beautifully with natural textures, oak accents, and soft blues.<\/li><li> <strong>Prefer black? <\/strong>Because a desk is a high traffic area, we have opted to get the Nicholas desk made in rustic black finish which doesn't show finger marks.<strong> <\/strong><\/li><\/ul><p>So if you're looking for furniture that stays fresh and refined for years to come, a satin white paint finish is the superior choice—and one of the small details that makes Style My Home furniture truly exceptional.<\/p>"
+          }
+        },
+        "question_9KT6pM": {
+          "type": "question",
+          "settings": {
+            "title": "Why does our furniture use metal runners on the drawers?",
+            "text": "<p>At Style My Home, we've extensively trialed both metal and wooden runners across our bedside table designs to ensure we offer the best balance of style, functionality, and durability.<\/p><p>While wooden runners may appear more traditional, <strong>metal runners are significantly more practical for everyday use<\/strong>. Here's why:<\/p><ul><li>✅ <strong>Smooth Glide:<\/strong> Metal runners allow drawers to open and close more easily and consistently—no sticking, even in humid climates.<\/li><li>✅ <strong>Longer Lasting:<\/strong> They maintain their structure better over time, while wooden runners may warp, swell, or deteriorate with use or changes in temperature.<\/li><li>✅ <strong>Higher Weight Capacity:<\/strong> Metal runners are sturdier and better equipped to handle heavier items without sagging or catching.<\/li><li>✅ <strong>Better Alignment:<\/strong> Metal tracks reduce the risk of drawers becoming misaligned, helping maintain that polished Hamptons look for years to come.<\/li><\/ul><p>Ultimately, while we love the charm of timber, metal runners offer a superior user experience—which is why we’ve incorporated them into most of our current bedside designs.<\/p>"
+          }
+        },
+        "question_eMMerX": {
+          "type": "question",
+          "settings": {
+            "title": "Are you interested in your furniture but cant travel to a showroom?",
+            "text": "<p>No problem! If you can’t make it to one of our showrooms, we offer <strong>virtual consultations via FaceTime<\/strong> with one of our friendly team members. You’ll be able to see the finish, colour, and texture of our products up close—from the comfort of your home. Simply email <a href=\"mailto:hello@stylemyhome.com.au\">hello@stylemyhome.com.au<\/a> or call one of our showrooms and we will arrange.<\/p><h3>Want even more personalised styling help?<\/h3><p>We find that whilst most of our clients know what look they are aiming for, they are unsure just how to get there. We also offer a <strong>professional and affordable Interior Styling Service<\/strong>, led by our qualified designers.<br\/>Choose from:<\/p><ul><li><strong>In-home Styling<\/strong> (Brisbane, Gold Coast & Sydney)<\/li><li><strong>E-Styling<\/strong> (available Australia-wide via Zoom)<\/li><\/ul><p>Our team helps you:<\/p><ul><li>Choose the right pieces and proportions<\/li><li>Create cohesive Hamptons-inspired spaces<\/li><li>Avoid costly styling mistakes<\/li><\/ul><p> From mood boards to delivery and install, we take care of every step.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_TKMWQG",
+        "question_kEXQ7P",
+        "question_zdUtNV",
+        "question_tKTN8Q",
+        "question_T6Eitp",
+        "question_dMcXKU",
+        "question_C8tHqJ",
+        "question_G6hmdh",
+        "question_PrQ4w8",
+        "question_9KT6pM",
+        "question_eMMerX"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    }
+  },
+  "order": [
+    "promo-grid",
+    "collection-header",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "recently-viewed",
+    "faq_69MH7c"
+  ]
+}

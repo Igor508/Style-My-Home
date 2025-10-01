@@ -1,0 +1,156 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_EbGDjz": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FQmL8b": {
+          "type": "heading",
+          "settings": {
+            "title": "Get in touch",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FQmL8b"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_with_icons_ELgpBx": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_wrtWWU": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Sydney Showroom",
+            "text": "<p><strong>P | <\/strong><a href=\"tel:1300%20016%20131\"><strong>1300 016 131<\/strong><\/a><strong>(Press 2 for Sydney)<\/strong><\/p><p><strong>E |  <\/strong><a href=\"mailto:hello@stylemyhome.com.au\"><strong>hello@stylemyhome.com.au<\/strong><\/a><\/p><p>596 Willoughby Road (Corner of Julian St)<br\/>Willoughby NSW 2068<\/p><p>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p><em>*Limited undercover parking available under showroom - access via Julian St<\/em><\/p>"
+          }
+        },
+        "text_block_x7Mdwh": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Brisbane Showroom ",
+            "text": "<p><strong>P |  <\/strong><a href=\"tel:1300%20016%20131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 3 for Brisbane)<br\/>E |  <\/strong><a href=\"mailto:brisbane@stylemyhome.com.au\"><strong>brisbane@stylemyhome.com.au<\/strong><\/a><\/p><p>211 Lavarack Ave, Eagle Farm 4009<br\/>Access via Holt Street <br\/><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p>*Free parking available on site<\/p>"
+          }
+        },
+        "text_block_YQKj6x": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Gold Coast Showroom",
+            "text": "<p><strong>P |  <\/strong><a href=\"tel:1300%20016%20131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 4 for Gold Coast)<br\/>E |  <\/strong><a href=\"mailto:goldcoast@stylemyhome.com.au\"><strong>goldcoast@stylemyhome.com.au<\/strong><\/a>.<\/p><p><br\/>*129 Ferry Road<br\/>Southport QLD 4215<\/p><p>Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p>"
+          }
+        },
+        "text_block_gyhhGY": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Sydney Warehouse (Booked Pick Ups Only)",
+            "text": "<p><strong>Open: 10am - 4pm Monday to Friday<\/strong><\/p><p><strong>P |  <\/strong><a href=\"tel:1300%20016%20131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 2)<br\/>E |  <\/strong><a href=\"mailto:hello@stylemyhome.com.au\"><strong>hello@stylemyhome.com.au<\/strong><\/a><\/p><p>Underneath showroom<br\/>596 Willoughby Road (Access via Julian St)<br\/>Willoughby NSW 2068<\/p>"
+          }
+        },
+        "text_block_xN9xFQ": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Brisbane Warehouse (Booked Pick Ups Only)",
+            "text": "<p><strong>Open: 10am - 2pm Weekdays by appointment<br\/>Clearance room at warehouse open Wednesdays 10am - 2pm.<\/strong><\/p><p><strong>P |  <\/strong><a href=\"tel:1300%20016%20131\"><strong>1300 016 131<\/strong><\/a><strong> (Press 3 for Brisbane)<br\/>E |  <\/strong><a href=\"mailto:brisbane@stylemyhome.com.au\"><strong>brisbane@stylemyhome.com.au<\/strong><\/a><\/p><p>211 Lavarack Ave, Eagle Farm 4009<\/p><p>Access via Holt Street<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_wrtWWU",
+        "text_block_x7Mdwh",
+        "text_block_YQKj6x",
+        "text_block_gyhhGY",
+        "text_block_xN9xFQ"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#000000",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><em><strong>*Please note we reserve the right to refuse unscheduled pick ups, pick ups with unsuitable vehicles or for bulky items where not enough people are there to help our team.  You may be expected to help load the item in your vehicle to prevent damage to your vehicle.  Style My Home do not dispose of any boxes or packaging should you wish your items to be removed from the packaging at time of pick up.<\/strong><\/em><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text"
+      ],
+      "custom_css": [
+        "p {color: red;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "rich_text_bUmTxB": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ApHQjp": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>To REPORT DAMAGE Please submit a Damage Claim Form online:<\/strong><\/p><p>This form is reviewed by our quality team who are located outside of our Showrooms.<\/p><p><a href=\"https:\/\/www.stylemyhome.com.au\/pages\/damage\"><strong>DAMAGE CLAIM FORM<\/strong><\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_ApHQjp"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "text": "<h1>Contact Us<\/h1>",
+        "show_phone": false,
+        "narrow_column": true,
+        "color_scheme": "1"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_EbGDjz",
+    "text_with_icons_ELgpBx",
+    "rich-text",
+    "rich_text_bUmTxB",
+    "form"
+  ]
+}

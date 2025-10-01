@@ -1,0 +1,88 @@
+<!-- Custom Metadata on Tag Pages -->
+<!-- Supports up to 2 tags per page -->
+<!-- All custom data is located on addition-metadata.liquid snippet -->
+<!-- This code should be put on the first line of theme.liquid  -->
+<!-- Custom Data: URL, Canonical, Page Title, Page Description, H1, Robot  -->
+{%- comment -%} 
+	If this page is one of the target pages listed on snippet file: additional-metadata.liquid,
+	use the shortcodes below, whatever metas to show.
+
+	Shortcodes: thispageURL
+				thispageCanonical
+				thispageTitle
+				thispagePageDescription	 <!-- Current Page Category Page Description -->
+				thispageDescription		 <!-- Current Page Meta Description -->
+				thispageH1
+				thispageKeywords		 <!-- Current Page Meta Keywords -->
+				thispageRobot
+				page_H1 		 <!-- Current Page H1 -->
+				canonicalFullURL <!-- Current Page Link Canonical URL -->
+
+{%- endcomment -%}
+
+<!-- Get Metadata -->
+{%- include 'addition-metadata' -%}
+
+<!-- Tag counter -->
+{%- assign countTag = 0 -%}
+{%- for tag in current_tags -%}
+	{%- assign countTag = countTag | plus: 1 -%}
+{%- endfor -%}
+
+<!-- Get Collections & Tags metadata -->
+
+{%- assign tagname = current_tags -%}
+{%- if countTag == 1 -%}
+	{%- capture urlname -%}{{ collection.url | remove: "/collections/" }}{{ tagname[0] | downcase | handleize }}{%- endcapture -%}
+{%- else -%}
+	{%- capture urlname -%}{{ collection.url | remove: "/collections/" }}{{ tagname[1] | downcase | handleize }}{{ tagname[0] | downcase | handleize }}{%- endcapture -%}
+{%- endif -%}
+
+<!-- Initialise Shortcodes -->
+{%- for temphandle in urlsArray -%}
+	{%- assign temphandle2 = temphandle | replace:'/','' -%}
+	{%- assign handle = temphandle2 | replace:'+','' -%}
+	{%- if urlname == handle -%}
+		<!-- Get all meta types -->			
+		{%- assign thispageURL = urlsArray[forloop.index0] -%}
+		{%- assign thispageCanonical = canonicalsArray[forloop.index0] -%}
+		{%- assign thispageTitle = titlesArray[forloop.index0] -%}
+		{%- assign thispageDescription = descriptionsArray[forloop.index0] -%}
+		{%- assign thispagePageDescription = pagedescriptionsArray[forloop.index0] -%}
+		{%- assign thispageKeywords = keywordsArray[forloop.index0] -%}
+		{%- assign thispageH1 = h1sArray[forloop.index0] -%}
+		{%- assign thispageRobot = robotsArray[forloop.index0] -%}
+	{%- endif -%}
+{%- endfor -%}
+
+<!-- Initialise H1 Tag  -->
+{%- if current_tags -%} <!-- If page is a Tag page -->
+	{%- if countTag <= 2 -%} <!-- If URL only has 2 Tags or less -->
+		{%- if thispageH1 -%} <!-- If H1 custom field for tag page is not empty -->
+			{%- assign page_H1 = thispageH1 -%}
+		{%- else -%} <!-- If H1 custom field for tag page is empty -->
+			{%- assign page_H1 = collection.title -%}
+		{%- endif -%}
+	{%- else -%} <!-- If URL has more than 2 Tags -->
+		<!-- Original Page Title -->
+		{%- assign page_H1 = page_title -%}
+	{%- endif -%}
+{%- elsif template == 'page' -%} <!-- If Custom Pages / Blogs -->
+	<!-- Original Page Title -->
+	{%- assign page_H1 = page_title -%}
+{%- elsif collection.handle == null -%} <!-- If Brand Pages -->
+	<!-- Original Page Title -->
+	{%- assign page_H1 = page_title -%}
+{%- else -%} <!-- Collection pages -->
+	{%- if thispageH1 -%} <!-- If H1 custom field for collection page is not empty -->
+		{%- assign page_H1 = thispageH1 -%}
+	{%- else -%} <!-- If H1 custom field for collection page is empty -->
+		<!-- Original Page Title -->
+		{%- assign page_H1 = collection.title -%}
+    {%- endif -%}
+{%- endif -%}
+
+<!-- Initialise Link Canonical -->
+{%- if thispageCanonical -%} <!-- If page has a Custom Canonical URL -->
+	{%- capture canonicalFullURL -%}https://www.stylemyhome.com.au/collections/{{ thispageCanonical }}{%- endcapture -%}
+{%- endif -%}

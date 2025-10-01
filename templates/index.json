@@ -1,0 +1,1059 @@
+{
+  "sections": {
+    "newsletter_j8dRmn": {
+      "type": "newsletter",
+      "blocks": {
+        "title_xHKw7F": {
+          "type": "title",
+          "settings": {
+            "title": "Something Exciting is Coming!",
+            "heading_size": "h2"
+          }
+        },
+        "text_JKghLq": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Great things are blooming… Sign up today for early updates, perks and more.<\/em><\/p>"
+          }
+        },
+        "form_KDYfaE": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_xHKw7F",
+        "text_JKghLq",
+        "form_KDYfaE"
+      ],
+      "disabled": true,
+      "name": "t:labels.email_signup",
+      "settings": {
+        "color_scheme": "1",
+        "align_text": "center",
+        "image_width": "33",
+        "image_mask": "none",
+        "image_position": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_xWrjCL": {
+      "type": "slideshow",
+      "blocks": {
+        "hero_4Xewbm": {
+          "type": "hero",
+          "disabled": true,
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 70,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#ba4444",
+            "text_align": "vertical-bottom horizontal-center",
+            "image": "shopify:\/\/shop_images\/Website_Banners_-_IP-6.png",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "hero_4Xewbm"
+      ],
+      "disabled": true,
+      "name": "t:labels.hero_optional_slides",
+      "settings": {
+        "full_width": true,
+        "desktop_size": 0,
+        "mobile_size": 0,
+        "style": "arrows",
+        "autoplay": false,
+        "autoplay_speed": 7
+      }
+    },
+    "countdown_PTfXwf": {
+      "type": "countdown",
+      "blocks": {
+        "content_wA7VCN": {
+          "type": "content",
+          "settings": {
+            "heading": "Spring Sale Ends In",
+            "heading_size": "h3",
+            "text": "",
+            "content_alignment": "left"
+          }
+        },
+        "timer_BzY3GH": {
+          "type": "timer",
+          "settings": {
+            "year": "2025",
+            "month": "09",
+            "day": "30",
+            "hour": "23",
+            "minute": "59",
+            "hide_timer": true,
+            "text": ""
+          }
+        },
+        "button_zAwPGH": {
+          "type": "button",
+          "settings": {
+            "button_link": "",
+            "button": "Shop Now",
+            "button_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "content_wA7VCN",
+        "timer_BzY3GH",
+        "button_zAwPGH"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.countdown__content, .countdown__block, .countdown__text-wrapper, .countdown__heading, .countdown__richtext, .countdown__block--timer, .countdown__block--button {margin: 0 !important; padding: 0 !important; } .countdown__content {gap: 0 !important; row-gap: 0 !important; } .countdown__block--button {display: none !important; }}"
+      ],
+      "name": "t:labels.countdown",
+      "settings": {
+        "layout": "banner",
+        "full_width": true,
+        "color_scheme": "1",
+        "background_image": "shopify:\/\/shop_images\/WEBSITE_GRAPHICS_-IP_1_4443474c-80c9-4fb7-8d5b-6e78a49f1437.png",
+        "blur_image": false,
+        "overlay_color": "#42434d",
+        "overlay_opacity": 28
+      }
+    },
+    "slideshow-split": {
+      "type": "slideshow-split",
+      "blocks": {
+        "slide_4xTGed": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "top_subheading": "",
+            "title": "Enjoy 15% Off \nStorewide",
+            "title_size": 53,
+            "subheading": "Shop Online or In Store – SALE ENDS TONIGHT",
+            "link": "https:\/\/www.stylemyhome.com.au\/collections\/eofy-mirrors",
+            "link_text": "",
+            "link_2": "https:\/\/www.stylemyhome.com.au",
+            "link_text_2": "",
+            "text_position": "right",
+            "image": "shopify:\/\/shop_images\/DSC_7051_copy_2659872b-e52d-4b56-8f49-bc53ec74b426.jpg",
+            "indent_image": false,
+            "color_scheme": "1"
+          }
+        },
+        "slide_pFGiAi": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "top_subheading": "",
+            "title": "Save BIG on  Canvas Art &  Mirrors",
+            "title_size": 49,
+            "subheading": "Are your walls bare or in need of a refresh? Transform the look and feel of your home instantly with our hand- painted art and quality mirrors.",
+            "link": "https:\/\/www.stylemyhome.com.au\/collections\/eofy-mirrors",
+            "link_text": "Shop 15% off Mirrors",
+            "link_2": "https:\/\/www.stylemyhome.com.au\/collections\/eofy-sale-canvas",
+            "link_text_2": "Shop 20% off Canvas Art",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/IMG_3947_5a6f7cf1-57b3-42d9-9b57-155007480f3a.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        },
+        "slide_kX9WRc": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "Helping You Create Your Dream Home",
+            "title": "Interior Styling",
+            "title_size": 49,
+            "subheading": "Affordable In-Home & Virtual Styling Packages Available With Redeemable Service Fees. Prices start at just $99!",
+            "link": "shopify:\/\/pages\/interior-styling",
+            "link_text": "Find Out More",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/DSC_6972_e5fc494d-dd99-4f94-9527-f21932d3d45f.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        },
+        "slide-1": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "",
+            "title": "Classic Furniture For Every Home",
+            "title_size": 49,
+            "subheading": "At Style My Home, we’re known for our Hamptons-inspired furniture and homewares – but our collections are designed with versatility in mind. Crafted with classic design and superior craftsmanship, each piece is timeless and seamlessly fits a wide range of interiors – from coastal to contemporary, transitional to French provincial.",
+            "link": "https:\/\/www.stylemyhome.com.au\/",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "right",
+            "image": "shopify:\/\/shop_images\/DSC_7109_copy.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        },
+        "slide_abyCVM": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "",
+            "title": "Brand New Artwork Size | 180cm x 120cm",
+            "title_size": 46,
+            "subheading": "Available for Pre-order – Arriving Mid November",
+            "link": "https:\/\/www.stylemyhome.com.au\/collections\/hamptons-extra-large-artwork",
+            "link_text": "Discover The Collection",
+            "link_2": "shopify:\/\/blogs\/news",
+            "link_text_2": "",
+            "text_position": "right",
+            "image": "shopify:\/\/shop_images\/Website_extra_wide_1.png",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_4xTGed",
+        "slide_pFGiAi",
+        "slide_kX9WRc",
+        "slide-1",
+        "slide_abyCVM"
+      ],
+      "settings": {
+        "full_width": true,
+        "height": 550,
+        "height_mobile": 500,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collections_yDhgRk": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_ExqfCm": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "regency-collection-1",
+            "title": ""
+          }
+        },
+        "collection_8qz4Ah": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "gift-ideas-under-50",
+            "title": ""
+          }
+        },
+        "collection_LVPHpk": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "gift-ideas-under-100",
+            "title": ""
+          }
+        },
+        "collection_JxKzct": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "christmas-gifts-under-200",
+            "title": ""
+          }
+        },
+        "collection_EbPcCU": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "gift-ideas-under-300",
+            "title": ""
+          }
+        },
+        "collection_XzDxpf": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "gift-card",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_ExqfCm",
+        "collection_8qz4Ah",
+        "collection_LVPHpk",
+        "collection_JxKzct",
+        "collection_EbPcCU",
+        "collection_XzDxpf"
+      ],
+      "disabled": true,
+      "name": "t:labels.collection_list",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "center",
+        "divider": false
+      }
+    },
+    "text_with_icons_3d7LJr": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_bAAt8p": {
+          "type": "text_block",
+          "settings": {
+            "icon": "phone",
+            "title": "Can't visit one of our showrooms?",
+            "text": "<p>Discover our virtual services - where we bring our showrooms to you...<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_bAAt8p"
+      ],
+      "disabled": true,
+      "name": "t:labels.text_columns_with_386",
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 2,
+        "icon_color": "#000000",
+        "button_label": "Virtual Services",
+        "button_link": "https:\/\/www.stylemyhome.com.au\/pages\/virtual-services",
+        "divider": false
+      }
+    },
+    "featured_collections_RMcpBc": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_7C8Cmy": {
+          "type": "collection",
+          "settings": {
+            "collection": "hamptons-bedroom-furniture",
+            "title": "Bedroom"
+          }
+        },
+        "collection_P9x6tL": {
+          "type": "collection",
+          "settings": {
+            "collection": "hamptons-dining-room-furniture",
+            "title": "Dining Room"
+          }
+        },
+        "collection_wzUFeG": {
+          "type": "collection",
+          "settings": {
+            "collection": "hamptons-living-room-furniture",
+            "title": "Living Room"
+          }
+        },
+        "collection_mDN9dx": {
+          "type": "collection",
+          "settings": {
+            "collection": "office",
+            "title": "Office"
+          }
+        },
+        "collection_XUTppT": {
+          "type": "collection",
+          "settings": {
+            "collection": "hamptons-homewares",
+            "title": "Homewares"
+          }
+        },
+        "collection_LEHrgB": {
+          "type": "collection",
+          "settings": {
+            "collection": "hamptons-outdoor-furniture",
+            "title": "Outdoor"
+          }
+        },
+        "collection_n8aqAd": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "hamptons-canvas-artwork",
+            "title": "Handpainted"
+          }
+        }
+      },
+      "block_order": [
+        "collection_7C8Cmy",
+        "collection_P9x6tL",
+        "collection_wzUFeG",
+        "collection_mDN9dx",
+        "collection_XUTppT",
+        "collection_LEHrgB",
+        "collection_n8aqAd"
+      ],
+      "custom_css": [
+        "{padding-top: 0px; padding-bottom: 0px;}"
+      ],
+      "settings": {
+        "title": "Popular categories",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "divider": false
+      }
+    },
+    "featured-collection": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Bestselling Furniture for your Hampton's Home",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "bestselling-furniture-23",
+        "count": 5,
+        "products_per_row": 5,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "slideshow_split_AXym46": {
+      "type": "slideshow-split",
+      "blocks": {
+        "slide_m8YRNy": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "",
+            "title": "Engage an Interior Stylist",
+            "title_size": 45,
+            "subheading": "Affordable In-Home & Virtual Styling Packages Available With Redeemable Service Fees. Prices start at just $99.",
+            "link": "shopify:\/\/pages\/interior-styling",
+            "link_text": "Find Out More",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "right",
+            "image": "shopify:\/\/shop_images\/DSC_0981.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_m8YRNy"
+      ],
+      "custom_css": [
+        "{margin-bottom: 40px;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "height": 550,
+        "height_mobile": 550,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "hotspots": {
+      "type": "hotspots",
+      "blocks": {
+        "block-2": {
+          "type": "product",
+          "settings": {
+            "featured_product": "april-luxury-upholstered-dining-chair",
+            "vertical": 65,
+            "horizontal": 31
+          }
+        },
+        "block-1": {
+          "type": "product",
+          "settings": {
+            "featured_product": "hannah-parquetry-round-table-with-white-base",
+            "vertical": 49,
+            "horizontal": 53
+          }
+        },
+        "block-3": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "featured_product": "zelda-silver-grey-round-rug",
+            "vertical": 90,
+            "horizontal": 66
+          }
+        },
+        "product_nHcirc": {
+          "type": "product",
+          "settings": {
+            "featured_product": "petra-medium-console-table",
+            "vertical": 39,
+            "horizontal": 10
+          }
+        }
+      },
+      "block_order": [
+        "block-2",
+        "block-1",
+        "block-3",
+        "product_nHcirc"
+      ],
+      "custom_css": [
+        "{padding-top: 0px; padding-bottom: 20px;}"
+      ],
+      "settings": {
+        "title": "Shop the look",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/newfurniture_8dcf46ed-524d-4028-b1b9-d12c711c37c5.png",
+        "indent_image": false,
+        "image_position": "right",
+        "hotspot_style": "bag",
+        "hotspot_color": "#ffffff"
+      }
+    },
+    "slideshow-split2": {
+      "type": "slideshow-split",
+      "blocks": {
+        "slide_K4mfRU": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "",
+            "title": "Transform Your Home With Art",
+            "title_size": 40,
+            "subheading": "Our canvas artworks are 70% hand-painted and designed in-house, making each piece truly unique. Lightweight and easy to hang, they offer an affordable way to transform your home with style and personality.",
+            "link": "https:\/\/www.stylemyhome.com.au\/collections\/hamptons-canvas-artwork",
+            "link_text": "Shop Now",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "right",
+            "image": "shopify:\/\/shop_images\/DSC_0525_8f5ebb2c-9122-496a-b522-60ea546d4ed0.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        },
+        "slideshow-split2-0": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "",
+            "title": "Coastal Artwork, Refined for Modern Hamptons Living",
+            "title_size": 40,
+            "subheading": "Our canvas artworks are 70% hand-painted and designed in-house, making each piece truly unique. Lightweight and easy to hang, they offer an affordable way to transform your home with style and personality.",
+            "link": "https:\/\/www.stylemyhome.com.au\/collections\/hamptons-canvas-artwork",
+            "link_text": "SHOP NOW",
+            "link_2": "shopify:\/\/collections\/hamptons-artwork",
+            "link_text_2": "",
+            "text_position": "right",
+            "image": "shopify:\/\/shop_images\/DSC_3917_copy_fea30a1e-e0f8-472d-9fdb-c44bc10dd219.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_K4mfRU",
+        "slideshow-split2-0"
+      ],
+      "custom_css": [],
+      "settings": {
+        "full_width": true,
+        "height": 550,
+        "height_mobile": 550,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 8
+      }
+    },
+    "featured-collection3": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Discover Hamptons Art",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "hamptons-artwork",
+        "count": 8,
+        "products_per_row": 4,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": true
+      }
+    },
+    "slideshow_split_zFfbqe": {
+      "type": "slideshow-split",
+      "blocks": {
+        "slide_3iJYAU": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "",
+            "title": "Rugs Made for Real Life",
+            "title_size": 45,
+            "subheading": "Our rugs are affordable, durable and on trend for your Hamptons home",
+            "link": "https:\/\/www.stylemyhome.com.au\/collections\/hamptons-inspired-rugs",
+            "link_text": "Shop Rugs",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/DSC_3357_copy.jpg",
+            "indent_image": false,
+            "color_scheme": "3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_3iJYAU"
+      ],
+      "settings": {
+        "full_width": true,
+        "height": 550,
+        "height_mobile": 550,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_TRxTE9": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Explore Hamptons Rugs",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "hamptons-inspired-rugs",
+        "count": 5,
+        "products_per_row": 5,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "text_columns_bDNVH4": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_6hCNAb": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/Sydney_1.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Sydney Showroom",
+            "text": "<p><strong>596 WILLOUGHBY RD, WILLOUGHBY 2068<\/strong><\/p><p>P |  <a href=\"tel:1300016131\"> 1300 016 131 <\/a>(Press 2 for Sydney)<br\/>E |  <a href=\"mailto:hello@stylemyhome.com.au\">hello@stylemyhome.com.au<\/a><\/p><p>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p><em>*Free undercover parking available under building- access via Julian St.<\/em><\/p>",
+            "button_label": "Showroom Locations",
+            "button_link": "shopify:\/\/pages\/showroom-locations"
+          }
+        },
+        "text_block_b7NPUm": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/Meta_Carousel.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Gold Coast Showroom",
+            "text": "<p><strong>129 FERRY RD, SOUTHPORT 4215<\/strong> (access via Ferry Road next to Meile building. The store is not in Brickworks).<\/p><p>P |   <a href=\"tel:1300016131\">1300 016 131<\/a> (Press 4 for Gold Coast)<br\/>E |  <a href=\"mailto:goldcoast@stylemyhome.com.au\">goldcoast@stylemyhome.com.au<\/a><br\/><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p>*Free parking at back of store.<\/p>",
+            "button_label": "Showroom Locations",
+            "button_link": "shopify:\/\/pages\/showroom-locations"
+          }
+        },
+        "text_block_UwwwUN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/air-bnb-property-styling-brisbane-livingroom_3b36aa0c-2a2d-4228-b534-e6cdfc6a526d.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Brisbane Showroom & Warehouse",
+            "text": "<p><strong>211 LAVARACK AVE, EAGLE FARM 4009 (entry via Holt Street)<\/strong><\/p><p>P |   <a href=\"tel:1300016131\">1300 016 131<\/a> (Press 3 for Brisbane)<br\/>E |  <a href=\"mailto:brisbane@stylemyhome.com.au\">brisbane@stylemyhome.com.au<br\/><\/a><br\/>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<br\/><br\/>*Parking available onsite<\/p>",
+            "button_label": "Showroom Locations",
+            "button_link": "shopify:\/\/pages\/showroom-locations"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_6hCNAb",
+        "text_block_b7NPUm",
+        "text_block_UwwwUN"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "Shop In Store",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "3"
+      }
+    },
+    "countdown_nykCEH": {
+      "type": "countdown",
+      "blocks": {
+        "content_AFBEC7": {
+          "type": "content",
+          "settings": {
+            "heading": "Can't visit one of our showrooms?",
+            "heading_size": "h2",
+            "text": "<p>Discover our virtual services - where we bring our showrooms to you...<\/p>",
+            "content_alignment": "left"
+          }
+        },
+        "button_e4Mj9z": {
+          "type": "button",
+          "settings": {
+            "button_link": "https:\/\/www.stylemyhome.com.au\/pages\/virtual-services",
+            "button": "Virtual Services",
+            "button_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "content_AFBEC7",
+        "button_e4Mj9z"
+      ],
+      "name": "t:labels.countdown",
+      "settings": {
+        "layout": "banner",
+        "full_width": true,
+        "color_scheme": "2",
+        "blur_image": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "slideshow_split_L3XHtT": {
+      "type": "slideshow-split",
+      "blocks": {
+        "slide_zV66Qr": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "Explore 30+ Blog Topics That'll Inspire",
+            "title": "Why Hamptons furniture is perfect for a contemporary home",
+            "title_size": 40,
+            "subheading": "",
+            "link": "https:\/\/www.stylemyhome.com.au\/a\/blog\/why-hamptons-furniture-is-perfect-for-a-contemporary-home",
+            "link_text": "Read More",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/screenshot-2025-04-21-at-101302-am.png",
+            "indent_image": true,
+            "color_scheme": "2"
+          }
+        },
+        "slide_gTB6yR": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "Explore 30+ Blog Topics That'll Inspire",
+            "title": "How our Dining Tables are made",
+            "title_size": 40,
+            "subheading": "",
+            "link": "https:\/\/www.stylemyhome.com.au\/a\/blog\/how-our-dining-tables-are-made",
+            "link_text": "Read More",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/DSC_6571_34ab92f3-b8d1-45b6-9f59-90e0e4d30293_edit.jpg",
+            "indent_image": true,
+            "color_scheme": "2"
+          }
+        },
+        "slide_x3naym": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "Explore 30+ Blog Topics That'll Inspire",
+            "title": "Why you'll fall in love with slipcover furniture",
+            "title_size": 40,
+            "subheading": "",
+            "link": "https:\/\/www.stylemyhome.com.au\/a\/blog\/why-we-love-slip-cover-furniture",
+            "link_text": "Read More",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/Screen_Shot_2023-01-11_at_2_46_47_pm.png",
+            "indent_image": true,
+            "color_scheme": "2"
+          }
+        },
+        "slide_HgWrRB": {
+          "type": "slide",
+          "settings": {
+            "top_subheading": "Explore 30+ Blog Topics That'll Inspire",
+            "title": "What Is Hamptons Style? A Guide to Australia’s Favourite Coastal Aesthetic",
+            "title_size": 40,
+            "subheading": "",
+            "link": "https:\/\/www.stylemyhome.com.au\/a\/blog\/what-is-hamptons-style",
+            "link_text": "Read More",
+            "link_2": "",
+            "link_text_2": "",
+            "text_position": "left",
+            "image": "shopify:\/\/shop_images\/DSC_6937_bb395c4e-6267-4cfe-bb84-c861e71de1c8.jpg",
+            "indent_image": true,
+            "color_scheme": "2"
+          }
+        }
+      },
+      "block_order": [
+        "slide_zV66Qr",
+        "slide_gTB6yR",
+        "slide_x3naym",
+        "slide_HgWrRB"
+      ],
+      "name": "t:labels.split_optional_slides",
+      "settings": {
+        "full_width": false,
+        "height": 450,
+        "height_mobile": 400,
+        "style": "dots",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "rich_text_Q9GC3L": {
+      "type": "rich-text",
+      "blocks": {
+        "button_KgdUY9": {
+          "type": "button",
+          "settings": {
+            "link": "https:\/\/www.stylemyhome.com.au\/a\/blog",
+            "link_text": "Read All Blog Posts"
+          }
+        }
+      },
+      "block_order": [
+        "button_KgdUY9"
+      ],
+      "custom_css": [
+        ".index-section {padding-top: 10px; padding-bottom: 10px;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "blog-posts": {
+      "type": "blog-posts",
+      "disabled": true,
+      "custom_css": [
+        ".grid-article {align-items: center;}"
+      ],
+      "settings": {
+        "title": "Explore 25+ Blog Topics That'll Inspire",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "blog": "news",
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "blog_show_excerpt": false,
+        "blog_image_size": "landscape",
+        "divider": false
+      }
+    },
+    "173131308767c7d2dd": {
+      "type": "apps",
+      "blocks": {
+        "dropinblog_recentposts_6KTz4i": {
+          "type": "shopify:\/\/apps\/dropinblog\/blocks\/recentposts\/d07cf0d3-9e5c-4b7f-829c-19d888accd75",
+          "disabled": true,
+          "settings": {
+            "title": "Explore 25+ Blog Topics That'll Inspire",
+            "num_posts": "4",
+            "display": "2",
+            "categories": "featured-posts"
+          }
+        }
+      },
+      "block_order": [
+        "dropinblog_recentposts_6KTz4i"
+      ],
+      "settings": {
+        "full_width": true,
+        "space_around": false
+      }
+    },
+    "1727697778a4d49fca": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_card_carousel_section_yBmeqt": {
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-card-carousel-section\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "maxWidth": 780,
+            "borderRadius": 8,
+            "itemsPerView": 4,
+            "mobileItemsPerView": 2,
+            "maxNumberOfCharacters": 100,
+            "imageRatio": "0.72",
+            "reviewerNameColor": "#000000",
+            "textColor": "#000000",
+            "itemBackgroundColor": "#ffffff",
+            "starsColor": "",
+            "starsBackgroundColor": "#ffffff",
+            "arrows_backgroundColor": "#ffffff",
+            "arrows_iconColor": "#9a9a9a",
+            "shadow": "offset-dark",
+            "border_active": false,
+            "border_width": 2,
+            "border_color": "#000000",
+            "productIds": ""
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_card_carousel_section_yBmeqt"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "space_around": false
+      }
+    },
+    "map_xKw8hG": {
+      "type": "map",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "map_title": "Sydney Showroom",
+        "heading_size": "h3",
+        "heading_position": "left",
+        "address": "<p>596 Willoughby Road<br\/>Willoughby NSW 2068<\/p><p>Open Monday - Saturday 10am to 5pm<br\/>CLOSED Sunday<\/p><p><em>*Free undercover parking available under building- access via Julian St.<\/em><\/p>",
+        "map_address": "596 Willoughby Road, Willoughby 2068",
+        "api_key": "",
+        "show_button": true,
+        "background_image": "shopify:\/\/shop_images\/Sydney.jpg"
+      }
+    },
+    "map_8bNm6F": {
+      "type": "map",
+      "disabled": true,
+      "settings": {
+        "map_title": "Gold Coast Showroom",
+        "heading_size": "h3",
+        "heading_position": "left",
+        "address": "<p>129 Ferry Road Southport <br\/>QLD 4215 <\/p><p>(access via Ferry Road next to<br\/> Meile building. <br\/>The store is not in Brickworks.)<br\/><br\/>Open Monday - Saturday<br\/> 10am to 5pm<br\/>CLOSED Sunday<\/p><p>*Free parking at back of store.<\/p>",
+        "map_address": "129 Ferry Road, Southport QLD 4215",
+        "api_key": "",
+        "show_button": true,
+        "background_image": "shopify:\/\/shop_images\/DSC_9411.jpg"
+      }
+    },
+    "map_yfMR8M": {
+      "type": "map",
+      "disabled": true,
+      "settings": {
+        "map_title": "Our retail store",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "address": "<p>301 Front St W<br\/>Toronto, Canada<\/p><p>Mon - Fri, 8:30am - 10:30pm<br\/>Saturday, 8:30am - 10:30pm<br\/>Sunday, 8:30am - 10:30pm<\/p>",
+        "map_address": "301 Front St W, Toronto, ON M5V 2T6",
+        "api_key": "",
+        "show_button": true
+      }
+    },
+    "testimonials_Y96AEV": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_Q8Lznm": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Fantastic! Perfect for my space! Love the Duck egg blue! Fits into my lounge room brilliantly! Highly recommended!<\/p>",
+            "image": "shopify:\/\/shop_images\/NUqmi_6EO_mid.jpg",
+            "author": "Jenny P",
+            "author_info": ""
+          }
+        },
+        "testimonial_BAqdhH": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Style My Home in Brisbane could not have been more helpful. Constant communication, quality pieces and on time delivery helped to truly “Style My Home” with this beautiful outdoor Oasis setting. The duck egg blue gives a summer house feel and is my favourite place for my morning coffee.<br\/><br\/><\/p>",
+            "image": "shopify:\/\/shop_images\/CAFvK--_M_mid.jpg",
+            "author": "Patricia A",
+            "author_info": ""
+          }
+        },
+        "testimonial_Ppnqky": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Very happy with the quality of these chairs, they look amazing in my new kitchen, the Duck Egg Blue is nice and subtle and I am happy with how fast these where delivered all the way to Perth !!, service was fantastic.<\/p>",
+            "image": "shopify:\/\/shop_images\/jiQAKlP6n_mid.jpg",
+            "author": "Trudy B",
+            "author_info": ""
+          }
+        },
+        "testimonial_QYERNX": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>This orb lights look spectacular. Absolutely love them.<\/p>",
+            "image": "shopify:\/\/shop_images\/MRMu3S27D_mid.jpg",
+            "author": "Maria S",
+            "author_info": ""
+          }
+        },
+        "testimonial_hfEgRA": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Love our Regency drawers. The drawers glide really nicely and timber is beautiful. Very happy with it.<\/p>",
+            "image": "shopify:\/\/shop_images\/iupVL7Kpx_mid.jpg",
+            "author": "Eleni C",
+            "author_info": ""
+          }
+        },
+        "testimonial_pYBeJR": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Just a beautiful canvas, colours are so vivid and work perfectly in our hamptons home!<\/p>",
+            "image": "shopify:\/\/shop_images\/Gse4LxuqK_mid.jpg",
+            "author": "Emma B",
+            "author_info": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_Q8Lznm",
+        "testimonial_BAqdhH",
+        "testimonial_Ppnqky",
+        "testimonial_QYERNX",
+        "testimonial_hfEgRA",
+        "testimonial_pYBeJR"
+      ],
+      "name": "t:labels.testimonials",
+      "settings": {
+        "title": "What Our Customers Are Saying",
+        "align_text": "center",
+        "round_images": true,
+        "color_scheme": "3"
+      }
+    }
+  },
+  "order": [
+    "newsletter_j8dRmn",
+    "slideshow_xWrjCL",
+    "countdown_PTfXwf",
+    "slideshow-split",
+    "featured_collections_yDhgRk",
+    "text_with_icons_3d7LJr",
+    "featured_collections_RMcpBc",
+    "featured-collection",
+    "slideshow_split_AXym46",
+    "hotspots",
+    "slideshow-split2",
+    "featured-collection3",
+    "slideshow_split_zFfbqe",
+    "featured_collection_TRxTE9",
+    "text_columns_bDNVH4",
+    "countdown_nykCEH",
+    "slideshow_split_L3XHtT",
+    "rich_text_Q9GC3L",
+    "blog-posts",
+    "173131308767c7d2dd",
+    "1727697778a4d49fca",
+    "map_xKw8hG",
+    "map_8bNm6F",
+    "map_yfMR8M",
+    "testimonials_Y96AEV"
+  ]
+}

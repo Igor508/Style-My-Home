@@ -1,0 +1,181 @@
+{
+  "type": "header",
+  "name": "t:labels.header_group",
+  "sections": {
+    "scrolling_text_haFWfV": {
+      "type": "scrolling-text",
+      "disabled": true,
+      "name": "t:labels.scrolling_text",
+      "settings": {
+        "text": "15% off Storewide",
+        "link": "",
+        "text_size": 20,
+        "text_spacing": true,
+        "direction": "right",
+        "speed": 300,
+        "color_scheme": "1"
+      }
+    },
+    "toolbar": {
+      "type": "toolbar",
+      "blocks": {
+        "toolbar-0": {
+          "type": "announcement",
+          "settings": {
+            "richtext": "<p>Call Us: <a href=\"tel:1300 016 131\" title=\"tel:1300 016 131\">1300 016 131<\/a><\/p>",
+            "richtext_mobile": ""
+          }
+        },
+        "announcement_DLTdf8": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "richtext": "<p>Spring Sale Now On | <a href=\"https:\/\/www.stylemyhome.com.au\/pages\/copy-of-hamptons-spring-sale-2025-terms-and-conditions\" title=\"https:\/\/www.stylemyhome.com.au\/pages\/copy-of-hamptons-spring-sale-2025-terms-and-conditions\">T's & C's Apply<\/a><\/p>",
+            "richtext_mobile": ""
+          }
+        }
+      },
+      "block_order": [
+        "toolbar-0",
+        "announcement_DLTdf8"
+      ],
+      "custom_css": [
+        ".toolbar {padding: 15px 9px;}"
+      ],
+      "settings": {
+        "announcement_center": false,
+        "toolbar_social": false,
+        "show_locale_selector": false,
+        "show_currency_selector": false,
+        "show_currency_flags": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "logo_iWR4f4": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/SMH_White.png",
+            "logo-inverted": "shopify:\/\/shop_images\/SMH_White.png",
+            "desktop_logo_width": 260,
+            "mobile_logo_width": 170
+          }
+        }
+      },
+      "block_order": [
+        "logo_iWR4f4"
+      ],
+      "custom_css": [],
+      "settings": {
+        "main_menu_link_list": "megantic-menu",
+        "hover_menu": true,
+        "main_menu_alignment": "center",
+        "mega_products": true,
+        "header_sticky": true,
+        "header_footer_menu": true,
+        "sticky_index": false,
+        "sticky_collection": false
+      }
+    },
+    "newsletter_WpbtVz": {
+      "type": "newsletter",
+      "blocks": {
+        "title_U4gtbg": {
+          "type": "title",
+          "settings": {
+            "title": "Something Exciting Is Coming!",
+            "heading_size": "h2"
+          }
+        },
+        "text_fRYdTF": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Great things are blooming… Sign up today for early updates, perks and more!<\/em><\/p>"
+          }
+        },
+        "form_WqAE6Q": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_U4gtbg",
+        "text_fRYdTF",
+        "form_WqAE6Q"
+      ],
+      "disabled": true,
+      "name": "t:labels.email_signup",
+      "settings": {
+        "color_scheme": "1",
+        "align_text": "center",
+        "image_width": "33",
+        "image_mask": "none",
+        "image_position": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": false
+      }
+    },
+    "countdown_X46GRy": {
+      "type": "countdown",
+      "blocks": {
+        "content_hqF6hV": {
+          "type": "content",
+          "settings": {
+            "heading": "Spring Sale Ends In",
+            "heading_size": "h2",
+            "text": "",
+            "content_alignment": "left"
+          }
+        },
+        "timer_hiarhP": {
+          "type": "timer",
+          "settings": {
+            "year": "2025",
+            "month": "09",
+            "day": "30",
+            "hour": "23",
+            "minute": "59",
+            "hide_timer": true,
+            "text": ""
+          }
+        },
+        "button_qyD3tT": {
+          "type": "button",
+          "settings": {
+            "button_link": "",
+            "button": "Shop Now",
+            "button_style": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "content_hqF6hV",
+        "timer_hiarhP",
+        "button_qyD3tT"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media screen and (max-width: 749px) {.countdown__content, .countdown__block, .countdown__text-wrapper, .countdown__heading, .countdown__richtext, .countdown__block--timer, .countdown__block--button {margin: 0 !important; padding: 0 !important; } .countdown__content {gap: 0 !important; row-gap: 0 !important; } .countdown__block--button {display: none !important; }}"
+      ],
+      "name": "t:labels.countdown",
+      "settings": {
+        "layout": "banner",
+        "full_width": true,
+        "color_scheme": "1",
+        "background_image": "shopify:\/\/shop_images\/WEBSITE_GRAPHICS_-IP_1_4443474c-80c9-4fb7-8d5b-6e78a49f1437.png",
+        "blur_image": false,
+        "overlay_color": "#42434d",
+        "overlay_opacity": 28
+      }
+    }
+  },
+  "order": [
+    "scrolling_text_haFWfV",
+    "toolbar",
+    "header",
+    "newsletter_WpbtVz",
+    "countdown_X46GRy"
+  ]
+}

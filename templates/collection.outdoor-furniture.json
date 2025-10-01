@@ -1,0 +1,240 @@
+{
+  "sections": {
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "disabled": true,
+          "settings": {
+            "heading": "15% off Storewide",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "\/* Universal override for your specific section *\/[id*=\"promo-grid\"] *,[class*=\"promo\"] *,[class*=\"banner\"] *,[class*=\"card\"] * {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": true,
+        "enable_color_swatches": false,
+        "enable_sort": true
+      }
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_X6LEKK": {
+          "type": "question",
+          "settings": {
+            "title": "What is Poly timber and why is it good for outdoor furniture?",
+            "text": "<p>Poly timber is a synthetic lumber made from polymers that looks like real wood. It offers the warmth of timber aesthetics with modern durability. Unlike natural wood, poly timber won’t warp or rot, so it can stay outdoors year-round without constant painting or maintenance. It gives you the look of a classic wooden Adirondack set but with low upkeep.<\/p>"
+          }
+        },
+        "question_4DPA6h": {
+          "type": "question",
+          "settings": {
+            "title": "What pieces are included in the Poly timber outdoor range?",
+            "text": "<p>Our poly timber collection includes a traditional Adirondack chair, a matching footrest and a side table. This set-up creates a cozy outdoor nook for relaxing. Each piece showcases the teak-like finish of poly timber, blending classic style with modern resilience.<\/p>"
+          }
+        },
+        "question_9TMjKN": {
+          "type": "question",
+          "settings": {
+            "title": "How do I care for poly timber furniture?",
+            "text": "<p>Poly timber requires very little care. Its finish resists weather, so it doesn’t need painting or sealing. Simply clean it occasionally with mild soap and water to remove dirt. This hassle-free maintenance means your outdoor seating stays beautiful through sun and rain without effort.<\/p>"
+          }
+        },
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "What are the benefits of using PVC planter boxes and Poly Timber over timber?",
+            "text": "<p>PVC planter boxes are low-maintenance, weather-resistant, and durable—making them ideal for full outdoor use. Unlike timber, they don’t rot, peel, or require repainting, offering a long-lasting solution for Hamptons-style outdoor décor.<\/p>"
+          }
+        },
+        "question_YUa74A": {
+          "type": "question",
+          "settings": {
+            "title": "What materials are used in the Oasis Outdoor Range?",
+            "text": "<p>The Oasis collection is made from <strong>durable, weather-resistant materials<\/strong> including <strong>powder-coated aluminium frames<\/strong> and <strong>UV-stabilised, outdoor-grade cushions<\/strong>. This ensures your furniture stays looking fresh and stylish, even when exposed to the elements.<\/p>"
+          }
+        },
+        "question_FjHMPX": {
+          "type": "question",
+          "settings": {
+            "title": "Can I buy extra cushion covers for the Oasis Outdoor Range down the track?",
+            "text": "<p>Yes, you can purchase extra cushion covers for the Oasis range at a later date. We currently offer covers in oatmeal, navy, and duck egg blue to suit a variety of outdoor settings and seasonal updates. However, please note that availability can fluctuate, and during busy periods, wait times may apply if a particular colour is out of stock. <\/p>"
+          }
+        },
+        "question_dMcXKU": {
+          "type": "question",
+          "settings": {
+            "title": "Are the planter boxes and poly timber chairs easy to assemble?",
+            "text": "<p>Yes. They are designed to be easy to assemble at home, with clear instructions included. Most customers find they can be put together in under 30 minutes.<\/p>"
+          }
+        },
+        "question_73RWLg": {
+          "type": "question",
+          "settings": {
+            "title": "Do you want to read more blogs about our outdoor furniture?",
+            "text": "<p>If you’re planning an alfresco refresh or furnishing a patio, balcony, or backyard, explore our expert blog posts on how to choose beautiful, low-maintenance outdoor pieces that will stand the test of time:<\/p><p>-How to choose the perfect outdoor furniture<br\/><br\/>Learn what materials, finishes, and styles make for a durable and timeless outdoor setup. Ideal for coastal homes, country courtyards, and inner-city balconies.<br\/><br\/>- <a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/low-maintenance-outdoor-furniture\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/low-maintenance-outdoor-furniture\">Why We Love Our Low-Maintenance Adirondack Chairs and PVC Planter Boxes<\/a><br\/><br\/>Discover how we’ve modernised two outdoor essentials using weather-resistant materials—<strong>poly timber<\/strong> and <strong>PVC<\/strong>—so you can enjoy the look of classic timber without the upkeep.<br\/><\/p><p><br\/><a href=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/hamptons-pvc-planter-boxes\" title=\"https:\/\/www.stylemyhome.com.au\/a\/blog\/hamptons-pvc-planter-boxes\"><strong>-Hamptons Style PVC Planter Boxes That Add Instant Curb Appeal<\/strong><\/a><br\/><br\/>Read why our <strong>PVC planter boxes<\/strong>, available in crisp white and dove grey, are the perfect way to bring charm and greenery to entryways, decks, and garden paths.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_X6LEKK",
+        "question_4DPA6h",
+        "question_9TMjKN",
+        "question_zdUtNV",
+        "question_YUa74A",
+        "question_FjHMPX",
+        "question_dMcXKU",
+        "question_73RWLg"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "promo-grid",
+    "collection-header",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "faq_69MH7c",
+    "recently-viewed"
+  ]
+}

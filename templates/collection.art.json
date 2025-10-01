@@ -1,0 +1,247 @@
+{
+  "sections": {
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "15% off Storewide",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "\/* Universal override for your specific section *\/[id*=\"promo-grid\"] *,[class*=\"promo\"] *,[class*=\"banner\"] *,[class*=\"card\"] * {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": false,
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "What is the common theme across Style My Home canvases?",
+            "text": "<p>The common thread across our artwork collection is the celebration of nature’s beauty as a source of peace, nostalgia, and calm. From soothing seascapes and gentle riverscapes to soft hydrangea blooms and native florals, each canvas is designed to evoke a sense of serenity and emotional warmth. We intentionally focus on natural subjects—coastlines, still water, seasonal florals—because they tap into the kinds of places that make people feel relaxed, joyful, and at home. Rendered in soft, layered brushstrokes and nature-inspired colours like ocean blues, leafy greens, and sandy neutrals, our artwork is created to bring a sense of stillness and harmony into your space. Whether it's the memory of a coastal holiday or the comfort of your garden, our canvases are designed to connect you to places and moments that feel restorative and familiar.<\/p>"
+          }
+        },
+        "question_tKTN8Q": {
+          "type": "question",
+          "settings": {
+            "title": "What makes Style My Homes canvases so special",
+            "text": "<p>Each of our seascape canvases is designed in-house, with 70% hand-painted detailing for depth, texture, and artisanal character. They are exclusive to Style My Home and carefully curated to complement any home including Hamptons, coastal, and classic interiors.  The vast majority of out canvases are framed in a classic champagne frame which coordinates with any home.<\/p><p><\/p>"
+          }
+        },
+        "question_T6Eitp": {
+          "type": "question",
+          "settings": {
+            "title": "Can artwork really make a home feel more peaceful?",
+            "text": "<p>Yes! Art has the power to shape the energy of a space. Choosing calming visuals—like ocean or floral scenes, soft brushstrokes, and horizon lines—can create an environment that encourages stillness and calm. Our canvases are a simple yet powerful way to bring balance, beauty, and emotional clarity into your home.<\/p>"
+          }
+        },
+        "question_dMcXKU": {
+          "type": "question",
+          "settings": {
+            "title": "Where should I hang a large seascape canvas?",
+            "text": "<p>Just about anywhere! Large seascape artworks work beautifully in living rooms, bedrooms, hallways, or entryways—anywhere you want to create a sense of serenity and openness. Hung above a bed, sofa, or console, they act as a stunning focal point while setting a peaceful tone for the room. Our canvases also pair perfectly with Hamptons-style furniture and coastal-inspired décor. Smaller decorative canvases can be used in smaller hallway nooks, bathrooms, kitchens and even in a bookcase.<\/p>"
+          }
+        },
+        "question_C8tHqJ": {
+          "type": "question",
+          "settings": {
+            "title": "How can seascape art improve my mood or wellbeing?",
+            "text": "<p>Seascape art—especially pieces featuring calm waters, soft blues, and expansive horizons—can have a soothing psychological effect. Studies show that viewing imagery of the ocean can help reduce stress, lower heart rate, and promote a sense of peace. Our large seascape canvases are designed to bring the calming essence of the coast into your home, helping you feel more grounded and relaxed in your space.<\/p>"
+          }
+        },
+        "question_G6hmdh": {
+          "type": "question",
+          "settings": {
+            "title": "Do the canvases come ready to hang?",
+            "text": "<p>Yes. All of our canvases come  boxed pre-stretched and framed. They are ready to hang with lightweight frames for easy installation. Clients can either hang direct from the frame or use the eyelets to hang from a wire (wire is not included).  Whether you're styling a full wall or layering above furniture, they offer an effortless way to transform your space with minimal effort.<\/p>"
+          }
+        },
+        "question_ijWdRK": {
+          "type": "question",
+          "settings": {
+            "title": "How long does it take to receive my canvas",
+            "text": "<p>It depends where you live. Our staff will book in a courier within one day of order (except on weekends). For local deliveries within the Brisbane area, delivery can be super fast but interstate deliveries typically take 4-10 business days.<\/p>"
+          }
+        },
+        "question_VNcWE9": {
+          "type": "question",
+          "settings": {
+            "title": "How long does it take to receive custom framed artwork",
+            "text": "<p>The delivery time for Designer Boys artwork varies depending on the type of artwork and its production method, but generally takes10-14 business days, plus shipping.Some artworks like unframed prints can be shipped the next business day.<\/p>"
+          }
+        },
+        "question_eMMerX": {
+          "type": "question",
+          "settings": {
+            "title": "Are you interested in our art but cant travel to a showroom?",
+            "text": "<p>No problem! If you can’t make it to one of our showrooms, we offer <strong>virtual consultations via FaceTime<\/strong> with one of our friendly team members. You’ll be able to see the finish, colour, and texture of our products up close—from the comfort of your home. Simply email <a href=\"mailto:hello@stylemyhome.com.au\">hello@stylemyhome.com.au<\/a> or call one of our showrooms and we will arrange.<\/p><h3>Want even more personalised styling help?<\/h3><p>We find that whilst most of our clients know what look they are aiming for, they are unsure just how to get there. We also offer a <strong>professional and affordable Interior Styling Service<\/strong>, led by our qualified designers.<br\/>Choose from:<\/p><ul><li><strong>In-home Styling<\/strong> (Brisbane, Gold Coast & Sydney)<\/li><li><strong>E-Styling<\/strong> (available Australia-wide via Zoom)<\/li><\/ul><p>Our team helps you:<\/p><ul><li>Choose the right pieces and proportions<\/li><li>Create cohesive Hamptons-inspired spaces<\/li><li>Avoid costly styling mistakes<\/li><\/ul><p> From mood boards to delivery and install, we take care of every step.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_zdUtNV",
+        "question_tKTN8Q",
+        "question_T6Eitp",
+        "question_dMcXKU",
+        "question_C8tHqJ",
+        "question_G6hmdh",
+        "question_ijWdRK",
+        "question_VNcWE9",
+        "question_eMMerX"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    }
+  },
+  "order": [
+    "promo-grid",
+    "collection-header",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "recently-viewed",
+    "faq_69MH7c"
+  ]
+}

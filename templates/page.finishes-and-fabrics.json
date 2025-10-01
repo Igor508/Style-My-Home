@@ -1,0 +1,340 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_jQFT3k": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qNptgf": {
+          "type": "heading",
+          "settings": {
+            "title": "Finishes and Fabrics",
+            "heading_size": "h0"
+          }
+        },
+        "heading_rnLbFw": {
+          "type": "heading",
+          "settings": {
+            "title": "Style My Home's Furniture Finishes  ",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qNptgf",
+        "heading_rnLbFw"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_and_image_pDzcxA": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6834_b649e7fa-29fc-4ce1-ade7-718a3e4452a1.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_6826.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Satin White",
+        "heading_size": "h2",
+        "text": "<p>Our Satin white pieces are made from birch wood. Birch wood is a hardwood, perfect for crafting furniture. It is painted in a bright white and is smooth to touch.<\/p>",
+        "button_label": "Explore our range of satin white furniture here",
+        "button_link": "shopify:\/\/collections\/white-furniture",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "color_scheme": "2",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_jfazMB": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_7364.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_6662.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Natural Oak",
+        "heading_size": "h2",
+        "text": "<p>Made from American Oak, our natural oak finish is a beautiful neutral tone which works well with all existing furniture. This finish also pairs lovely with our Whitewashed oak. This finish is smooth to touch and extremely durable, perfect for the high traffic surfaces in our dining rooms.<\/p>",
+        "button_label": "Explore our range of natural Oak furniture here",
+        "button_link": "shopify:\/\/collections\/natural-oak-furniture",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_zXmF4Y": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_7228.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_7188_266b0caa-4780-4b1e-92b9-de619dbf8a58.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Whitewashed Oak ",
+        "heading_size": "h2",
+        "text": "<p>Made from American Oak, our whitewashed oak finish is a neutral tone with a whitewash and black speckles over the top which settles nicely into the grain. This finish provides a lovely warmth and casual coastal feel. You can feel the grain throughout this finish.<\/p>",
+        "button_label": "Explore our range of whitewash oak furniture here",
+        "button_link": "shopify:\/\/collections\/whitewash-oak-furniture",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "color_scheme": "2",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_NNXEmN": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_4441_bfc444df-dae9-4699-9490-f4e0c297c295_1_2.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_4441_bfc444df-dae9-4699-9490-f4e0c297c295.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Weathered Oak",
+        "heading_size": "h2",
+        "text": "<p>Made from American Oak, our weathered oak finish is cool toned as it has a grey wash over the top. This finish is beautiful for a classic style home or if you have grey tones in your flooring and paint colour. You can feel the grain throughout this finish.<\/p>",
+        "button_label": "Explore our range of weathered oak furniture here",
+        "button_link": "shopify:\/\/collections\/weathered-oak",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "rich_text_Y99hae": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_3HnUep": {
+          "type": "heading",
+          "settings": {
+            "title": "Rustic Black ",
+            "heading_size": "h2"
+          }
+        },
+        "text_e9g8jM": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Made from American Oak and painted black, our rustic black finish provides a gorgeous sophisticated feel to any space. Due to high contrast, this finish will pop and be a focus point to any room. You can feel the grain throughout this finish.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3HnUep",
+        "text_e9g8jM"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "1",
+        "divider": false
+      }
+    },
+    "rich_text_aN7NFe": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_EdcMJP": {
+          "type": "heading",
+          "settings": {
+            "title": "Style My Home's Signature Linen Fabrics  ",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_EdcMJP"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_and_image_778i8d": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_2653-2.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_7168.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Oatmeal ",
+        "heading_size": "h2",
+        "text": "<p>Made from 100% linen, our oatmeal fabric is a light beige hue with a neutral undertone. Pairs beautifully with any other coloured fabric.<\/p>",
+        "button_label": "Explore our range of oatmeal furniture here",
+        "button_link": "shopify:\/\/collections\/oatmeal-linen",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_Vnz7eR": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_4557_1.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_6995.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Duck Egg Blue",
+        "heading_size": "h2",
+        "text": "<p>Made from 100% linen, our duck egg blue fabric is a light blue hue with neutral undertone. Pairs beautifully with any other coloured fabric.<\/p>",
+        "button_label": "Explore our range of duck egg blue furniture here",
+        "button_link": "shopify:\/\/collections\/duck-egg-blue-linen",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "color_scheme": "2",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_UF3Ghq": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_1614.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_6599_b7702f49-2288-432d-8972-69e75de4be04.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Royal Navy ",
+        "heading_size": "h2",
+        "text": "<p>Made from 100% linen, our navy fabric is a dark true navy hue with a neutral undertone. Pairs beautifully with oatmeal and striped fabric.<\/p>",
+        "button_label": "Explore our range of Royal Navy furniture here",
+        "button_link": "shopify:\/\/collections\/royal-navy-linen",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dwKyMc": {
+      "type": "text-and-image",
+      "custom_css": [
+        "a {text-align: left;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_4528.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_6605.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Blue Stripe",
+        "heading_size": "h2",
+        "text": "<p>Made from 100% linen, our Blue stripe fabric is a navy pinstripe with a white background. Pairs beautifully with any other fabric.<\/p>",
+        "button_label": "Explore our range of Navy Stripe linen furniture here",
+        "button_link": "shopify:\/\/collections\/blue-stripe-linen",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "color_scheme": "2",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "advanced_content_MV4rEd": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_xqfrTd": {
+          "type": "liquid",
+          "settings": {
+            "code": "<p>\nLinen is luxurious, strong and durable. It is one of the most comfortable fabrics to sit on, making it the perfect fabric for our Hamptons furniture range! As linen is a natural fibre, it is breathable and also resists moisture meaning year round comfort when it comes to relaxing and enjoying your furniture. Due to its nature, small linen slubs can be found, this is normal and is not considered a fault.\n<br><br>\n<b>Caring for your linen is<\/b> easy. We recommend gentle cleaning, avoiding direct sunlight and occasional rotation of cushions (if applicable) to keep your piece in pristine condition. Scotch guarding your linen furniture is also highly recommended as an extra layer of protection.\n<br><br>\nChoose linen for furniture that stands the test of time!\n<\/p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        },
+        "liquid_F4pb7q": {
+          "type": "liquid",
+          "settings": {
+            "code": "<div style=\"padding:56.25% 0 0 0;position:relative;\"><iframe src=\"https:\/\/player.vimeo.com\/video\/442267280?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" title=\"Fabrics\"><\/iframe><\/div><script src=\"https:\/\/player.vimeo.com\/api\/player.js\"><\/script>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_xqfrTd",
+        "liquid_F4pb7q"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jQFT3k",
+    "text_and_image_pDzcxA",
+    "text_and_image_jfazMB",
+    "text_and_image_zXmF4Y",
+    "text_and_image_NNXEmN",
+    "rich_text_Y99hae",
+    "rich_text_aN7NFe",
+    "text_and_image_778i8d",
+    "text_and_image_Vnz7eR",
+    "text_and_image_UF3Ghq",
+    "text_and_image_dwKyMc",
+    "advanced_content_MV4rEd"
+  ]
+}

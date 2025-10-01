@@ -1,0 +1,228 @@
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "disabled": true,
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "settings": {}
+    },
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "Banner promotion",
+            "text": "Add the details of your promotion in smaller text",
+            "link": "",
+            "label": "Shop now",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": true,
+        "space_below": false
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "disabled": true,
+          "settings": {}
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": false,
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "rich_text_aRmwHx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Jxkf76": {
+          "type": "heading",
+          "settings": {
+            "title": "",
+            "heading_size": "h2"
+          }
+        },
+        "text_BPcMdg": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>Space-Saving Design Excellence<\/strong><\/p>\n<p>Each backless counter stool in our collection showcases smart design principles that maximize your space. Unlike traditional seating, these backless bar stools can be completely tucked under your counter or island when not in use, maintaining clean sightlines and preserving valuable floor space. This makes them ideal for smaller kitchens or areas where an open, airy feel is desired.<\/p>\n\n<p><strong>Versatile Style Options<\/strong><\/p>\n<p>Our backless stools Australia range features diverse materials and finishes to complement any decor style. From cushioned seats with gentle curves for added comfort to sleek contemporary designs, each backless chair offers its own unique character. Whether you're seeking casual breakfast seating or stylish entertaining solutions, these pieces provide the perfect balance of form and function.<\/p>\n\n<p><strong>Perfect for Modern Living<\/strong><\/p>\n<p>The streamlined profile of our backless bar stool options makes them incredibly versatile for quick meals, coffee breaks, and casual conversations. Their easy hop-on, hop-off design encourages natural movement around your kitchen island while maintaining the sophisticated aesthetic you desire.<\/p>\n\n<p><strong>Explore our complete collection to find your ideal space-saving seating solution today.<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Jxkf76",
+        "text_BPcMdg"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "1",
+        "divider": false
+      }
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "Why choose backless kitchen stools?",
+            "text": "<p>Backless kitchen stools are a popular choice for their sleek, minimal profile. They keep an open, uncluttered look in your kitchen and can be fully tucked under the island or counter when not in use, which is perfect for saving space. They’re also easy to hop on and off, making them convenient for quick meals or chats around the counter without the visual bulk of a high chair back.<\/p>"
+          }
+        },
+        "question_dbqzat": {
+          "type": "question",
+          "settings": {
+            "title": "Are backless bar stools comfortable?",
+            "text": "<p>Backless stools can be comfortable, especially for shorter periods or casual use. Many backless designs have a gently curved or cushioned seat to provide support. However, because they lack a backrest, they might not be ideal for very long, leisurely sittings; they’re designed more for quick breakfasts, coffee breaks, or entertaining, where people move around. If you plan to sit for extended dinners at your counter, you might prefer stools with backs for the additional support.<\/p>"
+          }
+        },
+        "question_WkPMkg": {
+          "type": "question",
+          "settings": {
+            "title": "Do backless stools take up less space than stools with backs?",
+            "text": "<p>Generally, yes. Backless stools have a smaller visual footprint since they don’t extend upward beyond the counter, and they can slide completely under the countertop when not in use. This means they won’t protrude into the walkway, keeping your kitchen or bar area looking tidy and spacious. It’s a great advantage in smaller kitchens or when you want a clean, open look around your island.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_zdUtNV",
+        "question_dbqzat",
+        "question_WkPMkg"
+      ],
+      "disabled": true,
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {}
+    }
+  },
+  "order": [
+    "collection-header",
+    "promo-grid",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "rich_text_aRmwHx",
+    "faq_69MH7c",
+    "recently-viewed"
+  ]
+}

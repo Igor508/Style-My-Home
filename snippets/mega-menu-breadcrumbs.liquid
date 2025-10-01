@@ -1,0 +1,97 @@
+<style>
+  .product_collections {
+    display: none;
+  }
+  .mgc_chevron {
+    display: block;
+    width: 14px;
+    margin: 0px 6px 0px 6px;
+  }
+  .breadcrumbs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .breadcrumbs__item {
+    display: flex;
+    width: fit-content;
+    font-size: 14px;
+  }
+  .breadcrumbs__link {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+  }
+  .product_collections span {
+    display: flex;
+  }
+
+  @media screen and (max-width: 641px) {
+  .breadcrumbs {
+    padding: 0px 20px;
+  }
+}
+
+</style>
+
+{%- assign bread_links = settings.menu_breadcrumbs_link -%}
+
+<nav>
+    <ol class="breadcrumbs">
+
+        <li class="breadcrumbs__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a class="full-unstyled-link breadcrumbs__link" href="{{ routes.root_url }}">
+                <span>Home</span>
+            </a>
+            <meta itemprop="position" content="1" />
+
+            <span class = "mgc_chevron">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6"
+                >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+            </span>
+        </li>
+
+        {% if link_flag %}
+            <li class="breadcrumbs__item">
+                {% for collection in product.collections %}
+                    <a id="{{collection.handle}}" class="product_collections full-unstyled-link breadcrumbs__link" href=" {{ collection.url }}">
+                        {{- collection.title -}}
+                        <span class = "mgc_chevron">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke-width="1.5"
+                                stroke="currentColor"
+                                class="size-6"
+                            >
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                            </svg>
+                        </span>
+                    </a>
+                {% endfor %}
+            </li>
+            <li class="breadcrumbs__item">
+                {% if product %}
+                    <span class="breadcrumbs__current">{{ product.title }}</span>
+                {% elsif collection %}
+                    <span class="breadcrumbs__current">{{ collection.title }}</span>
+                {% elsif page %}
+                    <span class="breadcrumbs__current">{{ page.title }}</span>
+                {% endif %}
+            </li>
+        {% endif %}
+    </ol>
+</nav>

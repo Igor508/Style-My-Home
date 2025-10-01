@@ -1,0 +1,264 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_wR7VGm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FKR99W": {
+          "type": "heading",
+          "settings": {
+            "title": "Product Care Guide",
+            "heading_size": "h2"
+          }
+        },
+        "text_M7LHw8": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Style My Home products are designed with timeless Hamptons style and lasting quality.<br><br>Follow this care guide to ensure you are rewarded with lasting beauty from your Style My Home pieces.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FKR99W",
+        "text_M7LHw8"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "slideshow_image_hNcxW3": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_qqNKGe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/Dining.jpg"
+          }
+        },
+        "image_zn9BD3": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_qqNKGe",
+        "image_zn9BD3"
+      ],
+      "disabled": true,
+      "name": "t:labels.image_optional_slides",
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "advanced_content_kQb9Vi": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_XQX6Pn": {
+          "type": "liquid",
+          "settings": {
+            "code": "<div class=\"images_row\">\n<img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0515\/8401\/files\/1_4918caf9-a3a4-465a-8d27-23c17b0ff32e.png\">\n<img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0515\/8401\/files\/2_b7469d24-3751-457a-ae09-903156dce2a3.png\">\n<img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0515\/8401\/files\/3_3b139bec-53fa-44b1-925a-19a6982c0215.png\">\n<img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0515\/8401\/files\/4_8afbc430-ec11-4f4a-86f6-11f3fcc16c48.png\">\n<\/div>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_XQX6Pn"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "text_and_image_jUa8kF": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_9176_copy_e71f098a-c9e5-451f-84e9-2ab6fa015a06.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Linen Upholstery",
+        "heading_size": "h2",
+        "text": "<p>To maintain your linen upholstery, we recommend applying a fabric protector such as Scotchgard. Regularly vacuum the surface to keep it free of dust. For slipcovers and items with removable covers, professional dry cleaning is advised.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_tAtagN": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/newfurniture_8dcf46ed-524d-4028-b1b9-d12c711c37c5.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Indoor Furniture",
+        "heading_size": "h2",
+        "text": "<p>To keep your timber furniture looking its best, we recommend cleaning regularly with a gentle, non-abrasive surface cleaner and a soft cloth. Avoid harsh chemicals or abrasive materials, as these may damage the finish. Always wipe up spills promptly to protect the wood, and consider using coasters or placemats to prevent marks from heat, water, or scratches.<\/p><p>Our dining tables are sealed with a very resilient nitro-lacquer seal which is the perfect defence against staining.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_kYDnar": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/17_ad2b1405-58e6-4210-a968-927bb63accc2.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Leather",
+        "heading_size": "h2",
+        "text": "<p>To keep your leather furniture looking its best, dust or vacuum it regularly with a soft brush attachment and wipe gently with a clean, damp cloth. <\/p><p>Apply a quality leather conditioner every 6–12 months to maintain suppleness and prevent drying or cracking, and avoid using household cleaners, solvents, or abrasive products that may damage the finish. <\/p><p>Spills should be blotted immediately with a dry cloth, and for stubborn stains, we recommend seeking professional cleaning advice.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_AYXfVe": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_7066.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Outdoor Furniture",
+        "heading_size": "h2",
+        "text": "<p>Our outdoor furniture is designed to withstand UV exposure, extreme heat, oxidation, and high moisture, as well as mould and mildew. Resistant to moisture, salt, and chlorinated water, it’s an ideal choice for outdoor and beachside living.<\/p><p>Our outdoor furniture requires minimal maintenance. Simply clean with mild soapy water and if needed, give it a gentle brush-down.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_kCeRMQ": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Yasmin_e9708e6b-c5db-422e-9fa3-5a2047903d3c.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Polypropylene Rugs",
+        "heading_size": "h2",
+        "text": "<p>To care for polypropylene, clean with mild soapy water and a soft cloth, then air dry. Vacuum rugs regularly and blot spills immediately with a dry cloth. Avoid harsh chemicals, abrasives, or high-pressure washing. Although resistant to mould and mildew, ensure proper ventilation and thorough drying after cleaning or water exposure.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_GNPYFW": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Hellena9.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Wool Rugs",
+        "heading_size": "h2",
+        "text": "<p>Vacuum regularly with suction only to prevent matting. Blot spills immediately with a clean, dry cloth – do not rub. For deeper cleaning, use a wool-safe detergent or professional service. Rotate occasionally and keep out of direct sunlight to minimise fading and wear.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_Hf9ATV": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/ATR-HAT-NATURAL_4.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Jute Rugs",
+        "heading_size": "h2",
+        "text": "<p>Vacuum regularly to remove dirt and prevent buildup. Blot spills immediately with a dry cloth – avoid water, as jute is highly absorbent and may stain or weaken. Rotate occasionally to ensure even wear and keep out of direct sunlight to minimise fading. Professional cleaning is recommended for deep cleaning.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_wR7VGm",
+    "slideshow_image_hNcxW3",
+    "advanced_content_kQb9Vi",
+    "text_and_image_jUa8kF",
+    "text_and_image_tAtagN",
+    "text_and_image_kYDnar",
+    "text_and_image_AYXfVe",
+    "text_and_image_kCeRMQ",
+    "text_and_image_GNPYFW",
+    "text_and_image_Hf9ATV"
+  ]
+}

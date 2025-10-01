@@ -1,0 +1,223 @@
+{% # components v2.10.69 | Copyright © 2024 Archetype Themes Limited Partnership  | "Shopify Theme Store (https://www.shopify.com/legal/terms#9-additional-services)" License  %}
+{%- comment -%}
+  Renders a promotion banner block for collection pages.
+
+  Accepts:
+  - block {object} - The block object with settings
+
+  Usage:
+  {% render 'block-promotion-banner', block: block %}
+{%- endcomment -%}
+
+{%- liquid
+  assign heading = block.settings.heading | default: 'Special Promotion'
+  assign text = block.settings.text | default: '<p>Add details about your promotion here</p>'
+  assign button_label = block.settings.button_label | default: 'Shop Now'
+  assign button_link = block.settings.button_link
+  assign color_scheme = block.settings.color_scheme | default: '1'
+  assign heading_size = block.settings.heading_size | default: 'h3'
+  assign banner_image = block.settings.image
+-%}
+
+<div class="grid-item product-grid-item promotion-banner-item" {{ block.shopify_attributes }}>
+  <div class="grid-item__content">
+    {%- if button_link != blank -%}
+      <a href="{{ button_link }}" class="grid-item__link promotion-banner__link">
+    {%- else -%}
+      <div class="grid-item__link promotion-banner__link">
+    {%- endif -%}
+    
+    <div class="promotion-banner__container color-scheme-{{ color_scheme }}">
+      {%- if color_scheme != 'none' -%}
+        {%- render 'color-scheme-texture', color_scheme: color_scheme -%}
+      {%- endif -%}
+      
+      {%- if banner_image != blank -%}
+        <div class="promotion-banner__image">
+          {%- render 'image-element',
+            img: banner_image,
+            loading: 'lazy',
+            sizeVariable: 'product',
+            classes: 'image-fit'
+          -%}
+        </div>
+      {%- endif -%}
+      
+      <div class="promotion-banner__overlay">
+        <div class="promotion-banner__content">
+          {%- if heading != blank -%}
+            <h3 class="promotion-banner__heading {{ heading_size }}">
+              {{ heading }}
+            </h3>
+          {%- endif -%}
+          
+          {%- if text != blank -%}
+            <div class="promotion-banner__description">
+              {{ text }}
+            </div>
+          {%- endif -%}
+          
+          {%- if button_label != blank and button_link != blank -%}
+            <div class="promotion-banner__button">
+              <span class="btn btn--primary btn--small">
+                {{ button_label }}
+              </span>
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+    
+    {%- if button_link != blank -%}
+      </a>
+    {%- else -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+<style>
+  .promotion-banner-item {
+    /* Inherit all grid-item styles */
+  }
+  
+  .promotion-banner__link {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .promotion-banner__container {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .promotion-banner__link:hover .promotion-banner__container {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  .promotion-banner__image {
+    position: relative;
+    width: 100%;
+    height: 100%; /* Square aspect ratio like product images */
+    overflow: hidden;
+  }
+  
+  .promotion-banner__image .image-fit {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .promotion-banner__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.3) 0%,
+      rgba(0, 0, 0, 0.1) 50%,
+      rgba(0, 0, 0, 0.6) 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+  }
+  
+  .promotion-banner__content {
+    position: relative;
+    z-index: 3;
+    padding: 1.5rem;
+    text-align: center;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    width: 100%;
+  }
+  
+  .promotion-banner__heading {
+    margin: 0 0 0.75rem 0;
+    font-weight: 600;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    color: white;
+  }
+  
+  .promotion-banner__description {
+    margin: 0 0 1rem 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: white;
+  }
+  
+  .promotion-banner__description p {
+    margin: 0;
+    color: white;
+  }
+  
+  .promotion-banner__button {
+    margin-top: 1rem;
+  }
+  
+  .promotion-banner__button .btn {
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    font-size: 0.875rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+  }
+  
+  .promotion-banner__button .btn:hover {
+    background-color: white;
+    border-color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Match product grid item structure */
+  .promotion-banner-item .grid-item__content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 100%;
+    background-color: var(--colorBody);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .promotion-banner-item .grid-item__link {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  
+  @media (max-width: 768px) {
+    .promotion-banner__content {
+      padding: 1rem;
+    }
+    
+    .promotion-banner__heading {
+      font-size: 1.1rem;
+    }
+    
+    .promotion-banner__description {
+      font-size: 0.85rem;
+    }
+  }
+</style>

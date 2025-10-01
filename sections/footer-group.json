@@ -1,0 +1,179 @@
+{
+  "type": "footer",
+  "name": "t:labels.footer_group",
+  "sections": {
+    "newsletter_KknGW4": {
+      "type": "newsletter",
+      "blocks": {
+        "title_HFQPWN": {
+          "type": "title",
+          "settings": {
+            "title": "Stay In Touch with Us",
+            "heading_size": "h2"
+          }
+        },
+        "text_NJBFJf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Sign up to the Style My Home for the latest design news, styling inspiration, events and offers.<\/p>"
+          }
+        },
+        "form_R7FkPH": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_HFQPWN",
+        "text_NJBFJf",
+        "form_R7FkPH"
+      ],
+      "settings": {
+        "color_scheme": "2",
+        "align_text": "left",
+        "image_width": "33",
+        "image_mask": "none",
+        "image_position": "right",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "footer-promotions": {
+      "type": "footer-promotions",
+      "blocks": {
+        "footer-promotions-0": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "button_label": "Optional button",
+            "button_link": "",
+            "color_scheme": "1"
+          }
+        },
+        "footer-promotions-1": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "button_label": "Optional button",
+            "button_link": "",
+            "color_scheme": "3"
+          }
+        },
+        "footer-promotions-2": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "button_label": "Optional button",
+            "button_link": "",
+            "color_scheme": "2"
+          }
+        }
+      },
+      "block_order": [
+        "footer-promotions-0",
+        "footer-promotions-1",
+        "footer-promotions-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "hide_homepage": false
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "image_TJVa9X": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/SMH_Logo_61de8d0f-d72e-4630-8d85-eebc2c64c3e6.jpg",
+            "image_mask": "none",
+            "link": ""
+          }
+        },
+        "menu_TkLp8L": {
+          "type": "menu",
+          "settings": {
+            "title": "About Us",
+            "menu": "ftr-about-us",
+            "enable_account_link": false
+          }
+        },
+        "footer-0": {
+          "type": "menu",
+          "settings": {
+            "title": "Services",
+            "menu": "ftr-services",
+            "enable_account_link": false
+          }
+        },
+        "menu_3WBxbU": {
+          "type": "menu",
+          "settings": {
+            "title": "Inspiration",
+            "menu": "ftr-inspiration",
+            "enable_account_link": false
+          }
+        },
+        "menu_PVAN69": {
+          "type": "menu",
+          "settings": {
+            "title": "Customer Service",
+            "menu": "ftr-customer-service",
+            "enable_account_link": false
+          }
+        },
+        "footer-1": {
+          "type": "contact",
+          "settings": {
+            "phone": "1300 016 131",
+            "contact": "",
+            "chat": "",
+            "enable_social": true
+          }
+        },
+        "footer-2": {
+          "type": "payment",
+          "disabled": true,
+          "settings": {
+            "show_payment_icons": true,
+            "show_locale_selector": true,
+            "show_currency_selector": true,
+            "show_currency_flags": true
+          }
+        }
+      },
+      "block_order": [
+        "image_TJVa9X",
+        "menu_TkLp8L",
+        "footer-0",
+        "menu_3WBxbU",
+        "menu_PVAN69",
+        "footer-1",
+        "footer-2"
+      ],
+      "settings": {
+        "show_newsletter": true,
+        "newsletter_richtext": "<p>Sign up to the Style My Home for the latest design news, styling inspiration, events and offers.<\/p>",
+        "footer_main_menu": true,
+        "show_copyright": false,
+        "copyright_text": "",
+        "policies_menu": ""
+      }
+    }
+  },
+  "order": [
+    "newsletter_KknGW4",
+    "footer-promotions",
+    "footer"
+  ]
+}

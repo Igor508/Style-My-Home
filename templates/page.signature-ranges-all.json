@@ -1,0 +1,328 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Signature Ranges",
+        "text": "<p><em>Timeless Hamptons Style, Thoughtfully Designed for Your Space<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_6911.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "At Style My Home, we’re a proudly Australian-owned small business with a passion for timeless design and quality craftsmanship. Our in-house team designs signature Hamptons-inspired furniture ranges that blend enduring beauty with practical functionality. Built to last and crafted using quality materials, every piece reflects our commitment to thoughtful design and long-lasting style."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/6_b06c3799-3816-440d-8800-5eb94c35a32d.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Ascot Range",
+        "heading_size": "h2",
+        "text": "<p>The Ascot Range stands out with its signature fretwork diagonal diamond design on the drawers and doors, creating a beautiful yet understated statement. The fretwork detailing is offset by its classic profile and simple brass knobs. This range is versatile to suit any home, whether it’s classic Hamptons, modern Hamptons, or even a contemporary space.<\/p>",
+        "button_label": "Explore The Ascot Range",
+        "button_link": "shopify:\/\/pages\/ascot",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_RgpntB": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0434.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "April Range",
+        "heading_size": "h2",
+        "text": "<p>The April range features fluted timber legs—a classic design element reimagined for modern interiors, adding subtle character without feeling overly traditional. Complementing this, the dining chair and stool with back showcase a beautifully curved rattan backrest that’s both comfortable and lightweight. Its airy panel allows light and sightlines to flow through, creating a spacious, open feel, while the gentle arch adds a soft, sophisticated touch perfect for coastal and transitional styles.<\/p>",
+        "button_label": "Explore The April Range",
+        "button_link": "shopify:\/\/pages\/april",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_c8fMjj": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_1754_copy.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Bobbin Range",
+        "heading_size": "h2",
+        "text": "<p>Blending the refined elegance of Hamptons style with the warmth of modern farmhouse living, our Bobbin Range introduces texture, charm, and timeless detail into any interior. Characterised by its signature spool-turned legs, this collection offers a fresh interpretation of traditional craftsmanship—perfectly suited to relaxed coastal or country-inspired spaces.<\/p>",
+        "button_label": "Explore The Bobbin Range",
+        "button_link": "shopify:\/\/pages\/bobbin",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_yd3wrr": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_8550.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Capri Range",
+        "heading_size": "h2",
+        "text": "<p>The Capri Slipcover Furniture Range blends laid-back elegance with timeless style. Featuring relaxed silhouettes and 100% linen removable slipcovers, each piece offers refined Hamptons-inspired comfort with everyday practicality. The range includes lounges, an armchair, bedhead, bed frame, and ottoman—perfect for creating a serene, stylish home.<\/p>",
+        "button_label": "Explore The Capri Range",
+        "button_link": "shopify:\/\/pages\/capri",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_BaqEjW": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6708-2.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Carter Range",
+        "heading_size": "h2",
+        "text": "<p>The Carter Range is a timeless range of cross-back dining chairs and kitchen stools that effortlessly blend coastal elegance with everyday functionality. Inspired by classic French bistro design and reimagined for modern Hamptons-style interiors, each piece is handcrafted from solid oak and finished with a softly padded linen seat for added comfort.<\/p>",
+        "button_label": "Explore The Carter Range",
+        "button_link": "shopify:\/\/pages\/carter",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_eGJnHi": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/15_3755b528-1fa6-4e98-87db-4afd7ca7e623.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Elliot & Ella Range",
+        "heading_size": "h2",
+        "text": "<p>The Elliot & Ella range offers timeless Hamptons-style bedside tables with practical charm. Elliot features a structured, classic profile, while Ella brings softer, feminine curves. Both include an open shelf and two drawers, available in various sizes and finishes to suit any interior.<\/p>",
+        "button_label": "Explore The Elliot & Ella Range",
+        "button_link": "shopify:\/\/pages\/ella-elliot",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_Cwy9fX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0944_bd0c0e96-8934-402d-aa71-aa22d1962e5f.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Kensington Range",
+        "heading_size": "h2",
+        "text": "<p>The Kensington range showcases timeless craftsmanship in solid oak, finished with durable lacquer to resist everyday wear. Featuring dining tables with plain or parquetry tops, a versatile bench, and a new elegant coffee table, each piece blends classic style with lasting quality.<\/p>",
+        "button_label": "Explore The Kenisngton Range",
+        "button_link": "shopify:\/\/pages\/kensington",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_NciPjW": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6938.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Milla Range",
+        "heading_size": "h2",
+        "text": "<p>The Milla range is a refined blend of form and function—crafted to bring natural organic curves and generous storage into your living space. At its heart are our signature coffee and side tables, complemented by versatile console pieces that elevate both style and practicality.<\/p>",
+        "button_label": "Explore The Milla Range",
+        "button_link": "shopify:\/\/pages\/milla",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_tVgEpH": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6880.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Plantation Range",
+        "heading_size": "h2",
+        "text": "<p>Introducing the Plantation Range - a thoughtfully curated collection that captures the relaxed elegance of tropical living with a nod to classic British Colonial design. Whether you're styling a breezy coastal retreat or creating that year-round “holiday at home” atmosphere, this range sets the tone for serene, stylish interiors. Crafted from Birchwood and American oak for enduring quality and lasting beauty.<\/p>",
+        "button_label": "Explore The Plantation Range",
+        "button_link": "shopify:\/\/pages\/plantation",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_prMngQ": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0406_d981c100-bee7-42da-acc7-de7f76922cad.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Regency Range",
+        "heading_size": "h2",
+        "text": "<p>The eye-catching yet timeless signature square moulding beneath the top profile is what defines our Regency Range, embodying effortless sophistication. Paired with the classic finishes of satin white or whitewash oak and versatile design features, this collection seamlessly complements Hamptons, coastal, or classic interiors.<\/p>",
+        "button_label": "Explore The Regency Range",
+        "button_link": "shopify:\/\/pages\/regency",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "disabled": true,
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_f4VM9K",
+    "text_and_image_RgpntB",
+    "text_and_image_c8fMjj",
+    "text_and_image_yd3wrr",
+    "text_and_image_BaqEjW",
+    "text_and_image_eGJnHi",
+    "text_and_image_Cwy9fX",
+    "text_and_image_NciPjW",
+    "text_and_image_tVgEpH",
+    "text_and_image_prMngQ",
+    "slideshow_image_WgN3EQ",
+    "promo_grid_benwK7"
+  ]
+}

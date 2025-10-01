@@ -1,0 +1,229 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "faq-0": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Frequently Asked Questions (FAQ)",
+            "text": "",
+            "align_text": "center"
+          }
+        },
+        "rich_text_m3hAGD": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Delivery and Collection From Stores",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "faq-1": {
+          "type": "question",
+          "settings": {
+            "title": "Do you deliver to PO Boxes?",
+            "text": "<p>Unfortunately we cannot deliver to PO Boxes.<\/p>"
+          }
+        },
+        "faq-2": {
+          "type": "question",
+          "settings": {
+            "title": "Can I collect my items from one of your stores?",
+            "text": "<p>Yes you can collect from our stores. Please refer to the <em>Delivery and Customer Collection <\/em>page <em><strong>here<\/strong><\/em> on our website for more information.<\/p>"
+          }
+        },
+        "question_79m9ek": {
+          "type": "question",
+          "settings": {
+            "title": "How long do I have to pick up my order?",
+            "text": "<p>Due to the limited storage space in our stores, we appreciate your order to be collected within 2-3 days of receiving a <em>ready for pick up notification, <\/em>or phone call.<\/p>"
+          }
+        },
+        "question_J3Vfwt": {
+          "type": "question",
+          "settings": {
+            "title": "What if I am not at my delivery address when my order arrives? ",
+            "text": "<p><span style=\"text-decoration:underline\">Furniture:<\/span><\/p><p>If you are not able to be home our drivers can leave your items in a place discussed prior to delivery.  <\/p><p>For furniture deliveries, if requested we can prior to delivery to ensure someone over the age of 18 will be available to receive the item, so if you know that you are not going to be available, please let us know. <\/p><p><span style=\"text-decoration:underline\">Homeware items:<\/span><\/p><p>Your delivery will either be left in a safe place, or redirected to your local post office\/courier distribution centre depending on the carrier.<\/p>"
+          }
+        },
+        "question_nyeaMA": {
+          "type": "question",
+          "settings": {
+            "title": "Can I track my delivery?",
+            "text": "<p>For homeware items, you will receive an email with your tracking number and a link to the carrier’s website once the item has been packed and is booked in for collection.<\/p><p><span style=\"text-decoration:underline\">Furniture<\/span><\/p><p>For any updates on furniture deliveries, please call your closest store for an update.  <\/p>"
+          }
+        },
+        "question_hhDEzJ": {
+          "type": "question",
+          "settings": {
+            "title": "What is the cost of delivery?",
+            "text": "<p>The cost of delivery varies depending on the size of the item and the delivery location. Please refer to our<em> Delivery and Customer Collection<\/em> page <a href=\"https:\/\/www.stylemyhome.com.au\/pages\/delivery-and-customer-collection-terms-and-conditions\" target=\"_blank\"><em><strong>here<\/strong><\/em><\/a><em><strong> <\/strong><\/em>for more information.  <\/p>"
+          }
+        },
+        "question_7xHaAz": {
+          "type": "question",
+          "settings": {
+            "title": "We live in rural QLD, do you deliver to these areas?",
+            "text": "<p>Yes, we have customers all over Australia however rural and remote deliveries require an individual quote from a carrier that services your area.  Please call your closest store for a quote.<\/p>"
+          }
+        },
+        "faq-3": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Returns, Refunds and Exchanges",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "faq-4": {
+          "type": "question",
+          "settings": {
+            "title": "Can I exchange an item for a change of mind?",
+            "text": "<p>Exchanged are available within 5 days from the date of purchase or date collected\/received.  Conditions apply so please see our returns policy <a href=\"https:\/\/www.stylemyhome.com.au\/pages\/returns-policy\" target=\"_blank\"><em><strong>here<\/strong><\/em><\/a> for more information.<\/p>"
+          }
+        },
+        "question_mVzYxK": {
+          "type": "question",
+          "settings": {
+            "title": "Can I return an item for a change of mind?",
+            "text": "<p>Yes, you can however you must do it within 5 days and a 15% restocking fee applies to any returns and refunds. Conditions apply so please see our returns policy <a href=\"https:\/\/www.stylemyhome.com.au\/pages\/returns-policy\" target=\"_blank\"><em><strong>here<\/strong><\/em><\/a> for more information.<\/p>"
+          }
+        },
+        "question_8ehAmG": {
+          "type": "question",
+          "settings": {
+            "title": "Can I return or exchange a rug? ",
+            "text": "<p>Unfortunately we do not accept exchanges or returns for any of our rug range.  Should the rug you have ordered not work in your space, we can offer a 85% refund and charge a 15% restocking fee.  If you can drop off at our store, there will be no delivery charges.  Should you need to send it back to our store, pick up will be $40 which will come from the balance of your refund.<\/p>"
+          }
+        },
+        "question_yDyUWz": {
+          "type": "question",
+          "settings": {
+            "title": "What happens if I receive my furniture damaged or it is faulty?",
+            "text": "<p>To report damage, please submit a <a href=\"https:\/\/www.stylemyhome.com.au\/pages\/damage\" target=\"_blank\">Damage Claim Form online here<\/a>. This form is reviewed by our quality team who are located outside of our showrooms and will contact you within 7- 10 working days.<\/p>"
+          }
+        },
+        "question_6AxHgj": {
+          "type": "question",
+          "settings": {
+            "title": "How long does it take for refunds to be processed?",
+            "text": "<p>When returning to a store, refunds of up to $100 are processed on the spot. Refunds that are greater than $100 may require management to process a bank deposit. When returning to our warehouse, refunds are typically processed within 14 days from receipt of the goods.<\/p>"
+          }
+        },
+        "question_zih8jV": {
+          "type": "question",
+          "settings": {
+            "title": "What is your warranty period? ",
+            "text": "<p>We provide a 12 month warranty on all of our furniture and lighting. <\/p><p>Style My Home is an Australian family business and it is important to us that you<br\/>are happy with your purchase.<\/p><p>Despite our best efforts, very infrequently production errors can occur. Where we<br\/>are made aware of an issue with the product quality within the 12 month warranty period we will endeavour to help by either repairing the product, providing a<br\/>refund of the purchase price, exchange the product or provide you a credit note for the purchase price of the product. This can be done at any of our stores, our staff will always try to assist. The best option will be determined after discussion with you.  <\/p>"
+          }
+        },
+        "question_BmUCrj": {
+          "type": "question",
+          "settings": {
+            "title": "Does the cost of furniture I see on your website and in store include delivery?",
+            "text": "<p>All prices are excluding delivery fees because we like to offer our customers the option of collecting their purchases from one of our stores or our warehouse.  If delivery is required and works best for you, we can organise this at an additional cost.<br\/><\/p>"
+          }
+        },
+        "question_yngeGr": {
+          "type": "question",
+          "settings": {
+            "title": "Can I click and collect on your website?",
+            "text": "<p>Yes you can.  When you have finished shopping and you are in your cart or checkout, you will be asked to select what type of delivery method you require.  e.g Click and Collect from Brisbane Showroom.<\/p>"
+          }
+        },
+        "rich_text_JbK9Km": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Additional Information",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "question_7wqNtH": {
+          "type": "question",
+          "settings": {
+            "title": "Where does your furniture come from? ",
+            "text": "<p>We source our furniture from around the world including China and Indonesia.  We have formed strong partnerships with our suppliers to ensure quality, ethical items at a reasonable price.<\/p>"
+          }
+        },
+        "question_Myn8dX": {
+          "type": "question",
+          "settings": {
+            "title": "What are the weight limits for chairs and stools?",
+            "text": "<p>Our chairs and stools have a standard weight limit of approximately 120kg.<\/p>"
+          }
+        },
+        "question_968YcV": {
+          "type": "question",
+          "settings": {
+            "title": "What type of glass is my coffee\/side table made out of?",
+            "text": "<p>We use tempered glass, or sometimes called safety glass on all of our products.<\/p>"
+          }
+        },
+        "question_9D4CYi": {
+          "type": "question",
+          "settings": {
+            "title": "Are your dining tables made from solid timber? ",
+            "text": "<p>Yes all of our tables are made from real oak timber.  Some of our tables feature a timber veneer top which allows our artisans to create patterns.  This veneer is approximately 1cm thick and is simply just a thinner slice of the oak timber used for the rest of the table.  <br\/><\/p>"
+          }
+        },
+        "question_x6H6hj": {
+          "type": "question",
+          "settings": {
+            "title": "What timber are your dining tables made from?",
+            "text": "<p>Mostly Oak although some of our newer ranges are made from white cedar.<\/p>"
+          }
+        },
+        "question_DGFXTY": {
+          "type": "question",
+          "settings": {
+            "title": "Are your fabric couches and chairs scotch guarded or protected?",
+            "text": "<p>No, our linens and fabrics are not scotch guarded nor have they been protected.  This is not something we are able to offer at this time. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-0",
+        "rich_text_m3hAGD",
+        "faq-1",
+        "faq-2",
+        "question_79m9ek",
+        "question_J3Vfwt",
+        "question_nyeaMA",
+        "question_hhDEzJ",
+        "question_7xHaAz",
+        "faq-3",
+        "faq-4",
+        "question_mVzYxK",
+        "question_8ehAmG",
+        "question_yDyUWz",
+        "question_6AxHgj",
+        "question_zih8jV",
+        "question_BmUCrj",
+        "question_yngeGr",
+        "rich_text_JbK9Km",
+        "question_7wqNtH",
+        "question_Myn8dX",
+        "question_968YcV",
+        "question_9D4CYi",
+        "question_x6H6hj",
+        "question_DGFXTY"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq"
+  ]
+}

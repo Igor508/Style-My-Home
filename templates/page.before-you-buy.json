@@ -1,0 +1,42 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_xy7a8V": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zHgiK8": {
+          "type": "heading",
+          "settings": {
+            "title": "Before You Buy",
+            "heading_size": "h2"
+          }
+        },
+        "text_U7NV8R": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>READY TO MAKE A PURCHASE?<\/strong><\/p><p>We're thrilled to have the opportunity to help you find beautiful pieces for your space. Congratulations on your latest choice; we hope it brings you joy every time you see it in your home!<\/p><p>Before placing your order, here are a few things to consider:<\/p><p><strong>WILL IT FIT IN MY SPACE?<\/strong><\/p><p>Ensure to review the product dimensions and measure your space accordingly. It's helpful to compare with your existing furniture for reference (see Tips below).<\/p><p><strong>FINISHES MAY VARY SLIGHTLY<\/strong><\/p><p>As many of our finishes are natural timber, the finish may vary minimally from the photos on the web.<\/p><p><strong>HOW LONG WILL IT TAKE TO ARRIVE?<\/strong><\/p><ul><li>For in-stock furniture, delivery or pick-up can be arranged within approximately 2 weeks to metro Sydney, Brisbane, and Sunshine Coast.<\/li><li>Interstate deliveries to ACT, VIC, SA, and WA will take approximately 3-4 weeks.<\/li><\/ul><p>For delivery times outside these areas, please call 1300 016 131 or email <a>hello@stylemyhome.com.au<\/a>.<\/p><p><strong>PICK UP<\/strong><\/p><p>Pick-up for in-stock furniture can be arranged within approximately 2 weeks. Our team will notify you when your items are ready for collection. Please bring a second person to help lift any items larger than a bedside table.<\/p><p><strong>DELIVERY<\/strong><\/p><p>Our standard delivery service includes placing your item(s) in the room of your choice on the ground floor. Additional services such as carrying items upstairs, unboxing, assembly, and rubbish removal can be arranged for a fee.<\/p><p>Please discuss these options with our sales team if required.<\/p><p><strong>INTERSTATE DELIVERY<\/strong><\/p><p>Interstate deliveries to ACT, VIC, SA, and WA will take approximately 3-4 weeks for in-stock items. Please note that interstate orders do not include:<\/p><ul><li>Carrying items upstairs<\/li><li>Unboxing items<\/li><li>Assembly of items<\/li><li>Removal of packaging materials<\/li><\/ul><p><strong>TIPS TO CONSIDER BEFORE MAKING YOUR PURCHASE<\/strong><\/p><p><strong>Measure Your Space:<\/strong><\/p><p>Consider your surrounding area and account for anything that can’t be moved out of the way. It can be helpful to lay masking or painter’s tape to outline the size of your piece to ensure a perfect fit.<\/p><p>Our team and stylists are there to help you choose the perfect pieces for your home but they are not responsible for making sure they will fit in your home.<\/p><p>You will need to check your item(s) will fit in your home by considering the following:<\/p><p><strong>Doorways<\/strong><\/p><p>Measure from the inside of your doorjambs. Be careful to note how wide your doors can open and accommodate for doorknobs. If the doors can be removed, that might be a good idea to prevent damages. Always try and choose the doors that might offer the most generous space. Delivery personnel are not authorised to remove doors.<\/p><p><strong>Stairways<\/strong><\/p><p>Measure the width of your stairway (taking into account if you have a handrail or post), and the height from the top and bottom steps to the ceiling. Be sure to look out for any sloped or curved surfaces. If your stairwell has a landing, make sure your piece can fit on and around it - both width and height. <\/p><p><strong>Obstacles<\/strong><\/p><p>Account for any low-hanging ceiling lamps or fans, breakable decorations that cannot be removed, stairway banisters or turns or angled ceilings or walls. Be sure to completely clear a path for your piece; it’s always helpful to make more space than you think you’ll need, if possible. Delivery personnel are not authorised to clear obstacles including existing furniture in your space.<\/p><p><strong>Hallways<\/strong><\/p><p>Be sure that every hallway on route to your final destination has enough room to accommodate your piece, especially if you anticipated any twist or turns you may have to make. Measure the height, width and depth, making sure the shortest measurement of your furniture is less than the width of your hallway.<\/p><p><strong>Outside Area<\/strong><\/p><p>Don’t forget to measure the area around the entry point you plan to take your furniture in. Be aware of gates, porches, outdoor and flower beds just to name a few. This always includes building lobbies and all paths to your apartment, loft or studio.<\/p><p><strong>Elevators<\/strong><\/p><p>If you live in a building with an elevator, it is essential that you measure not only the interior of your elevator but also the door openings themselves. Taking diagonal measurements from the bottom of the doors to the back upper corner of the elevator is helpful for taller pieces. Also, you may want to ask your building management about service elevator access. <\/p><p><strong>ON DELIVERY DAY<\/strong><\/p><p>Clear a Path: Plan your route and clear it out. Have a game plan for getting your furniture to its final location. Planning ahead can save time and hassle. Remember, the quickest route might not always be the easiest.<\/p><p>For more information, read our FAQ and warranty information here.<\/p><p>We look forward to helping you create a beautiful space!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zHgiK8",
+        "text_U7NV8R"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_xy7a8V"
+  ]
+}

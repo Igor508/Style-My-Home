@@ -1,0 +1,399 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "hero_video_fiXVrX": {
+      "type": "hero-video",
+      "settings": {
+        "full_width": true,
+        "title": "Creating your dream Hamptons Home",
+        "title_size": 40,
+        "subheading": "HAMPTONS INTERIOR STYLING",
+        "link_text": "Play",
+        "link": "",
+        "color_accent": "rgba(0,0,0,0)",
+        "text_align": "vertical-bottom horizontal-left",
+        "video_url": "https:\/\/youtu.be\/2WzUJ1T1uyE",
+        "overlay_opacity": 0,
+        "height": 650,
+        "height_mobile": 300
+      }
+    },
+    "rich_text_qNGtTx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_VwzQNf": {
+          "type": "heading",
+          "settings": {
+            "title": "Interior Styling and Design for Hamptons Homes",
+            "heading_size": "h1"
+          }
+        },
+        "text_UqkJ9N": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Our Interior designers provide in-home and virtual services to help you create your dream home with ease.<br><br>Whether you are looking to style a couple of rooms, your whole house or designing your home the building stage, we are here to make your vision and dream a reality. Our services are available in Brisbane, Gold Coast &amp; Sydney. Allow our stylists to create a home you never want to leave. Service fee is redeemable.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VwzQNf",
+        "text_UqkJ9N"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_and_image_MbxL7R": {
+      "type": "text-and-image",
+      "custom_css": [
+        "p {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/57_a2e2ed4b-054c-4406-99de-3633044ab3fe.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "In Home Styling Service",
+        "heading_size": "h1",
+        "text": "<p>Our Hamptons Interior Design Stylists will give you a call to book you in for an in home design consultation. From here, they'll take measurements and photos of the space and get a general feel for your home.<\/p><p>Our Stylists, serving Sydney, Brisbane, and Gold Coast, are here to help you bring your vision to life so understanding your brief is their top priority.<\/p><p><em>We service Sydney, Gold Coast, Brisbane & Noosa<\/em> areas. <em>Please get in contact for any other locations.<\/em><\/p>",
+        "button_label": "PRICING & ENQUIRIES",
+        "button_link": "https:\/\/www.stylemyhome.com.au\/pages\/in-home-styling",
+        "button_style": "secondary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_6Ndd8p": {
+      "type": "text-and-image",
+      "custom_css": [
+        "p {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0562_3d5a834e-4a20-42cf-86b8-bdd9405f1918.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Virtual Interior Design Service",
+        "heading_size": "h1",
+        "text": "<p>This interior design service will give you a clear plan and confidence to buy new pieces that are right for your home and lifestyle. Our Interior Design Stylists will guide you through the process by putting together mood boards, quotes, and organize the install, ensuring a seamless transformation for your space. Whether you're in Sydney, Brisbane, or the Gold Coast, our team is dedicated to bringing your vision to life.<\/p><p><em>Available Australia Wide<\/em><\/p>",
+        "button_label": "PRICING & ENQUIRIES",
+        "button_link": "https:\/\/www.stylemyhome.com.au\/pages\/virtual-styling",
+        "button_style": "secondary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_jY6yjG": {
+      "type": "text-and-image",
+      "custom_css": [
+        "p {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0525_e2e21677-2306-4582-b4b4-02351a437a37.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "15 MINUTE",
+        "title": "Free Discovery Call",
+        "heading_size": "h1",
+        "text": "<p>Are you ready to transform your home but unsure which service would be best for you? Book in a discovery call with a stylist to ask questions, gain clarity and confidence on the next steps of your home stying journey.<\/p>",
+        "button_label": "Book Now",
+        "button_link": "https:\/\/calendly.com\/stylemyhomestyling\/discovery-call",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "rich_text_6CpHW7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_bAxD7V": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "MEET OUR DESIGNERS",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_bAxD7V"
+      ],
+      "disabled": true,
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "2",
+        "divider": false
+      }
+    },
+    "text_and_image_6pDTYU": {
+      "type": "text-and-image",
+      "custom_css": [
+        "p {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Sammi_Web_Interior_Styling_Page.heic",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "MEET YOUR QLD DESIGNER",
+        "title": "Samantha Smith",
+        "heading_size": "h1",
+        "text": "<p>Sammi is our vibrant head Interior Designer, who has a passion for creating inspiring spaces that are aesthetically rich, while remaining purposeful.<\/p><p>Sammi has an advanced Diploma in Interior Design and has over 8 years experience working in the high end furniture industry.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_rnQFCY": {
+      "type": "text-and-image",
+      "custom_css": [
+        "p {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Amber_Web_Interior_Styling_Page.heic",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "MEET YOUR NSW DESIGNER",
+        "title": "Amber Stubbles",
+        "heading_size": "h1",
+        "text": "<p>Meet Amber, our dynamic Interior Stylist dedicated to crafting spaces that inspire and delight. With a sharp eye for detail and 8 years of experience in Styling, Amber brings her expertise to every project.<\/p><p>Amber holds a Diploma in Visual Merchandising and a Certificate IV in Interior Decoration, she excels in creating captivating environments tailored to her clients unique needs.<\/p><p>Amber will transform your space into an oasis of beauty and functionality.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "advanced_content_4dnXBc": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_jdAya6": {
+          "type": "liquid",
+          "settings": {
+            "code": "<div class=\"article fully-spaced-row--medium\">\n  <div class=\"container\">\n    <div class=\"align-left\"><h2 class=\"majortitle in-content megantic-h1\">Frequently Asked Interior Design Questions<\/h2><div class=\"user-content \"><p><em><strong>How much does the interior design service cost? <\/strong><\/em><strong><br><\/strong>The cost will depend on which service and how many rooms you'd like styled. Our in-home service is priced at $250 - $700. Our Virtual service is priced at $99-$450.<\/p><p><\/p><p><em><strong>What is the usual turn around time for the service from start to finish?<\/strong><\/em><strong><br><\/strong>We can work around your timeframe! The quickest turn around time is 1-2 weeks for QLD customers &amp; 3 weeks for NSW customers.<\/p><p><\/p><p><em><strong>How long are the interior design consultations?<\/strong><\/em><strong><br><\/strong>In home and virtual consultations are 1 hour long. We want to make sure we have all the information we need.<\/p><p><\/p><p><em><strong>How long does the delivery take?<br><\/strong><\/em>Delivery timeframes will depend on your location. For QLD clients, you can have delivery as early as 1 week after purchase as our warehouse is based in Brisbane. Lead time for Interstate deliveries is 2-3 weeks.<\/p><p><\/p><p><em><strong>How many hours does the install take?<br><\/strong><\/em>Installation will take approximately 2-4 hours.<\/p><p><\/p><p><em><strong>Do I need to be at home while the install is happening?<br><\/strong><\/em>Not necessarily. Our designers love to reveal the overall install so if you cant be there, its not a problem! <\/p><p><em><strong>Is the consultation fee redeemable?<\/strong><\/em><strong><br><\/strong>Yes, the consultation fee is redeemable when you purchase over a certain amount. Please check In home &amp; Virtual Service pages for individual spend.<\/p><p><em><strong>Can you work with other furniture I already own? <\/strong><\/em>Absolutely, our stylists are experts in creating cohesive designs incorporating your loved furniture and homewares.<\/p><\/div><div class=\"lightly-spaced-row-above\">\n          <a class=\"btn btn--primary\" href=\"https:\/\/web.archive.org\/web\/20240620181417\/https:\/\/calendly.com\/stylemyhomestyling\/discovery-call\">BOOK A FREE CALL<\/a>\n        <\/div><\/div>\n  <\/div>\n<\/div>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_jdAya6"
+      ],
+      "custom_css": [
+        ".megantic-h1 {font-size: 36px !important; color: #2d3d5b; line-height: 1.2em !important; font-family: Amiri, serif !important; font-weight: 400 !important; font-style: normal !important; padding: 0; border: 0; font: inherit; vertical-align: baseline;}",
+        "p {font-size: 15px; line-height: 1.6em; color: #2d3d5b; background: #fff;}",
+        ".article .container {max-width: 800px; margin: 0 auto;}",
+        ".lightly-spaced-row-above {margin-top: 1.75em;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "space_around": true
+      }
+    },
+    "testimonials_ptEwNK": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_NJWJj6": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>I can’t recommend Amber at the Sydney store enough. She totally transformed our house into a home. From the initial consultation I was so excited with Ambers ideas. She was so easy to work with and really took on board my style and vision. I was amazed with the mood boards she produced and when I seen the finished product I just couldn’t believe how beautiful it all came together. I will be a customer for life now.<\/p>",
+            "author": "Louise C",
+            "author_info": "NSW"
+          }
+        },
+        "testimonial_dagAqW": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>It's been such a pleasure to deal with \"Sammi\" from Style My Home<br\/>A charming young Lady so professional and a gift of knowledge to style any home. I had a brief consultation with \"Sammi\" and then left it to her and the end result was amazing. I had a 2 Bedroom unit in Noosaville and everybody was so delighted with the Units presentation that within 3 days I had a contract to sell $300,000 more than any unit has been sold in the complex to date. I could not endorse the services of SMH and \"Sammi\" more highly<\/p>",
+            "author": "Bruce B",
+            "author_info": "QLD"
+          }
+        },
+        "testimonial_ztT6pW": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Amber did an amazing job styling our beautiful Hampton home. She was so easy to work with and really went out of her way to accommodate all of our requests. The quality of the furniture and artwork pieces is exceptional. Our experience with Style My Home Sydney has been the best part of our building and styling journey. We highly recommend this team to anyone looking for beautiful Hampton style interiors!<\/p>",
+            "author": "Beth L",
+            "author_info": "NSW"
+          }
+        },
+        "testimonial_aPJCKN": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Right from the start my partner and I where very impressed. Sammi visited very promptly and completely grasped exactly what we where looking for. The genuine care, understanding and professionalism shown by the interior designer was second to none.<\/p>",
+            "author": "Mitch D",
+            "author_info": "QLD"
+          }
+        },
+        "testimonial_PDyDwh": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>I stumbled across Style My Home on Facebook, and I’m so glad I did! Amber was an absolute pleasure to work with. We had an initial virtual meeting where we discussed the style I wanted to achieve, and less than a week later, I received a mood board that I instantly fell in love with. Amber, I can’t thank you enough. I absolutely adore the furniture I selected with your guidance. I find myself constantly admiring the couches, dining table, chairs, accessories, and wall art. I’m looking forward to reaching out again in 2025 to focus on other rooms in my home. Thanks again, Amber I’ll see you in 2025!<\/p>",
+            "author": "Addie D",
+            "author_info": "NSW"
+          }
+        },
+        "testimonial_JfGNM8": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Engaging Sammi from Style My Home was one of the best decisions I made when renovating. She translated and delivered my ‘modern farmhouse’ vision better than I could have imagined. We purchased statement furniture, rugs, decor and lamps from the store through Sammi, and the team went above and beyond to help with my myriad requests along the way. Each new piece works beautifully with the items we already had. Sammi’s flair for design and natural intuition is exceptional.<\/p>",
+            "author": "Alice B",
+            "author_info": "QLD"
+          }
+        },
+        "testimonial_fYLKth": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>We had Sammi help us create our dream home. She was amazing from start to finish. Listened to our brief and went above and beyond to help us. The quality of their furniture is amazing. I would give 10 stars if I were able to.<\/p>",
+            "author": "Sharon G",
+            "author_info": "QLD"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_NJWJj6",
+        "testimonial_dagAqW",
+        "testimonial_ztT6pW",
+        "testimonial_aPJCKN",
+        "testimonial_PDyDwh",
+        "testimonial_JfGNM8",
+        "testimonial_fYLKth"
+      ],
+      "settings": {
+        "title": "Our Client's Experiences",
+        "align_text": "center",
+        "round_images": true,
+        "color_scheme": "2"
+      }
+    },
+    "slideshow_weVALX": {
+      "type": "slideshow",
+      "blocks": {
+        "hero_tQayPX": {
+          "type": "hero",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 70,
+            "subheading": "",
+            "link": "shopify:\/\/pages\/interior-styling-past-projects",
+            "link_text": "PAST PROJECTS",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#ffffff",
+            "text_align": "vertical-bottom horizontal-right",
+            "image": "shopify:\/\/shop_images\/Website_Wide_Pages_-IP.gif",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "hero_tQayPX"
+      ],
+      "settings": {
+        "full_width": false,
+        "desktop_size": 0,
+        "mobile_size": 0,
+        "style": "minimal",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "text_and_image_KPPBBi": {
+      "type": "text-and-image",
+      "disabled": true,
+      "custom_css": [
+        "p {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6938_e2359768-44b7-4e47-ab77-c94d268a8687.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "What our Customers have to say",
+        "heading_size": "h1",
+        "text": "<p><em><strong>Louise C<\/strong><\/em><br\/>I can’t recommend Amber at the Sydney store enough. She totally transformed our house into a home. From the initial consultation I was so excited with Ambers ideas. She was so easy to work with and really took on board my style and vision. I was amazed with the mood boards she produced and when I seen the finished product I just couldn’t believe how beautiful it all came together. I will be a customer for life now.<\/p><p><em><strong>Bruce B<\/strong><\/em><br\/>It's been such a pleasure to deal with \"Sammi\" from Style My Home<br\/>A charming young Lady so professional and a gift of knowledge to style any home. I had a brief consultation with \"Sammi\" and then left it to her and the end result was amazing. I had a 2 Bedroom unit in Noosaville and everybody was so delighted with the Units presentation that within 3 days I had a contract to sell $300,000 more than any unit has been sold in the complex to date. I could not endorse the services of SMH and \"Sammi\" more highly<\/p><p><em><strong>Sharon G<\/strong><\/em><br\/>We had Sammi help us create our dream home. She was amazing from start to finish. Listened to our brief and went above and beyond to help us. The quality of their furniture is amazing. I would give 10 stars if I were able to.<\/p><p><em><strong>Alice B<\/strong><\/em><em><br\/><\/em>Engaging Sammi from Style My Home was one of the best decisions I made when renovating. She translated and delivered my ‘modern farmhouse’ vision better than I could have imagined. We purchased statement furniture, rugs, decor and lamps from the store through Sammi, and the team went above and beyond to help with my myriad requests along the way. Each new piece works beautifully with the items we already had. Sammi’s flair for design and natural intuition is exceptional.<\/p><p><em><strong>Mitch D<\/strong><\/em><br\/>Right from the start my partner and I where very impressed. Sammi visited very promptly and completely grasped exactly what we where looking for. The genuine care, understanding and professionalism shown by the interior designer was second to none.<\/p><p><em><strong>Addie Douglas<br\/><\/strong><\/em>I stumbled across Style My Home on Facebook, and I’m so glad I did! Amber was an absolute pleasure to work with. We had an initial virtual meeting where we discussed the style I wanted to achieve, and less than a week later, I received a mood board that I instantly fell in love with. Amber, I can’t thank you enough. I absolutely adore the furniture I selected with your guidance. I find myself constantly admiring the couches, dining table, chairs, accessories, and wall art. I’m looking forward to reaching out again in 2025 to focus on other rooms in my home. Thanks again, Amber I’ll see you in 2025!<\/p><p><em><strong>Beth Lam<\/strong><\/em><br\/>Amber did an amazing job styling our beautiful Hampton home. She was so easy to work with and really went out of her way to accommodate all of our requests. The quality of the furniture and artwork pieces is exceptional. Our experience with Style My Home Sydney has been the best part of our building and styling journey. We highly recommend this team to anyone looking for beautiful Hampton style interiors!<\/p>",
+        "button_label": "BOOK A CONSULTATION",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "contact_form_QaxThC": {
+      "type": "contact-form",
+      "settings": {
+        "title": "Book An Interior Design Consultation",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "text": "<p>Please ensure to note which state the project will take place so we can best direct your enquiry.<\/p>",
+        "show_phone": true,
+        "narrow_column": true,
+        "color_scheme": "3"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero_video_fiXVrX",
+    "rich_text_qNGtTx",
+    "text_and_image_MbxL7R",
+    "text_and_image_6Ndd8p",
+    "text_and_image_jY6yjG",
+    "rich_text_6CpHW7",
+    "text_and_image_6pDTYU",
+    "text_and_image_rnQFCY",
+    "advanced_content_4dnXBc",
+    "testimonials_ptEwNK",
+    "slideshow_weVALX",
+    "text_and_image_KPPBBi",
+    "contact_form_QaxThC"
+  ]
+}

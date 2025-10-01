@@ -1,0 +1,79 @@
+{%- comment -%}
+  Renders collection description with read more functionality.
+  
+  Accepts:
+  - description {string} - The collection description
+  - max_length {number} - Maximum characters before showing read more (default: 300)
+  - class {string} - Additional CSS classes
+  
+  Usage:
+  {% render 'collection-description-with-readmore', description: collection.description %}
+{%- endcomment -%}
+
+{%- liquid
+  assign max_length = max_length | default: 300
+  assign class = class | default: 'rte--collection-desc enlarge-text'
+  assign description_text = description | strip_html
+  assign is_long = false
+  
+  if description_text.size > max_length
+    assign is_long = true
+  endif
+-%}
+
+{%- if description != blank -%}
+  <div class="collection-description-wrapper">
+    <div class="collection-description {{ class }}" data-description-container>
+      {%- if is_long -%}
+        <div class="description-short" data-description-short>
+          {{ description_text | truncate: max_length, '...' | replace : '&nbsp;', '' }}
+        </div>
+        <div class="description-full" data-description-full style="display: none;">
+            {{ description }}        
+        </div>
+        <button class="btn btn--secondary read-more-btn" data-read-more-btn>
+          <span class="read-more-text">Read More</span>
+          <span class="read-less-text" style="display: none;">Read Less</span>
+        </button>
+      {%- else -%}
+        {%- render 'rte', slot: description, class: class -%}
+      {%- endif -%}
+    </div>
+  </div>
+
+  {%- if is_long -%}
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const container = document.querySelector('[data-description-container]');
+        if (!container) return;
+        
+        const readMoreBtn = container.querySelector('[data-read-more-btn]');
+        const descriptionShort = container.querySelector('[data-description-short]');
+        const descriptionFull = container.querySelector('[data-description-full]');
+        const readMoreText = container.querySelector('.read-more-text');
+        const readLessText = container.querySelector('.read-less-text');
+        
+        if (readMoreBtn && descriptionShort && descriptionFull) {
+          readMoreBtn.addEventListener('click', function() {
+            const isExpanded = descriptionFull.style.display !== 'none';
+            
+            if (isExpanded) {
+              // Collapse
+              descriptionShort.style.display = 'block';
+              descriptionFull.style.display = 'none';
+              readMoreText.style.display = 'inline';
+              readLessText.style.display = 'none';
+            } else {
+              // Expand
+              descriptionShort.style.display = 'none';
+              descriptionFull.style.display = 'block';
+              readMoreText.style.display = 'none';
+              readLessText.style.display = 'inline';
+            }
+          });
+        }
+      });
+    </script>
+  {%- endif -%}
+{%- endif -%}
+

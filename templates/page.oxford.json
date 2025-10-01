@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Oxford Range",
+        "text": "<p><em>Understated elegance for every room in your home<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_0519_copy.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "The Oxford Range captures the timeless beauty of traditional raised panel cabinetry, offering the look of custom built-in joinery at a fraction of the cost. Designed to be both elegant and versatile, each piece combines refined detailing with practical storage solutions that move with you from home to home."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "1",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/newfurniture_6_2c682669-e612-442d-880b-4e1cf2013f7f.png",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/Hamptons_round_oak_side_table_with_shelf.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Classic Hamptons Elegance with Architectural Detailing",
+        "heading_size": "h2",
+        "text": "<p>A signature range that blends timeless Hamptons charm with refined architectural detailing. At the heart of each piece lies our distinctive <strong>stepped block moulding<\/strong>, a contemporary take on classic dentil trim, lending each item subtle grandeur and bespoke craftsmanship.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "1",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0641.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/dentil_trim.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p>The <strong>stepped block moulding<\/strong> is the hallmark of this range – a series of evenly spaced rectangular blocks that wrap around table aprons, drawer surrounds, and top rails. This thoughtful detailing adds a sense of rhythm and visual interest, reminiscent of traditional millwork found in heritage coastal homes. Designed to feel elevated yet approachable, the moulding detail gives a layered, structured feel that complements both formal and relaxed interiors.<br\/><br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "1",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "oxford-range",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "charlotte-chesterfield-linen-bedhead",
+            "vertical": 23,
+            "horizontal": 61
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "regency-large-bedside-table",
+            "vertical": 47,
+            "horizontal": 89
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "yasmin-distressed-transitional-white-blue-grey-rectangle-rug",
+            "vertical": 77,
+            "horizontal": 70
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/Yasmin_c807762c-b5b9-4dac-9cfe-300e4acbf0e7.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_9897.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Regency Curved Medium Console – <\/strong>A medium-sized curved console with no sharp corners, perfect for high-traffic areas. Plus, it features a handy drawer and shelf.<\/p><p><strong>Regency Bedside Tables (Medium & Large) –<\/strong> A two-drawer design with an open shelf, ideal for books, décor, or bedside essentials. Available in 60cm and 75cm widths.<\/p><p><strong>Regency Chest of Drawers –<\/strong> Available in two sizes: a wide version for maximum storage and a narrow, taller option for smaller spaces.<\/p><p><strong>Regency Round Side Table –<\/strong> A classic, versatile piece that pairs beautifully with armchairs or sofas.<\/p><p><strong>Regency Glass Cabinet (Single & Double Door) –<\/strong> Features elegant Hamptons cross detailing on the glass doors, with the highly coveted Regency moulding beneath the crown.<\/p><p><strong>Regency Entertainment Unit – <\/strong>Just landed!<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "1",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_8563.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Regency?",
+        "heading_size": "h2",
+        "text": "<p><strong>Timeless & Elegant –<\/strong> The classic square moulding and clean detailing make this range a forever-stylish choice.<\/p><p><strong>Versatile for Any Space –<\/strong> From bedsides, chests of drawers, cabinets, consoles, side tables, and entertainment units, this collection offers both compact and large-scale options, making it perfect for any space.<\/p><p><strong>Designed for Functionality – <\/strong>Thoughtfully designed drawers and shelves make these pieces not just beautiful but highly practical.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "1",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_0634-2.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available in oak or satin white",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/14_73d350a3-fc45-4300-aa3e-4a9e0f38b6b7.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Consistent round brass knobs across the range",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/1_e2c8b891-d04b-4bba-a85c-43f79ed7f7f9.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Drawers on smooth metal runners",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the regency collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/regency-range-spotlight",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/15_7a4e327e-9aef-4374-92bc-23156e4e2ed0.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}

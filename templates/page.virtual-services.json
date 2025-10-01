@@ -1,0 +1,383 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_L7zWdm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_y4YzU7": {
+          "type": "heading",
+          "settings": {
+            "title": "Virtual Consultations | Bringing Our Showrooms To You",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_y4YzU7"
+      ],
+      "custom_css": [
+        ".index-section {margin: 0px 0;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0519_copy.jpg"
+          }
+        },
+        "image_bb9HhT": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_9458copy.heic"
+          }
+        },
+        "image_zJLHye": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_1697_copy.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe",
+        "image_bb9HhT",
+        "image_zJLHye"
+      ],
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "rich_text_TNgiyP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_WWUAqa": {
+          "type": "heading",
+          "settings": {
+            "title": "Can't visit one of our showrooms? We have lots of options for you...",
+            "heading_size": "h2"
+          }
+        },
+        "text_8xW9ek": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "At Style My Home, we believe that furnishing and styling your home should be easy, enjoyable, and stress-free. That's why we're excited to offer Virtual Consultations, bringing our Hamptons Showroom directly to you—no matter where you are."
+          }
+        }
+      },
+      "block_order": [
+        "heading_WWUAqa",
+        "text_8xW9ek"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_with_icons_pRXBkR": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_UVxqf4": {
+          "type": "text_block",
+          "settings": {
+            "icon": "phone",
+            "title": "Virtual Consultation",
+            "text": "<p>Connect virtually with a member of our showroom team to show your desired furniture item, fabrics and finishes. Our team can assist you making your purchase over the phone or guide you online. We are here to answer all of your questions!<\/p>"
+          }
+        },
+        "text_block_AQxXXG": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Want to see a finish up close but can't get to a showroom?",
+            "text": "<p>Our Virtual Consultation Service was made for you! Simply make an appointment and we'll take you around our stores.<\/p>"
+          }
+        },
+        "text_block_Tg9x39": {
+          "type": "text_block",
+          "settings": {
+            "icon": "cart",
+            "title": "Making online shopping easier",
+            "text": "<p>We understand, online shopping for large pieces like a dining table or sofa can be really difficult. This service will take the pressure off and help you make those decision with certainty.<\/p>"
+          }
+        },
+        "text_block_NajCMn": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "See your dream piece in real life",
+            "text": "<p>Unsure if the piece you've fallen for will be as good in real life as it looks in photos? Take the guesswork out and see for yourself. We'll show you all the design details close up.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_UVxqf4",
+        "text_block_AQxXXG",
+        "text_block_Tg9x39",
+        "text_block_NajCMn"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 2,
+        "icon_color": "#2d3d5b",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "text_and_image_8G7VBi": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/air-bnb-property-styling-brisbane_e2971320-125e-482f-af1a-46cae80c07ed.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Sit Back, Relax & Let Us Help You",
+        "heading_size": "h1",
+        "text": "<p>From the comfort of your own home, you can now book a one-on-one virtual consultation with a member of our team. <\/p><p>Let us guide you through our carefully curated collection of furniture, art, rugs, and decor in our Showrooms.<\/p><p>Whether you’re unsure about colour choices, finishes, or how to style a space, our team is here to provide personalised advice and recommendations tailored to your needs and vision.<\/p>",
+        "button_label": "Complete The Form Below",
+        "button_link": "",
+        "button_style": "secondary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "rich_text_heLwMj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_r8XXzD": {
+          "type": "heading",
+          "settings": {
+            "title": "What To Expect",
+            "heading_size": "h2"
+          }
+        },
+        "text_n3ENX7": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<b>Personalised Guidance:<\/b><p>We’ll walk you through our showroom, helping you explore the best options for your space.<\/p><p>\n<\/p><p><\/p>\n<b>Friendly Advice:<b><\/b><\/b><p>Get recommendations on fabrics and finishes, furniture choices and homewares, helping you ensure your home feels cohesive and stylish.<\/p>\n<p><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_r8XXzD",
+        "text_n3ENX7"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_with_icons_wjLwmR": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_BMqUz4": {
+          "type": "text_block",
+          "settings": {
+            "icon": "calendar",
+            "title": "Complete The Form Below",
+            "text": "<p>Whilst we can get very busy in store, our team endeavours to fulfil your request within 2 hours.  Simply complete the form below and a staff member will be in touch as soon as possible. Connect with us from your phone, tablet, or computer.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_BMqUz4"
+      ],
+      "name": "t:labels.text_columns_with_386",
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 2,
+        "icon_color": "#000000",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "contact_form_JqrbXC": {
+      "type": "contact-form",
+      "name": "t:labels.contact_form",
+      "settings": {
+        "title": "Contact us",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "text": "<p>Please complete this form with your request. <\/p>",
+        "show_phone": true,
+        "narrow_column": true,
+        "color_scheme": "none"
+      }
+    },
+    "text_and_image_dPkjmW": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/11_eda2afd2-e96f-45d8-9bb9-799a3185f0c3.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Ready to step into our Hamptons Showrooms Virtually?",
+        "heading_size": "h2",
+        "text": "<p>Discover the beauty of our showrooms and find your treasured pieces today!<br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": true
+      }
+    },
+    "testimonials_VBQWVe": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_XeBzRN": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>The Showroom is exquisite! The furniture is beautiful, classic and well made. Justine is so helpful with design and placement advice. Such a lovely and professional person to engage with whilst making big decisions.<\/p>",
+            "author": "Lynn S",
+            "author_info": ""
+          }
+        },
+        "testimonial_xAC6Tx": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>Very helpful staff and delivered very quickly - product exactly what I expected and very happy with purchases<\/p>",
+            "author": "Vanessa T",
+            "author_info": ""
+          }
+        },
+        "testimonial_bH7H9i": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>I absolutely love our new office chair, the colour and quality is stunning. The team were excellent with helping me choose! Thank you<\/p>",
+            "author": "Toni J",
+            "author_info": ""
+          }
+        },
+        "testimonial_WiaUCG": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "5-stars",
+            "testimonial": "<p>The table is extremely sturdy and solid and gorgeous and very well made.<br\/>Thanks Style my home.<\/p>",
+            "author": "Natalie P",
+            "author_info": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_XeBzRN",
+        "testimonial_xAC6Tx",
+        "testimonial_bH7H9i",
+        "testimonial_WiaUCG"
+      ],
+      "name": "t:labels.testimonials",
+      "settings": {
+        "title": "From our customers",
+        "align_text": "center",
+        "round_images": true,
+        "color_scheme": "3"
+      }
+    },
+    "promo_grid_wRfjrc": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_RqyGKb": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Want an Interior Designer To Come To Your Home?",
+            "textarea": "Explore our In Home Interior Styling options.",
+            "cta_text1": "Discover In Home Styling",
+            "cta_link1": "shopify:\/\/pages\/interior-styling",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_1704_copy_64fca71f-102b-4d75-a8ac-54035dccf7fa.jpg",
+            "video_url": "",
+            "width": "100",
+            "height": 500,
+            "text_align": "vertical-top horizontal-left",
+            "color_accent": "#ffffff"
+          }
+        },
+        "advanced_k7nwgY": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Rather engage an Interior Designer Virtually?",
+            "textarea": "Explore our virtual interior styling options.",
+            "cta_text1": "Discover Virtual Interior Styling",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/pages\/interior-styling",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_0012_copy.heic",
+            "video_url": "",
+            "width": "100",
+            "height": 500,
+            "text_align": "vertical-top horizontal-left",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_RqyGKb",
+        "advanced_k7nwgY"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": true,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_L7zWdm",
+    "slideshow_image_WgN3EQ",
+    "rich_text_TNgiyP",
+    "text_with_icons_pRXBkR",
+    "text_and_image_8G7VBi",
+    "rich_text_heLwMj",
+    "text_with_icons_wjLwmR",
+    "contact_form_JqrbXC",
+    "text_and_image_dPkjmW",
+    "testimonials_VBQWVe",
+    "promo_grid_wRfjrc"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "sections": {
+    "promo-grid": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner": {
+          "type": "banner",
+          "settings": {
+            "heading": "15% off Storewide",
+            "text": "",
+            "link": "",
+            "label": "",
+            "color_scheme": "1"
+          }
+        }
+      },
+      "block_order": [
+        "banner"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "\/* Universal override for your specific section *\/[id*=\"promo-grid\"] *,[class*=\"promo\"] *,[class*=\"banner\"] *,[class*=\"card\"] * {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "1757332972f8e8e29c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d228485_M38dcr": {
+          "type": "ai_gen_block_d228485",
+          "settings": {
+            "title": "",
+            "subtitle": "",
+            "text_alignment": "center",
+            "image": "shopify:\/\/shop_images\/DSC_5016_copy_0a6aa53e-92e3-4a99-8d3b-013603b96b90.jpg",
+            "image_height": 560,
+            "button_text": "Shop now",
+            "hotspot_size": 40,
+            "hotspot_color": "#32415e",
+            "hotspot_border_color": "#32415e",
+            "hotspot_icon_color": "#ffffff",
+            "popup_position": "left",
+            "popup_width": 320,
+            "popup_bg_color": "#ffffff",
+            "popup_border_color": "#efebeb",
+            "popup_text_color": "#42434d",
+            "price_color": "#272831",
+            "sale_price_color": "#ba4444",
+            "button_bg_color": "#313652",
+            "button_text_color": "#ffffff",
+            "button_hover_color": "#2d3d5b",
+            "section_bg_color": "#ffffff",
+            "title_color": "#2d3d5b",
+            "subtitle_color": "#42434d",
+            "title_size": 32,
+            "subtitle_size": 18,
+            "section_padding": 40,
+            "image_border_radius": 12,
+            "hotspot_1_enabled": true,
+            "hotspot_1_x": 57,
+            "hotspot_1_y": 48,
+            "hotspot_1_product": "alice-oval-table-natural-oak",
+            "hotspot_2_enabled": true,
+            "hotspot_2_x": 41,
+            "hotspot_2_y": 16,
+            "hotspot_2_product": "anderson-sand-quartz-bowl",
+            "hotspot_3_enabled": true,
+            "hotspot_3_x": 79,
+            "hotspot_3_y": 71,
+            "hotspot_3_product": "augusta-luxury-dining-chair",
+            "hotspot_4_enabled": false,
+            "hotspot_4_x": 40,
+            "hotspot_4_y": 60,
+            "hotspot_4_product": "",
+            "hotspot_5_enabled": false,
+            "hotspot_5_x": 70,
+            "hotspot_5_y": 25,
+            "hotspot_5_product": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d228485_M38dcr"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {}
+        },
+        "promotion_banner_NHjTAP": {
+          "type": "promotion_banner",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC_0329_59a31c7f-67ec-4eb1-9ee7-60d2dcfdcaf2.jpg",
+            "heading": "Special Promotion",
+            "text": "<p>Add details about your promotion here<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "insert_index": 2,
+            "color_scheme": "1",
+            "heading_size": "h3"
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "grid_style": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "promotion_banner_NHjTAP",
+        "product_grid"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapse_filters": false,
+        "enable_color_swatches": true,
+        "enable_sort": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq_69MH7c": {
+      "type": "faq",
+      "blocks": {
+        "question_zdUtNV": {
+          "type": "question",
+          "settings": {
+            "title": "What are Hamptons style mirrors?",
+            "text": "<p>A Hamptons-style mirror is defined by its classic lines, simple detailing, and timeless finishes that never go out of style.  Much like the broader Hamptons aesthetic, these mirrors favour understated elegance over trend-driven design, making them a versatile addition to any home not just a Hamptons home. You’ll often find them in crisp white, black, or nickel finishes.These mirrors are designed to enhance light and space while blending seamlessly into your home—whether styled above a console or buffet,  in a hallway or in a bedroom. True to Hamptons form, they feel fresh, refined, and enduring, making them a smart investment for any home that values timeless beauty over short-lived trends.<\/p>"
+          }
+        },
+        "question_tKTN8Q": {
+          "type": "question",
+          "settings": {
+            "title": "Where should I place my mirror?",
+            "text": "<p>Ideal locations include entryways, above console tables, over mantels, or in bathrooms and bedrooms. Mirrors can visually expand a room and enhance natural light—both key principles of Hamptons design.<\/p><p><\/p>"
+          }
+        },
+        "question_T6Eitp": {
+          "type": "question",
+          "settings": {
+            "title": "What shaped mirror should I choose?",
+            "text": "<p>Of course this comes dpwn to personal preference. The shape of your mirror should complement both the function of the room and the style of your home—and in Hamptons interiors, it’s all about creating balance, elegance, and softness. Here’s a quick guide to help you choose the right shape:<\/p><ul><li><strong>Catherdral\/ Arch Mirrors<\/strong>: Perfect for softening sharp angles and adding height. The gentle curve of an arch mirror brings a sense of relaxed sophistication, especially above a console or bedhead. Our Cathedral full height mirror is perfect for your walk in wardrobe.<\/li><li><strong>Rectangular Mirrors<\/strong>: A timeless, go-to shape that works well in nearly every room. Ideal for a longer console in entryways or living rooms rectangular mirrors offer clean lines and structure—very true to the Hamptons aesthetic.<\/li><li><strong>Round Mirrors<\/strong>: Excellent for creating a focal point and breaking up square or boxy layouts. A round mirror brings balance and movement to a space, especially in smaller areas likeabove a console in an entry or living space, in  powder rooms or above a dresser. Round mirrors tend to be the most popular choice.<\/li><li><strong>Quatrefoil Mirrors<\/strong>: This is a statement choice, perfect for adding a touch of classic detail. This shape works beautifully in formal entryways or as a statement piece in a hallway or in a dining  or living room, blending timeless charm with subtle drama.<\/li><\/ul><p>When in doubt, choose a mirror shape that complements the furniture below it and enhances the flow of your room. In Hamptons design, the goal is always elegance with ease.<\/p>"
+          }
+        },
+        "question_dMcXKU": {
+          "type": "question",
+          "settings": {
+            "title": "How are the mother of pearl mirrors made?",
+            "text": "<p>Our mother of pearl round mirrors are beautifully handcrafted and available in two distinct styles—each designed to bring natural elegance and coastal charm to your space.<\/p><p>The Vine round mirror features a delicate leaf-like inlay pattern, evoking the softness of nature and adding a sense of movement and detail to your wall. The iridescent shells shimmer gently as they catch the light, creating a calming, organic focal point that works beautifully in bedrooms, hallways, or above a console.<br\/><\/p><p><br\/>The Tile round mirror showcases a simple grid pattern made from hand-cut mother of pearl pieces in soft neutral tones. It’s clean, refined, and easy to style in almost any room—from modern coastal to classic Hamptons interiors.<br\/><\/p><p>Both mirrors are crafted by skilled artisans using traditional shell inlay techniques, making each piece unique. Their round shape helps soften hard lines in a room while reflecting light and enhancing a sense of space. Whether you’re drawn to the softness of the vine or the symmetry of the tile, these mirrors offer timeless beauty with handcrafted soul.<\/p>"
+          }
+        },
+        "question_eMMerX": {
+          "type": "question",
+          "settings": {
+            "title": "Are you interested in our mirrors but cant travel to a showroom?",
+            "text": "<p>No problem! If you can’t make it to one of our showrooms, we offer <strong>virtual consultations via FaceTime<\/strong> with one of our friendly team members. You’ll be able to see the finish, colour, and texture of our products up close—from the comfort of your home. Simply email <a href=\"mailto:hello@stylemyhome.com.au\">hello@stylemyhome.com.au<\/a> or call one of our showrooms and we will arrange.<\/p><h3>Want even more personalised styling help?<\/h3><p>We find that whilst most of our clients know what look they are aiming for, they are unsure just how to get there. We also offer a <strong>professional and affordable Interior Styling Service<\/strong>, led by our qualified designers.<br\/>Choose from:<\/p><ul><li><strong>In-home Styling<\/strong> (Brisbane, Gold Coast & Sydney)<\/li><li><strong>E-Styling<\/strong> (available Australia-wide via Zoom)<\/li><\/ul><p>Our team helps you:<\/p><ul><li>Choose the right pieces and proportions<\/li><li>Create cohesive Hamptons-inspired spaces<\/li><li>Avoid costly styling mistakes<\/li><\/ul><p> From mood boards to delivery and install, we take care of every step.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_zdUtNV",
+        "question_tKTN8Q",
+        "question_T6Eitp",
+        "question_dMcXKU",
+        "question_eMMerX"
+      ],
+      "name": "t:labels.faq",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_position": "center"
+      }
+    }
+  },
+  "order": [
+    "promo-grid",
+    "collection-header",
+    "1757332972f8e8e29c",
+    "main-collection",
+    "recently-viewed",
+    "faq_69MH7c"
+  ]
+}

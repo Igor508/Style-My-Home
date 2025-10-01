@@ -1,0 +1,224 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_LyBMAk": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_teKyhU": {
+          "type": "heading",
+          "settings": {
+            "title": "zipMoney",
+            "heading_size": "h2"
+          }
+        },
+        "text_PHTwJK": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Want your furniture now but want to pay for it later?  Style My Home are proud to offer zipMoney to our customers.<\/p><p>Select zipMoney as your chosen method of payment at check out and pay for your purchase over 6 or 12 months INTEREST FREE.<br\/>Doesn't that sound more manageable??  zipMoney is the new \"layby\" but you get your goods immediately!<\/p><p><strong>Buy today...decorate today...invite your friends over today...pay over the next 6 or 12 months.<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_teKyhU",
+        "text_PHTwJK"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "advanced_accordion_L3ygLz": {
+      "type": "advanced-accordion",
+      "blocks": {
+        "text_block_YUBG8q": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "<p>By paying with your zipMoney account, you can purchase your furniture up front with no payment and then split the cost of your purchase and pay over time. zipMoney will pay Style My Home on your behalf no money ever changes hands.<\/p><p>Should you wish to make another purchase, you can simply sign-in to your digital wallet, confirm and pay. There's no more need to apply for a loan elsewhere or repeat the application steps.  It's simple and easy to use.<br\/><\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_pLqFQY": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/SocialPost-Sticker-Bright.png",
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_YUBG8q",
+        "text_block_pLqFQY"
+      ],
+      "settings": {
+        "title": "What are the benefits?",
+        "per_row": 2,
+        "two_per_row_mobile": false,
+        "opened": false,
+        "disabled": false
+      }
+    },
+    "advanced_accordion_G4xHCL": {
+      "type": "advanced-accordion",
+      "blocks": {
+        "text_block_m7Xc4Q": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "<p>There are no long application forms, anyone who is over 18 years old, is an Australian resident, is employed in some capacity, and earns more than $300 per week is eligible to apply. ZIP’s lending criteria is then applied to each application. <br\/><br\/>All you need to apply is the personal and banking information you know by heart, and the identification details in your wallet or handbag – it’s that simple!<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_m7Xc4Q"
+      ],
+      "settings": {
+        "title": "What do I need to apply?",
+        "per_row": 1,
+        "two_per_row_mobile": false,
+        "opened": false,
+        "disabled": false
+      }
+    },
+    "advanced_accordion_LBiqq4": {
+      "type": "advanced-accordion",
+      "blocks": {
+        "text_block_dJkWdM": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "<p>Simply checkout normally and select zipMoney as your chosen payment method.  Click apply now and complete the simple application process.  You will only need to do this once.  Once approved, zipMoney will pay Style My Home on your behalf and the purchase will conclude as normal.  We will get your gorgeous furniture to you and you will have 6 or 12 months interest free.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_dJkWdM"
+      ],
+      "settings": {
+        "title": "How do I get started?",
+        "per_row": 1,
+        "two_per_row_mobile": false,
+        "opened": false,
+        "disabled": false
+      }
+    },
+    "advanced_accordion_k8hjqW": {
+      "type": "advanced-accordion",
+      "blocks": {
+        "text_block_J7Fbek": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "<p>No deposit to pay upfrontA one off establishment fee may apply. Don't worry this is added to your interest free balance. Please see your application and contract for details.Minimum monthly payments apply. See your contract and application for details.An interest free period of up to 6 months or 12 months applies, after which interest will accrue at the standard annual percentage rateA small monthly admin fee of $4.95 (only payable if a balance is owing)<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_J7Fbek"
+      ],
+      "settings": {
+        "title": "Are there any Fees?",
+        "per_row": 1,
+        "two_per_row_mobile": false,
+        "opened": false,
+        "disabled": false
+      }
+    },
+    "advanced_accordion_pbEMqf": {
+      "type": "advanced-accordion",
+      "blocks": {
+        "text_block_kmt3y6": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "<p>Phone:  <a href=\"tel:0282942345\" title=\"tel:0282942345\">02 8294 2345<\/a><\/p><p>Email:   <a href=\"mailto:customercare@zipmoney.com.au\" title=\"mailto:customercare@zipmoney.com.au\">customercare@zipmoney.com.au<\/a><\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_kmt3y6"
+      ],
+      "settings": {
+        "title": "I have more questions for zipMoney",
+        "per_row": 1,
+        "two_per_row_mobile": false,
+        "opened": false,
+        "disabled": true
+      }
+    },
+    "advanced_accordion_JmegVY": {
+      "type": "advanced-accordion",
+      "blocks": {
+        "text_block_9jyxTV": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "image_mask": "none",
+            "align_text": "left",
+            "title": "",
+            "text": "<p>Available to approved applicants only. Minimum monthly repayments are required, see your contract for details. Paying only the minimum monthly repayment amount will not pay out the purchase within the interest free period. Any balance outstanding at the expiry of the interest free period will be charged interest at the standard annual percentage rate, currently 23.9%. A one off establishment fee applies, see your contract for details. A Monthly Account Service Fee of $4.95 (when balance owing) apply. Terms & Conditions apply and are available on application. Credit provided by zipMoney Payments Pty Limited (ABN 58 164 440 993, Australian Credit Licence Number 441878). Visit <a href=\"https:\/\/zipmoney.com.au\/\" target=\"_blank\">www.zipmoney.com.au<\/a> to learn more about zipMoney.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_9jyxTV"
+      ],
+      "settings": {
+        "title": "Terms & Conditions",
+        "per_row": 1,
+        "two_per_row_mobile": false,
+        "opened": false,
+        "disabled": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_LyBMAk",
+    "advanced_accordion_L3ygLz",
+    "advanced_accordion_G4xHCL",
+    "advanced_accordion_LBiqq4",
+    "advanced_accordion_k8hjqW",
+    "advanced_accordion_pbEMqf",
+    "advanced_accordion_JmegVY"
+  ]
+}

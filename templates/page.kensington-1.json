@@ -1,0 +1,425 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Kensington Range",
+        "text": "<p><em>Heritage Detailing, Contemporary Style<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_0961_0c1f5daf-b672-4bb5-a6d7-300a80eddec1.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "The Kensington range highlights timeless craftsmanship and quality. Expertly crafted from solid oak and finished with a durable lacquer, each piece is designed to resist everyday stains and wear. The dining tables are available in both plain and parquetry tops, with a variety of sizes to suit different spaces. A beautifully crafted bench complements the table perfectly or makes a stylish statement in an entryway. Our newest addition to the collection—a stunning coffee table—brings the same elegance and charm to your living space."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "custom_css": [
+        ".index-section {margin: 0px 0;}"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "custom_css": [],
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_6659_8b45c158-99ef-4c2c-be63-0af5e05a32d4_1.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_7364.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Timeless Elegance, Expertly Crafted",
+        "heading_size": "h2",
+        "text": "<p>The Kensington Parquetry Natural Oak Dining Table is a testament to timeless craftsmanship and classic design. Handcrafted from solid American oak, this table features a stunning parquetry tabletop—a nod to the intricate geometric patterns popularized in 17th-century France as a sophisticated alternative to marble flooring . The chevron-style inlay adds visual interest and a touch of formality, making it a standout piece in any dining space.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_2722.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p>The table's double pedestal base not only provides robust support but also enhances legroom, ensuring comfort for all guests. Carved detailing on the legs and beveled edges reflect traditional design elements, while the natural oak finish brings warmth and versatility, seamlessly fitting into Hamptons, coastal, or farmhouse interiors. Each table is sealed with a resilient nitro-lacquer, offering protection against daily wear and stains.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "rich_text_67R7eK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TGPD4K": {
+          "type": "heading",
+          "settings": {
+            "title": "How Our Tables Are Made",
+            "heading_size": "h2"
+          }
+        },
+        "text_hk6CCW": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "At Style My Home, we get excited about crafting dining tables from real timber. Unlike veneer, our tables withstand the test of time by expanding and contracting naturally with humidity changes. And the secret ingredient? The thickness of the timber! When it comes to the tabletop, it's crucial to get the thickness right. We have worked hard with our factory to conduct tests to determine how different thicknesses affect the durability of the wood and its resistance to cracking and warping. Now with this in mind, our stunning dining tables are crafted to perfection, so every inch of your table is sturdy, reliable, and always ready for a feast."
+          }
+        }
+      },
+      "block_order": [
+        "heading_TGPD4K",
+        "text_hk6CCW"
+      ],
+      "custom_css": [
+        ".index-section {margin: 0px 0;}"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "text_columns_BmKNer": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_8HApRz": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/IMG_0515.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "<p><strong>Crafted from Solid American Oak - <\/strong>We use premium American Oak for strength and timeless appeal<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_QAGVPX": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/IMG_0488.webp",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "<p><strong>Engineered for Stability - <\/strong>Tabletops combine oak joinery with plywood to prevent warping and ensure durability.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_kF4CH6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/IMG_0693.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "<p><strong>Strength in Every Layer - <\/strong>The thickness of the parquetry timber on the table has been calculated to ensure maximum durability.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_FEAgWx": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/IMG_0735.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "<p><strong>Meticulous Leg Construction - <\/strong>Pedestal legs are shaped from thick timber, glued, and hand-finished for stability and style.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_PV6de6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/IMG_0995.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "<p><strong>Expert Finishing Touches - <\/strong>Skilled artisans apply three coats of nitro-lacquer sealant which is the perfect defence against staining.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_hxyABa": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/7_a3489389-7c0f-4521-a421-aa7a24814f5d.png",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "<p><strong>Heart of the Home- <\/strong>Crafted to be the centerpiece for family gatherings and cherished moments.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_8HApRz",
+        "text_block_QAGVPX",
+        "text_block_kF4CH6",
+        "text_block_FEAgWx",
+        "text_block_PV6de6",
+        "text_block_hxyABa"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "leopold-upholstered-linen-dining-chair",
+            "vertical": 50,
+            "horizontal": 25
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "reef-view-canvas-in-antique-silver-frame",
+            "vertical": 25,
+            "horizontal": 78
+          }
+        },
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "carter-cross-back-chair-with-linen-seat",
+            "vertical": 53,
+            "horizontal": 70
+          }
+        }
+      },
+      "block_order": [
+        "product_PtBrLf",
+        "product_K9cjMt",
+        "product_7d6MYg"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_6571_34ab92f3-b8d1-45b6-9f59-90e0e4d30293.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "kensington-collection",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_0827_98b0145c-863f-48ce-a79f-9688a468593a.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p><strong>Kensington Natural Oak Dining Table<br\/><\/strong>180cm L x 90cm W  - 6-8 Seater <br\/>200cm L x 100cm W - 6-8 Seater<br\/>240cm L x 100cm W - 8-10 Seater<br\/>260cm L x 120cm W - 8-12 Seater<br\/>300cm L x 120cm W - 10-12 Seater<br\/><br\/><strong>Kensington Parquetry Natural Oak Dining Table<br\/><\/strong>180cm L x 90cm W  - 6-8 Seater <br\/>200cm L x 100cm W - 6-8 Seater<br\/>240cm L x 100cm W - 8-10 Seater<br\/>260cm L x 120cm W - 8-12 Seater<br\/>300cm L x 120cm W - 10-12 Seater<\/p><p><strong>Kensington Bench Seat - <\/strong>Pairs beautifully with our dining tables or works as a charming addition to an entry or hallway. Crafted from American oak, it includes a removable, tie-on padded linen cushion for easy cleaning. Available in 180cm and 220cm.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/4_28ae246b-0067-4db6-b744-c4ea4b1f2255.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "heading_size": "h2",
+        "text": "<p><strong>Kensington' natural oak parquet coffee table - <\/strong>This beauty will add traditional charm to your living room with its classic design and stunning details. Handcrafted, it features an oak parquetry top made from American oak that will compliment any Hamptons, coastal or farmhouse interiors. Bevelled side profiling and pedestal legs add formality to this design.<\/p><p><\/p><p><\/p><p> <\/p><p>Crafted from solid oak with traditional carved legs and elegant detailing, each piece in the Kensington range brings warmth and sophistication to Hamptons and coastal interiors. Customers love the blend of style and function—perfect for both relaxed family living and more refined entertaining. <br\/><br\/><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper And Read Our Blog Post On The Kensington Collection",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/kensington",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/DSC_2731.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        },
+        "advanced_nXpHMx": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper And Read Our Blog Post On How Our Tables Are Made",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/how-our-dining-tables-are-made",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/IMG_0693.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj",
+        "advanced_nXpHMx"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_f4VM9K",
+    "text_and_image_rXeaKX",
+    "slideshow_image_WgN3EQ",
+    "rich_text_67R7eK",
+    "text_columns_BmKNer",
+    "hotspots_Grt7te",
+    "featured_collection_nQ7NDK",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "promo_grid_benwK7"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_image_wRPF6W": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_RaUxVn": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/19.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_RaUxVn"
+      ],
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": false,
+        "autoplay_speed": 7
+      }
+    },
+    "rich_text_qb7iCz": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ncWpdP": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><a href=\"https:\/\/www.stylemyhome.com.au\/pages\/before-you-buy\" target=\"_blank\"><strong>CLICK HERE TO READ MORE DELIVERY INFORMATION ON OUR 'BEFORE YOU BUY' PAGE.<\/strong><\/a><\/p><p><br>Style My Home offers a delivery service for our customers Australia wide.<br>We try to offer the <em>most affordable price possible<\/em>. However, you are welcome to <em>pick up your purchase yourself by appointment <\/em>from our warehouse located at:<br><br><strong>Style My Home Warehouse<br><\/strong><br>By appointment - Please contact Sydney team on 1300 016 131<br><br>596 Willoughby Road,<br>Willoughby NSW 2068 (Access via Julian St)<br><em><br>* Please make a booking by calling 1300 016 131 or emailing hello@stylemyhome.com.au.  Unscheduled pick up's WILL NOT be accommodated.<\/em><\/p><p><strong>PICKING UP:<\/strong><br>If you would like to pick up items to avoid delivery costs, you must have a <em>suitable vehicle to transport them<\/em>, arrange a pick up time in advance and load the item\/s. Please bring two strong people to assist in your pick up.<\/p><p><strong>SYDNEY DELIVERY SERVICE:<\/strong><br>Our warehouse is located in Brisbane. Delivery can take 2-4 weeks to arrive for delivery. If you require a specific delivery date\/ time, please let us know as we will do our best to accommodate but this is not always possible.<\/p><p>If you require the equipment to be taken up stairs or elevators, you must specify at the time of purchase so time can be allocated.  Depending on your request (ie. Up a spiral staircase), a \"Special Handling Charge\" may be applied.<\/p><p>Or if you purchase online, in the notes section on the checkout page. If you would like any equipment assembled, this service can also be provided for an additional fee.<\/p><p>***Additional delivery charges may apply to areas outside of metro zones***<\/p><p><strong>Please note, standard delivery does not include the assembly of items or the removal of cardboard &amp; other packaging materials from your premises.<\/strong><\/p><p><strong>Please check your goods before disposing of cardboard as if you would like to return your order it needs to be placed back in its original packaging.  More information on our returns policy can be found here <\/strong><a href=\"https:\/\/www.stylemyhome.com.au\/pages\/returns-policy\" target=\"_blank\"><strong>here<\/strong><\/a><br><br><strong>BRISBANE DELIVERY SERVICE:<\/strong><br>If you require a specific delivery time, please let us know as we will do our best to accommodate but this is not always possible.<\/p><p><strong>***Additional delivery charges may apply to areas outside of metro zones***<br><br><span style=\"text-decoration:underline\"><strong>Please also allow 1-2 weeks for delivery for in stock items after placing your order in store or online.<\/strong><\/span><\/strong><\/p><p><strong><span style=\"text-decoration:underline\">Special Handling Charge:<\/span><br>If you require the equipment to be taken up stairs or elevators, you must specify at the time of purchase so time can be allocated.  Depending on your request (ie. Up a spiral staircase), a \"Special Handling Charge\" may be applied.<\/strong><\/p><p><strong><span style=\"text-decoration:underline\">Assembly:<\/span><br>Or if you purchase online, in the notes section on the checkout page. If you would like any equipment assembled, this service can also be provided for an additional fee.<\/strong><\/p><p><strong>Please note, standard delivery <strong>does not include the assembly of items or the removal of cardboard &amp; other packaging materials<\/strong> from your premises.<\/strong><\/p><p><strong><strong>Please check your goods before disposing of cardboard as if you would like to return your order it needs to be placed back in its original packaging.  More information on our returns policy can be found <\/strong><a href=\"https:\/\/www.stylemyhome.com.au\/pages\/returns-policy\" target=\"_blank\"><strong>here<\/strong><\/a><strong>.<\/strong><\/strong><\/p><p><strong>Below outlines additional delivery services and fees:<\/strong><\/p><p><strong>Assembly of item:  $50-$199 depending on item<br>Difficult access:  Price on request<\/strong><\/p><p><strong><strong p=\"\"><\/strong><\/strong><\/p><p><strong><br><br><strong>CLICK AND COLLECT FOR BRISBANE AND GOLD COAST CUSTOMERS:<\/strong><\/strong><\/p><p><strong>Small items, decor, artwork etc can be collected from our QLD Showrooms<\/strong><\/p><p><strong><strong>Large items and furniture items<\/strong> to be collected from Brisbane Warehouse in Eagle Farm by appointment.<strong><br><br><\/strong>If you are collecting your furniture from our Brisbane warehouse, you must have a <em><strong>suitable vehicle to transport<\/strong><\/em> your order and bring <em><strong>two strong people<\/strong><\/em> to lift and load your items into your vehicle. e.g consoles, tables, bed heads, cabinets, bookcases etc.<\/strong><\/p><p><strong>If you would like to pick up items to avoid delivery costs, you must have a <em>suitable vehicle to transport them<\/em>, book in a pick up time in advance and load the item\/s yourself. We take no responsibility for damage to your purchase or your vehicle as part of this process.<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_ncWpdP"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    },
+    "slideshow_image_fjUWkd": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_EmMdGD": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/NEW_Warehouse_Location.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_EmMdGD"
+      ],
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": false,
+        "autoplay_speed": 7
+      }
+    },
+    "rich_text_6DmcGp": {
+      "type": "rich-text",
+      "blocks": {
+        "text_VqtarH": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong> INTERSTATE DELIVERY \n<br><br>\nInterstate deliveries to ACT, VIC, SA, and WA will take approximately 4-6 weeks for items that are currently in stock. <\/strong><\/p><p><strong><\/strong>\n If you require a specific delivery date or time, please let us know, and we will do our best to accommodate your request, although this may not always be possible.\n\nPlease note that interstate orders do not include:\n\nCarrying items upstairs \nUnboxing items\nAssembly of items\nRemoval of packaging materials\nPlease contact our friendly staff for a delivery quote to your location.<\/p>"
+          }
+        },
+        "text_G3zAHU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>FLOORSTOCK SALE ITEMS<br><br>**Floor stock sale items are not available for interstate delivery. Floor stock sale items are only available for customer pick up or local delivery from the store the stock is displayed in.<br><br>Brisbane and Northern Queensland <\/strong>customers please contact our Brisbane store for an accurate shipping quote. 1300 016 131 (Press 3 for Brisbane)<strong><br><br><\/strong><\/p><p>Style My Home is not available to service Australia wide deliveries for all pieces.  Some larger furniture pieces can only be delivered and assembled by our trusted delivery teams. Should you have any questions relating to this please contact your local Style My Home store. <br><strong><br><\/strong><\/p><p><strong><strong><\/strong><\/strong><\/p><p>**Should your delivery be greater than 1cbm or be in an area not serviced by our regular interstate delivery service, we will be in touch with a revised quotation. To request a quotation, please call 1300 016 131 or email us hello@stylemyhome.com.au.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_VqtarH",
+        "text_G3zAHU"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "color_scheme": "none",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_image_wRPF6W",
+    "rich_text_qb7iCz",
+    "slideshow_image_fjUWkd",
+    "rich_text_6DmcGp"
+  ]
+}

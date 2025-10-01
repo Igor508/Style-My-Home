@@ -1,0 +1,362 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_image_text_p4GLHF": {
+      "type": "background-image-text",
+      "name": "t:labels.large_image_with",
+      "settings": {
+        "subtitle": "",
+        "title": "Ella & Elliot Range",
+        "text": "<p><em>Sibling Style, Individual Charm<\/em><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify:\/\/shop_images\/DSC_1179.jpg",
+        "layout": "right",
+        "height": 550,
+        "parallax": true,
+        "parallax_direction": "top"
+      }
+    },
+    "rich_text_xjV4m3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_ifgjKi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "Think of Hamptons bedsides Elliot and Ella as siblings—cut from the same cloth, but each with their own personality. Both ranges feature a clean, linear profile that suits everything from modern and coastal homes to farmhouse and Hamptons interiors. Their charm lies in the details: a spacious open shelf (perfect for displaying your favourite books or tucking away a charging device), and two generous drawers to keep your nighttime essentials neatly tucked out of sight. It’s that winning combo of beauty and practicality that makes these pieces such crowd-pleasers."
+          }
+        }
+      },
+      "block_order": [
+        "text_ifgjKi"
+      ],
+      "name": "t:labels.rich_text",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "color_scheme": "3",
+        "divider": false
+      }
+    },
+    "text_and_image_rXeaKX": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/3_e94fec07-6ec2-4e79-aaf6-c34a109878f5.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Elliot Range: Classic with an Edge",
+        "heading_size": "h2",
+        "text": "<p>Elliot is all about<strong> crisp lines<\/strong> and quiet confidence. With its <strong>square, structured profile,<\/strong> it brings a sense of modern balance to your space without feeling overly formal. The design is simple, elegant, and incredibly versatile—whether you're styling a coastal retreat or a relaxed contemporary bedroom. It's no wonder this Hamptons bedside range has found its way into so many dream homes!<br\/><br\/><strong>Available in Small, Medium & Large finished in Satin Black, Satin White or Oak<\/strong><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false
+      }
+    },
+    "text_and_image_f4VM9K": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_2559_copy.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Ella Range: Soft, Feminine & Graceful",
+        "heading_size": "h2",
+        "text": "<p>On the other hand, Ella<em> <\/em>is the softer sister—with <strong>gentle curves<\/strong> and a more <strong>organic silhouette<\/strong> that brings a touch of elegance and warmth. Inspired by the success of Elliot, Ella takes everything you love and gives it a slightly more feminine twist. The curved top adds that softness—making it the perfect choice for those who love timeless curved design. <\/p><p><strong>Available in a Medium or Large size finished in Satin Black, Satin White or Oak<\/strong><\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "color_scheme": "3",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "slideshow_image_WgN3EQ": {
+      "type": "slideshow-image",
+      "blocks": {
+        "image_MJzGqe": {
+          "type": "image",
+          "settings": {
+            "link": "",
+            "image": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/DSC_0406_4118f864-3ac9-455a-8a6b-775cb0e1c2f2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJzGqe"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "slideshow_q3fCpG": {
+      "type": "slideshow",
+      "blocks": {
+        "hero_PpP3V9": {
+          "type": "hero",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 70,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#ffffff",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/DSC_2949_copy2.jpg",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "hero_PpP3V9"
+      ],
+      "name": "t:labels.hero_optional_slides",
+      "settings": {
+        "full_width": true,
+        "desktop_size": 0,
+        "mobile_size": 0,
+        "style": "arrows",
+        "autoplay": true,
+        "autoplay_speed": 7
+      }
+    },
+    "featured_collection_nQ7NDK": {
+      "type": "featured-collection",
+      "name": "t:labels.featured_collection",
+      "settings": {
+        "title": "Explore The Range",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "home_featured_products": "elliot-and-ella-ranges",
+        "count": 12,
+        "products_per_row": 3,
+        "mobile_scrollable": false,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "hotspots_Grt7te": {
+      "type": "hotspots",
+      "blocks": {
+        "product_7d6MYg": {
+          "type": "product",
+          "settings": {
+            "featured_product": "elliot-medium-bedside-table",
+            "vertical": 64,
+            "horizontal": 29
+          }
+        },
+        "product_K9cjMt": {
+          "type": "product",
+          "settings": {
+            "featured_product": "anderson-ceramic-table-lamp",
+            "vertical": 36,
+            "horizontal": 12
+          }
+        },
+        "product_PtBrLf": {
+          "type": "product",
+          "settings": {
+            "featured_product": "capri-linen-slipcover-bed-frame",
+            "vertical": 23,
+            "horizontal": 61
+          }
+        }
+      },
+      "block_order": [
+        "product_7d6MYg",
+        "product_K9cjMt",
+        "product_PtBrLf"
+      ],
+      "name": "t:labels.image_hotspots",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "heading_position": "left",
+        "image": "shopify:\/\/shop_images\/DSC_8634_e1249b98-23fe-471b-909b-7719855eeed5.jpg",
+        "indent_image": false,
+        "image_position": "left",
+        "hotspot_style": "bag",
+        "hotspot_color": "#2d3d5b"
+      }
+    },
+    "text_and_image_GcNpG7": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_2542_copy.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/15_bd9e188d-b375-4358-83eb-7311f0bd9d5b.png",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "The Range",
+        "heading_size": "h2",
+        "text": "<p>The <em><strong>Ella<\/strong><\/em> range is available in two sizes—<strong>Medium (65cm wide)<\/strong> and <strong>Large (75cm wide)<\/strong>—offering a choice between refined and roomy, depending on your needs. She's available in three classic finishes: <strong>Satin White<\/strong>, <strong>Whitewash Oak<\/strong>, and the effortlessly cool <strong>Satin Black<\/strong>.<\/p><p><em><strong>Elliot<\/strong><\/em> gives you even more flexibility, with three size options to suit every space: <strong>Small (50cm wide)<\/strong>, <strong>Medium (65cm wide)<\/strong>, and <strong>Large (75cm wide)<\/strong>. Like Ella, Elliot comes in <strong>Satin White<\/strong>, <strong>Whitewash Oak<\/strong>, and <strong>Satin Black<\/strong>—so you can find the look (and size) that works perfectly for your home.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_and_image_dPU9N3": {
+      "type": "text-and-image",
+      "name": "t:labels.image_with_text",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/DSC_8619_f8ffc748-7bdf-4f18-8f5d-20802a232349.jpg",
+        "image_mask": "none",
+        "image2": "shopify:\/\/shop_images\/DSC_0395_5f1c81c4-4ee8-460b-a0cd-d48faa994045.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Choose Elliot or Ella?",
+        "heading_size": "h2",
+        "text": "<p><strong>Timeless Hamptons Design - <\/strong>With clean lines and classic silhouettes, both ranges complement a wide range of interior styles—modern, coastal, farmhouse, and traditional Hamptons—ensuring they stay in style for years to come.<\/p><p><strong>Functional Storage Solutions - <\/strong>Each piece offers a spacious open shelf for display or devices, plus two generous drawers to keep essentials neatly tucked away—perfect for both beauty and practicality.<br\/><br\/><strong>Exceptional Quality, Built to Last - <\/strong>Crafted from solid materials and designed with durability in mind, these bedside tables are made to stand the test of time—both in function and aesthetic.<\/p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "color_scheme": "none",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    },
+    "text_columns_HRtdXe": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_igtdBr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/5_3803be3a-1eca-4696-9fc2-950b7ab46898.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Available in 3 Finishes",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_nKYN9W": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/DSC_2889_copy_1988f79a-2605-44d8-afd6-87a3c25a8197.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Consistent round brass knobs across the range",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_AbmMrw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/4_10f7bd3b-f6c5-4b6b-a88f-715a45f9cf9f.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Drawers on smooth metal runners",
+            "text": "",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_igtdBr",
+        "text_block_nKYN9W",
+        "text_block_AbmMrw"
+      ],
+      "name": "t:labels.text_columns_with",
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false,
+        "color_scheme": "none"
+      }
+    },
+    "promo_grid_benwK7": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_jFx7Gj": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Dive Deeper and read our Blog Post on the Elliot & Ella Range",
+            "textarea": "",
+            "cta_text1": "Read Here",
+            "cta_link1": "https:\/\/www.stylemyhome.com.au\/a\/blog\/hamptonsbedside-elliot-ella",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify:\/\/shop_images\/17_10cbbe26-562d-45c3-8791-807b2bdb891c.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "advanced_jFx7Gj"
+      ],
+      "name": "t:labels.promotional_grid",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "background_image_text_p4GLHF",
+    "rich_text_xjV4m3",
+    "text_and_image_rXeaKX",
+    "text_and_image_f4VM9K",
+    "slideshow_image_WgN3EQ",
+    "slideshow_q3fCpG",
+    "featured_collection_nQ7NDK",
+    "hotspots_Grt7te",
+    "text_and_image_GcNpG7",
+    "text_and_image_dPU9N3",
+    "text_columns_HRtdXe",
+    "promo_grid_benwK7"
+  ]
+}
